@@ -1,5 +1,5 @@
 {
-    "schemaVersion": 7,
+    "schemaVersion": 8,
     "cardKeyPrefix": "demo",
     "name": "Secure development demo",
     "description": "A demo of managing secure development",
