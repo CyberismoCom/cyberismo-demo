@@ -1,6 +1,6 @@
 This demo shows how IoT Company, a device manufacturer of about 60 people, manages the security of its products with Cyberismo. Each product has a security project. Follow the steps below in any order.
 
-The same company manages the security of its organisation in the demo "Security management of a device manufacturer". Open it from the project list.
+The demo "Hydro power plant OT security assessment" shows the security assessment of an industrial plant. Open it from the project list.
 
 == See where a product stands
 
