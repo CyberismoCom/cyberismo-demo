@@ -1,5 +1,5 @@
 {
-    "schemaVersion": 5,
+    "schemaVersion": 9,
     "cardKeyPrefix": "ismsdemo",
     "name": "ISMS demo",
     "category": "A demo of an information security management system",
@@ -9,7 +9,7 @@
             "name": "ismsa",
             "location": "https://github.com/CyberismoCom/module-isms-essentials.git",
             "private": false,
-            "version": "^1.3.3"
+            "version": "^1.15.0"
         }
     ],
     "hubs": [

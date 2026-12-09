@@ -3,7 +3,7 @@
     "cardType": "secdeva/cardTypes/process",
     "workflowState": "Draft",
     "rank": "0|c",
-    "lastUpdated": "2026-08-11T20:43:07.344Z",
+    "lastUpdated": "2026-11-16T11:26:39.216Z",
     "links": [
         {
             "linkType": "secdeva/linkTypes/dataflow",
@@ -23,6 +23,11 @@
         {
             "linkType": "ismsa/linkTypes/presentsRisk",
             "cardKey": "demo_af76k982"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "demo_u6x57sde",
+            "linkDescription": "Sends logs"
         }
     ],
     "templateCardKey": "secdeva_yye0ku8v",

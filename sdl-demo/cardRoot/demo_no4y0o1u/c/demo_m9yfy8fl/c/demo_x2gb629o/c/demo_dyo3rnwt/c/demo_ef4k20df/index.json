@@ -1,0 +1,15 @@
+{
+    "rank": "0|j",
+    "workflowState": "Open",
+    "createdAt": "2026-12-09T16:07:55.295Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Use static code analysis",
+    "templateCardKey": "secdeva_c0wtj0ci",
+    "base/fieldTypes/adoptionStep": "step1",
+    "base/fieldTypes/informationClassification": "internal",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/reviewMonth": "august",
+    "base/fieldTypes/identifier": "secdeva_control_static-code-analysis",
+    "lastUpdated": "2026-12-09T16:07:55.295Z"
+}

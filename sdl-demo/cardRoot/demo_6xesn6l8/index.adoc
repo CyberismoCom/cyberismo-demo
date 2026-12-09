@@ -1,28 +1,29 @@
-== Welcome to the Cyberismo Demo Project!
+This demo shows how a device manufacturer manages the security of a product with Cyberismo. Start from the product, and follow the steps below in any order.
 
-This demo showcases the Cyberismo solution in action.
+== See where your product stands
 
+Open {{#xref}}"cardKey":"demo_no4y0o1u"{{/xref}}. The dashboard shows the progress of each phase, the next steps of the team, and what needs attention.
 
-=== Secure development
+== Find your next step
 
-Here’s what you can explore:
+Open the phase {{#xref}}"cardKey":"demo_umemr27e"{{/xref}}. Each activity shows its status and the evidence behind it. Mark an activity as not needed with the transition *Mark as not needed*. The tool asks for a justification, and the progress updates at once.
 
-*Get Familiar with Secure Development.* Dive into the structure of an IoT device development project and see how everything fits together. Check out {{#xref}}"cardKey":"demo_xqe6azge"{{/xref}}.
+== Model a threat
 
-*Test Automatic Progress Metrics.* Mark a development task as not required using the *Mark as out of scope* workflow transition, and watch the progress metric update instantly. Notice how the tool will require you to enter a justification before this transition can be executed.
+Open {{#xref}}"cardKey":"demo_mrjvy0w6"{{/xref}}. Change a component or a data flow, and the diagrams update.
 
-*Explore How Tasks Interconnect.* Open {{#xref}}"cardKey":"demo_i5kwzzjx"{{/xref}} and click *View diagram* to visualize how tasks interconnect.
+== Trace a risk
 
-*Use the Awesome Modeling Tools.* Check out the {{#xref}}"cardKey":"demo_mrjvy0w6"{{/xref}} and tweak the threat model — the diagrams update automatically based on component and data flow changes!
+The risk {{#xref}}"cardKey":"demo_mjibofs4"{{/xref}} is increased by the security issue {{#xref}}"cardKey":"demo_af76k982"{{/xref}}, and the security requirement {{#xref}}"cardKey":"demo_i8gd0sav"{{/xref}} mitigates it.
 
-*Trace Risks to Weaknesses & Requirements.* See how the risk {{#xref}}"cardKey":"demo_mjibofs4"{{/xref}} is increased by the weakness {{#xref}}"cardKey":"demo_af76k982"{{/xref}} and is mitigated by the security requirement {{#xref}}"cardKey":"demo_i8gd0sav"{{/xref}}.
+== Prepare for the EU CRA
 
-*Monitor Project Progress.* Visit {{#xref}}"cardKey":"demo_n78crkpq"{{/xref}} for an overview of the project's status.
+The {{#xref}}"cardKey":"demo_hga9xbt4"{{/xref}} records how long the product gets security updates, and why.
 
-*Create a New Project.* Click *Create* (top right) and start a new development project. Select "Create on top level" at the bottom of the dialog. Tip: Search for Start to quickly find the template.
+== Start a new product
 
-Jump in and explore. Cyberismo makes security-driven development seamless!
+Select *Create* at the top right, and choose the template *Security project*. Select *Create on top level*. The new project opens on a guided set-up of six steps.
 
-=== Give feedback
+== Give feedback
 
-See https://docs.cyberismo.com/cards/docs_i13qzif0.html[Cyberismo documentation] for different ways to give feedback and to join the discussion.
+See https://docs.cyberismo.com/cards/docs_i13qzif0.html[Cyberismo documentation] for ways to give feedback and to join the discussion.

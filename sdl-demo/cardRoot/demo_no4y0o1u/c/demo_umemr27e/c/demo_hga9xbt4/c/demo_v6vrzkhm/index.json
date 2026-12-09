@@ -1,0 +1,14 @@
+{
+    "rank": "0|b",
+    "workflowState": "Closed as done",
+    "createdAt": "2026-11-16T11:37:10.433Z",
+    "links": [],
+    "cardType": "base/cardTypes/reviewTask",
+    "title": "Document review - Support period",
+    "templateCardKey": "eucra_h2e5codw",
+    "base/fieldTypes/informationClassification": "internal",
+    "lastUpdated": "2026-11-16T11:38:23.106Z",
+    "base/fieldTypes/owner": "reviewer@example.com",
+    "lastTransitioned": "2026-11-16T11:38:23.016Z",
+    "base/fieldTypes/lastReviewed": "2026-11-16"
+}

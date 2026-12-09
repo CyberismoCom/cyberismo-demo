@@ -7,5 +7,8 @@
     "links": [],
     "lastUpdated": "2026-08-16T21:21:13.536Z",
     "templateCardKey": "ismsa_sizmh7t2",
-    "createdAt": "2026-08-03T11:17:55.011Z"
+    "createdAt": "2026-08-03T11:17:55.011Z",
+    "ismsa/fieldTypes/riskMitigationStrategy": "mitigate",
+    "ismsa/fieldTypes/riskInitialLikelihood": "moderate",
+    "ismsa/fieldTypes/riskInitialImpact": "high"
 }
