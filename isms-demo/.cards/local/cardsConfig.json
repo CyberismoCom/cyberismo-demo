@@ -2,7 +2,7 @@
     "schemaVersion": 9,
     "cardKeyPrefix": "isms",
     "name": "Security management of a device manufacturer",
-    "description": "IoT Company manages the security of its organisation in a governance programme: documents, reviews, roles, assets, and risks.",
+    "description": "IoT Company: documents, reviews, assets, and risks",
     "modules": [
         {
             "name": "base",

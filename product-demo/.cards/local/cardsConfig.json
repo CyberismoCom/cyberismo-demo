@@ -2,7 +2,7 @@
     "schemaVersion": 9,
     "cardKeyPrefix": "demo",
     "name": "Product security and the EU CRA",
-    "description": "IoT Company manages the security of its products: a product in development, and a new product that opens on the guided set-up.",
+    "description": "IoT device in development and Gateway v2 to set up",
     "modules": [
         {
             "name": "base",

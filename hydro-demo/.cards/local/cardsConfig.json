@@ -2,7 +2,7 @@
     "schemaVersion": 9,
     "cardKeyPrefix": "otrisk",
     "name": "Hydro power plant OT security assessment",
-    "description": "Koskela hydro power plant assesses the OT security of its control systems with a threat model, risks, and IEC 62443 requirements.",
+    "description": "A threat model, risks, and IEC 62443 requirements",
     "modules": [
         {
             "name": "base",
