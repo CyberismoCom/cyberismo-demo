@@ -1,0 +1,12 @@
+{
+    "rank": "0|d",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:08:55.619Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Reporting findings as security issues",
+    "templateCardKey": "secdeva_md8qoq52",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_vulnerability-management_reporting-findings-as-security-issues",
+    "lastUpdated": "2026-12-09T17:08:55.622Z"
+}

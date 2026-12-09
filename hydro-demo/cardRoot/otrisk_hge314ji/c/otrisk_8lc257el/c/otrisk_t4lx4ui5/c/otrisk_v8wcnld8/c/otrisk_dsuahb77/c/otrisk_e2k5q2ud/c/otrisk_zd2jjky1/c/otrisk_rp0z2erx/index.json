@@ -1,0 +1,14 @@
+{
+    "rank": "0|e",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:29.067Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Excitation controller",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:18:41.629Z",
+    "secdeva/fieldTypes/description": "Automatic voltage regulator for the generator",
+    "labels": [
+        "unit-control"
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "title": "EU CRA Requirements",
+    "cardType": "secdeva/cardTypes/page",
+    "workflowState": "",
+    "rank": "0|b",
+    "lastUpdated": "2026-08-16T20:45:38.630Z",
+    "base/fieldTypes/identifier": "eucra_phase_requirements",
+    "base/fieldTypes/adoptionStep": "step1",
+    "links": []
+}

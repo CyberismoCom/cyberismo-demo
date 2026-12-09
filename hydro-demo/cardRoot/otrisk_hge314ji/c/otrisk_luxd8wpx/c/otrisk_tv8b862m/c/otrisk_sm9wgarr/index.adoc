@@ -1,0 +1,93 @@
+{{#graph}}
+  "model": "secdeva/graphModels/assetsRisksControls",
+  "view": "ismsa/graphViews/risk"
+{{/graph}}
+
+== Risk description
+
+=== Related assets
+
+The process historian and the process history archive in the plant operations zone, and the historian mirror in the OT DMZ.
+
+{{#createLinks}}
+  "buttonLabel": "Link affected assets",
+  "linkType": "ismsa/linkTypes/presentsRisk",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), secdeva_dataflowElement(X).
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, ("secdeva/cardTypes/threatModel"; "ismsa/cardTypes/asset"; "ismsa/cardTypes/assetData"; "ismsa/cardTypes/assetDevice"; "ismsa/cardTypes/assetInformationSystem"; "ismsa/cardTypes/assetSupplier")).
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Threat
+
+A hardware failure, a failed update, or malware destroys the database of the process historian. The history between the last backup and the failure is lost.
+
+=== Potential vulnerabilities
+
+Before the treatment, the historian was a single server with local disks. The PI-to-PI replication to the historian mirror covered only some of the tags, and nobody had tested a restore from the backups.
+
+{{#createLinks}}
+  "buttonLabel": "Link security issues",
+  "linkType": "secdeva/linkTypes/increasesRisk",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, "secdeva/cardTypes/securityIssue").
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Consequences
+
+* Loss of the water level records that the plant must keep under its water permit
+* Loss of the data for fault analysis after a trip
+* Wrong run hours in the ERP and maintenance system, and so wrong maintenance planning
+
+== Risk analysis
+
+=== Existing risk mitigations
+
+The historian is backed up every day to a network share. The control of the plant does not depend on the historian.
+
+{{#createLinks}}
+  "buttonLabel": "Link existing mitigations",
+  "linkType": "ismsa/linkTypes/mitigates",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, ("secdeva/cardTypes/requirement"; "base/cardTypes/task"; "base/cardTypes/monthlyTask"; "base/cardTypes/quarterlyTask"; "base/cardTypes/annualTask"; "ismsa/cardTypes/internalControl")).
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Justification for initial risk level
+
+Likelihood is moderate: the server hardware was near the end of its life, and a restore had not been tested. Impact is moderate: the plant keeps running, but the plant loses records that it must keep.
+
+== Risk treatment
+
+=== Risk treatment plan
+
+Treatment is complete:
+
+* The PI-to-PI replication to the historian mirror now covers all tags.
+* The daily backups are copied to offline media every week.
+* In November 2026, the automation engineer tested a full restore of the historian from the backup. The restore took about six hours.
+
+{{#report}}
+  "name": "secdeva/reports/createSecurityRequirementForRisk"
+{{/report}}
+
+=== Justification for the residual risk
+
+The historian mirror holds a full copy of the history, and the restore is tested. Likelihood drops to low. Impact stays moderate, because the data of a long outage of both servers can still be lost.
+
+== Risk monitoring
+
+Test a restore of the historian once a year. Review this risk when the historian servers are replaced, and at least annually.

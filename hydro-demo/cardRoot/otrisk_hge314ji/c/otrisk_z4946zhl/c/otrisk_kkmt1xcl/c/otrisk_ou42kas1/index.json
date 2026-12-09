@@ -1,0 +1,12 @@
+{
+    "rank": "0|c",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:09:04.841Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Security issues in the issue tracker",
+    "templateCardKey": "secdeva_7hjaymnm",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_manage-defects_security-issues-in-the-issue-tracker",
+    "lastUpdated": "2026-12-09T17:09:04.844Z"
+}

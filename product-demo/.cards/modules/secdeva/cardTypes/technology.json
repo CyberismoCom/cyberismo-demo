@@ -1,0 +1,45 @@
+{
+    "name": "secdeva/cardTypes/technology",
+    "workflow": "base/workflows/controlledDocument",
+    "customFields": [
+        {
+            "name": "base/fieldTypes/owner",
+            "displayName": "",
+            "isCalculated": true,
+            "enableOverride": true
+        },
+        {
+            "name": "base/fieldTypes/informationClassification",
+            "isCalculated": false
+        },
+        {
+            "name": "base/fieldTypes/identifier",
+            "displayName": "",
+            "isCalculated": false,
+            "enableOverride": false
+        },
+        {
+            "name": "base/fieldTypes/approver",
+            "displayName": "",
+            "isCalculated": false,
+            "enableOverride": false
+        },
+        {
+            "name": "base/fieldTypes/approvalDate",
+            "displayName": "",
+            "isCalculated": false,
+            "enableOverride": false
+        }
+    ],
+    "optionallyVisibleFields": [
+        "base/fieldTypes/identifier",
+        "base/fieldTypes/informationClassification"
+    ],
+    "alwaysVisibleFields": [
+        "base/fieldTypes/owner",
+        "base/fieldTypes/approver",
+        "base/fieldTypes/approvalDate"
+    ],
+    "displayName": "Technology",
+    "description": "A third-party technology used in development"
+}

@@ -1,0 +1,6 @@
+{
+    "name": "ismsa/calculations/internalControl",
+    "displayName": "Activity",
+    "description": "Basic enforcement and automation for activities",
+    "calculation": "calculation.lp"
+}

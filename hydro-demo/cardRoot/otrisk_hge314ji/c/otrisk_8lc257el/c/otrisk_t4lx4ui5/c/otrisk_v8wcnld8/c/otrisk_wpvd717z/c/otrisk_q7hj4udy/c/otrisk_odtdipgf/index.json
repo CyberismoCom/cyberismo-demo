@@ -1,0 +1,35 @@
+{
+    "rank": "0|c",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:11.599Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_9u8rq5sz",
+            "linkDescription": "Replicate process data [PI-to-PI]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_1je3smpx",
+            "linkDescription": "Collect process data [OPC UA]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_lqtswsyg",
+            "linkDescription": "Write history"
+        },
+        {
+            "linkType": "ismsa/linkTypes/presentsRisk",
+            "cardKey": "otrisk_sm9wgarr"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Process historian",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-12-09T17:16:03.929Z",
+    "secdeva/fieldTypes/technology": "AVEVA PI Server",
+    "labels": [
+        "business-data",
+        "supervisory-control"
+    ]
+}

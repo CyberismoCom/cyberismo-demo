@@ -1,0 +1,7 @@
+{
+    "name": "secdeva/calculations/internalControl",
+    "displayName": "Activity",
+    "description": "Make activities read-only",
+    "calculation": "calculation.lp",
+    "category": "Secure development"
+}

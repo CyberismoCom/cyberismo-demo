@@ -1,0 +1,12 @@
+{
+    "rank": "0|b",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:09:04.841Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Security issue register",
+    "templateCardKey": "secdeva_25becn68",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_manage-defects_security-issue-register",
+    "lastUpdated": "2026-12-09T17:09:04.843Z"
+}

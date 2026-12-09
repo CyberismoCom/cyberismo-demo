@@ -1,0 +1,6 @@
+{
+    "name": "secdeva/fieldTypes/capacityTestingRequired",
+    "displayName": "Capacity testing required?",
+    "dataType": "boolean",
+    "description": "Whether capacity testing is required"
+}

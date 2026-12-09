@@ -1,0 +1,23 @@
+{
+    "rank": "0|d",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:28.944Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_mqq9uikw",
+            "linkDescription": "Wicket gate control [hardwired]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Turbine governor",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:18:41.557Z",
+    "secdeva/fieldTypes/technology": "Digital turbine governor",
+    "secdeva/fieldTypes/description": "Controls speed and power via wicket gates",
+    "labels": [
+        "remote-access",
+        "engineering",
+        "unit-control"
+    ]
+}

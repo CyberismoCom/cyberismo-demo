@@ -1,0 +1,52 @@
+{
+    "name": "ismsa/workflows/internalControl",
+    "displayName": "Activity",
+    "states": [
+        {
+            "name": "Open",
+            "category": "initial"
+        },
+        {
+            "name": "Needed",
+            "category": "closed"
+        },
+        {
+            "name": "Not needed",
+            "category": "closed"
+        }
+    ],
+    "transitions": [
+        {
+            "name": "Create",
+            "fromState": [
+                ""
+            ],
+            "toState": "Open"
+        },
+        {
+            "name": "Mark as needed",
+            "toState": "Needed",
+            "fromState": [
+                "Open",
+                "Not needed"
+            ]
+        },
+        {
+            "name": "Mark as not needed",
+            "toState": "Not needed",
+            "fromState": [
+                "Needed",
+                "Open"
+            ]
+        },
+        {
+            "name": "Reopen",
+            "toState": "Open",
+            "fromState": [
+                "Needed",
+                "Not needed"
+            ]
+        }
+    ],
+    "description": "Open → Needed/Not needed lifecycle for activities"
+}

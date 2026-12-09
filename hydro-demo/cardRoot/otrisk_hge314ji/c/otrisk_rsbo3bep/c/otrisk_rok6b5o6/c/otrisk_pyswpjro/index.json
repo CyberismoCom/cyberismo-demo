@@ -1,0 +1,12 @@
+{
+    "rank": "0|c",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:08:55.619Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Addressing vulnerabilities",
+    "templateCardKey": "secdeva_eicz4rye",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_vulnerability-management_addressing-vulnerabilities",
+    "lastUpdated": "2026-12-09T17:08:55.621Z"
+}

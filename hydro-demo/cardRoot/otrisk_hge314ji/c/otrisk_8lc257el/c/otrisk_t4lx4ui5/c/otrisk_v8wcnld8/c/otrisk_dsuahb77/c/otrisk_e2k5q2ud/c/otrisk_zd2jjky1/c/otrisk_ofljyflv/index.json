@@ -1,0 +1,33 @@
+{
+    "rank": "0|c",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:28.821Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_bidxxy05",
+            "linkDescription": "Power setpoint [PROFINET]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_rp0z2erx",
+            "linkDescription": "Voltage setpoint [PROFINET]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_mqq9uikw",
+            "linkDescription": "Read sensors, drive actuators [PROFINET IO]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Unit control PLC",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:19:07.611Z",
+    "secdeva/fieldTypes/technology": "Siemens S7-1500",
+    "secdeva/fieldTypes/description": "Start/stop sequences and unit interlocks",
+    "labels": [
+        "engineering",
+        "unit-control",
+        "supervisory-control"
+    ]
+}

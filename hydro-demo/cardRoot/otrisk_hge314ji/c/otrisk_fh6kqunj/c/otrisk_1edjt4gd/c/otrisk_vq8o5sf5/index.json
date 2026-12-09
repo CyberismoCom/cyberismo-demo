@@ -1,0 +1,13 @@
+{
+    "rank": "0|aad",
+    "workflowState": "Assigned",
+    "createdAt": "2026-12-09T17:09:32.515Z",
+    "links": [],
+    "cardType": "base/cardTypes/roleAssignment",
+    "title": "Developer",
+    "templateCardKey": "secdeva_8llfo2b7",
+    "base/fieldTypes/informationClassification": "internal",
+    "lastUpdated": "2026-12-09T17:09:32.519Z",
+    "base/fieldTypes/owner": "automation.engineer@example.com",
+    "lastTransitioned": "2026-11-18T09:00:00.000Z"
+}

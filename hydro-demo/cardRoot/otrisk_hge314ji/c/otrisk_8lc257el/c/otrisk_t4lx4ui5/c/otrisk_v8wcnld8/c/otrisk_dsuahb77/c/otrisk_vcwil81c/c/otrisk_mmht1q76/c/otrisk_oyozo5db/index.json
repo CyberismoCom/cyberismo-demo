@@ -1,0 +1,14 @@
+{
+    "rank": "0|d",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:29.781Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Dam field devices",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:18:42.233Z",
+    "secdeva/fieldTypes/description": "L0 reservoir level sensors, gate position encoders, gate hoists",
+    "labels": [
+        "dam-safety"
+    ]
+}

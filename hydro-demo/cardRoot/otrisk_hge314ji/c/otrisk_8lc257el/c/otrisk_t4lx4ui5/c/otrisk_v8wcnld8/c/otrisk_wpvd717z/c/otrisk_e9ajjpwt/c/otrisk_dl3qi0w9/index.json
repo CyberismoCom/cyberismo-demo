@@ -1,0 +1,15 @@
+{
+    "rank": "0|c",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:12.062Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/dataStore",
+    "title": "PLC project backups",
+    "templateCardKey": "secdeva_pvzfnwam",
+    "lastUpdated": "2026-11-07T11:18:40.815Z",
+    "secdeva/fieldTypes/description": "PLC programs, governor and IED settings. Tampering enables process manipulation",
+    "secdeva/fieldTypes/technology": "SMB file share",
+    "labels": [
+        "engineering"
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "name": "base/fieldTypes/assessment",
+    "displayName": "Assessment",
+    "dataType": "enum",
+    "enumValues": [
+        {
+            "enumValue": "open",
+            "enumDisplayValue": "Open",
+            "enumDescription": "Not started. It is not decided yet whether the work is needed"
+        },
+        {
+            "enumValue": "notStarted",
+            "enumDisplayValue": "Not started",
+            "enumDescription": "Needed, but no work has been done yet"
+        },
+        {
+            "enumValue": "inProgress",
+            "enumDisplayValue": "In progress",
+            "enumDescription": "Work has started, but it is not ready yet"
+        },
+        {
+            "enumValue": "ok",
+            "enumDisplayValue": "OK",
+            "enumDescription": "Done, and acceptable"
+        },
+        {
+            "enumValue": "notOk",
+            "enumDisplayValue": "Needs attention",
+            "enumDescription": "Something has failed and needs attention"
+        },
+        {
+            "enumValue": "notApplicable",
+            "enumDisplayValue": "Not needed",
+            "enumDescription": "The work is not needed"
+        }
+    ],
+    "description": "An automatic assessment of the card"
+}

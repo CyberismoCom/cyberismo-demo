@@ -1,0 +1,25 @@
+{
+    "rank": "0|b",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-08T17:41:03.926Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/appliesTo",
+            "cardKey": "otrisk_fkdibesn"
+        },
+        {
+            "linkType": "ismsa/linkTypes/mitigates",
+            "cardKey": "otrisk_ncltdckz"
+        },
+        {
+            "linkType": "ismsa/linkTypes/mitigates",
+            "cardKey": "otrisk_l34ac69w"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/requirement",
+    "title": "Remote vendor access only through the OT DMZ jump host",
+    "templateCardKey": "secdeva_t4mbumzb",
+    "base/fieldTypes/identifier": "secdeva_security_requirement",
+    "lastUpdated": "2026-11-08T17:41:04.169Z",
+    "secdeva/fieldTypes/testingToBypassMitigation": "required"
+}

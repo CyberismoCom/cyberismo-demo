@@ -1,0 +1,5 @@
+Local settings port on the relay front panel, protected by a settings password.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

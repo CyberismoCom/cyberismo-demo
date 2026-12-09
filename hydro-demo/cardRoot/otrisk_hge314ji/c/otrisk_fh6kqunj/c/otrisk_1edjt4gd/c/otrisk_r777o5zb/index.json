@@ -1,0 +1,13 @@
+{
+    "rank": "0|aaan",
+    "workflowState": "Assigned",
+    "createdAt": "2026-12-09T17:09:32.515Z",
+    "links": [],
+    "cardType": "base/cardTypes/roleAssignment",
+    "title": "Product responsible",
+    "templateCardKey": "secdeva_2tocf4tm",
+    "base/fieldTypes/informationClassification": "internal",
+    "lastUpdated": "2026-12-09T17:09:32.518Z",
+    "base/fieldTypes/owner": "plant.manager@example.com",
+    "lastTransitioned": "2026-11-18T09:00:00.000Z"
+}

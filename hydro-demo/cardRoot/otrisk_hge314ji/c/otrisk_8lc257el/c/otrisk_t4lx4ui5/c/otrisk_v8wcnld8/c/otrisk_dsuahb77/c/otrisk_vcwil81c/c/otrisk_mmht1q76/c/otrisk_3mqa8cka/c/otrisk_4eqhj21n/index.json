@@ -1,0 +1,18 @@
+{
+    "rank": "0|b",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T13:49:12.616Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/interface",
+    "title": "Touch screen",
+    "templateCardKey": "secdeva_rnbvi5d5",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "secdeva_document_interface",
+    "secdeva/fieldTypes/interfaceType": "physical",
+    "lastUpdated": "2026-11-07T13:49:12.618Z",
+    "secdeva/fieldTypes/interfacePurpose": [
+        "operational"
+    ],
+    "secdeva/fieldTypes/interfaceAuthentication": "optional",
+    "secdeva/fieldTypes/physicalConnectionCount": 1
+}

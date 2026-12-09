@@ -1,0 +1,73 @@
+selectAll.
+
+result(result).
+
+% The dataflows of the model are classified by trust boundaries in the
+% calculation secdeva/calculations/dataflows.
+secdeva_modelDataflow((A, B, Title)) :-
+     secdeva_dataflow((A, B, Title)), ancestor(A, {{cardKey}}), ancestor(B, {{cardKey}}).
+
+% External dataflows connect an element inside a technical trust boundary with
+% an element outside all of them
+
+childResult(result, D, "externalDataflows") :- secdeva_modelDataflow(D), secdeva_externalDataflow(D, _, _, _).
+field((A, B, Title), "secdeva/fieldTypes/title", Title) :- childResult(result, (A, B, Title), "externalDataflows").
+field(D, "secdeva/fieldTypes/direction", Direction) :- childResult(result, D, "externalDataflows"), secdeva_externalDataflow(D, Direction, _, _).
+field(D, "secdeva/fieldTypes/internalCardKey", Inside) :- childResult(result, D, "externalDataflows"), secdeva_externalDataflow(D, _, Inside, _).
+field(D, "secdeva/fieldTypes/internalTitle", Title) :- childResult(result, D, "externalDataflows"), secdeva_externalDataflow(D, _, Inside, _), field(Inside, "title", Title).
+field(D, "secdeva/fieldTypes/externalCardKey", Outside) :- childResult(result, D, "externalDataflows"), secdeva_externalDataflow(D, _, _, Outside).
+field(D, "secdeva/fieldTypes/externalTitle", Title) :- childResult(result, D, "externalDataflows"), secdeva_externalDataflow(D, _, _, Outside), field(Outside, "title", Title).
+
+% Internal dataflows are the other dataflows whose ends are both inside a trust
+% boundary of any type
+
+childResult(result, D, "internalDataflows") :- secdeva_modelDataflow(D), secdeva_internalDataflow(D).
+field((A, B, Title), "secdeva/fieldTypes/title", Title) :- childResult(result, (A, B, Title), "internalDataflows").
+field((A, B, Title), "secdeva/fieldTypes/sourceCardKey", A) :- childResult(result, (A, B, Title), "internalDataflows").
+field((A, B, Title), "secdeva/fieldTypes/source", Source) :- childResult(result, (A, B, Title), "internalDataflows"), field(A, "title", Source).
+field((A, B, Title), "secdeva/fieldTypes/destinationCardKey", B) :- childResult(result, (A, B, Title), "internalDataflows").
+field((A, B, Title), "secdeva/fieldTypes/destination", Destination) :- childResult(result, (A, B, Title), "internalDataflows"), field(B, "title", Destination).
+
+% Interfaces
+
+childResult(result, Interface, "interfaces") :-
+    field(Interface, "cardType", "secdeva/cardTypes/interface"),
+    field(Interface, "secdeva/fieldTypes/interfaceType", "logical"),
+    ancestor(Interface, {{cardKey}}).
+
+field(Interface, "secdeva/fieldTypes/interfaceElementCardKey", Element) :-
+    childResult(result, Interface, "interfaces"),
+    parent(Interface, Element).
+
+field(Interface, "secdeva/fieldTypes/interfaceElementTitle", Title) :-
+    childResult(result, Interface, "interfaces"),
+    parent(Interface, Element),
+    field(Element, "title", Title).
+
+% Physical ports and connections
+
+childResult(result, PhysicalConnection, "physicalConnections") :-
+    field(PhysicalConnection, "cardType", "secdeva/cardTypes/interface"),
+    field(PhysicalConnection, "secdeva/fieldTypes/interfaceType", "physical"),
+    ancestor(PhysicalConnection, {{cardKey}}).
+
+field(PhysicalConnection, "secdeva/fieldTypes/physicalConnectionElementCardKey", Element) :-
+    childResult(result, PhysicalConnection, "physicalConnections"),
+    parent(PhysicalConnection, Element).
+
+field(PhysicalConnection, "secdeva/fieldTypes/physicalConnectionElementTitle", Title) :-
+    childResult(result, PhysicalConnection, "physicalConnections"),
+    parent(PhysicalConnection, Element),
+    field(Element, "title", Title).
+
+order(2, "externalDataflows", 1, "secdeva/fieldTypes/direction", "ASC").
+order(2, "externalDataflows", 2, "secdeva/fieldTypes/internalTitle", "ASC").
+
+order(2, "internalDataflows", 1, "secdeva/fieldTypes/destination", "ASC").
+order(2, "internalDataflows", 2, "secdeva/fieldTypes/source", "ASC").
+
+order(2, "interfaces", 1, "secdeva/fieldTypes/interfaceElementTitle", "ASC").
+order(2, "interfaces", 2, "title", "ASC").
+
+order(2, "physicalConnections", 1, "secdeva/fieldTypes/physicalConnectionElementTitle", "ASC").
+order(2, "physicalConnections", 2, "title", "ASC").

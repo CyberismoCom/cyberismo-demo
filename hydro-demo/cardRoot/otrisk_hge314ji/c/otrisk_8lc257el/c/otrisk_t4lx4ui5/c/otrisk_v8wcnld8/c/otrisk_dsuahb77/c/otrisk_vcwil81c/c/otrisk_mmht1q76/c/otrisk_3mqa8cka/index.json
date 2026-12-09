@@ -1,0 +1,19 @@
+{
+    "rank": "0|b",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:29.542Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_o5mcevxf",
+            "linkDescription": "Local commands [Modbus TCP]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Dam local HMI",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:18:42.083Z",
+    "labels": [
+        "dam-safety"
+    ]
+}

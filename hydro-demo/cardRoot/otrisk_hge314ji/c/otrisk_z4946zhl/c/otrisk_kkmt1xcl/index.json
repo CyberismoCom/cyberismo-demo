@@ -1,0 +1,15 @@
+{
+    "rank": "0|c",
+    "workflowState": "Passed",
+    "createdAt": "2026-12-09T17:09:04.841Z",
+    "links": [],
+    "cardType": "base/cardTypes/review",
+    "title": "2026-11-20 Review of security issue management - Koskela hydro power plant OT security assessment",
+    "templateCardKey": "secdeva_33evnoxo",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "secdeva_review_manage-defects",
+    "lastUpdated": "2026-12-09T17:09:05.036Z",
+    "base/fieldTypes/owner": "ot.security@example.com",
+    "base/fieldTypes/lastReviewed": "2026-11-20",
+    "lastTransitioned": "2026-11-20T09:00:00.000Z"
+}

@@ -1,0 +1,48 @@
+== Introduction
+
+This document is a review of the vulnerability management for the OT systems of the Koskela hydro power plant. The scope covers the OT DMZ, the plant operations zone, and the control network (L0 to L2).
+
+== Vulnerability management
+
+The goal of the vulnerability management of a technology is to identify and characterize potential security vulnerabilities in the used third-party technologies. Vulnerability management can be based on forming a Software Bill of Materials (SBOM) of the product and using a tool to track new vulnerabilities based on the SBOM, or on using a tool that tracks vulnerabilities based on the binary of the product.
+
+The plant does not develop its own products, and the vendors do not deliver an SBOM for most systems. The vulnerability management is based on the inventory of the OT devices and software:
+
+* The OT security manager keeps an inventory of the OT devices, with their firmware and software versions. The inventory is compared every week with the advisories of the vendors, the US CISA ICS advisories, and the advisories of the National Cyber Security Centre Finland.
+* The inventory records the versions in use at the plant. It also marks the versions that the vendors no longer support.
+* The OT security manager checks the new advisories every week. The automation engineer assesses the effect on the plant within two weeks. A critical vulnerability in a system that is reachable from outside the control network is assessed within two days.
+* The automation engineer receives the security advisories of the control system vendors through their customer portals. The IT manager follows the advisories for the servers, the firewalls, and the remote access VPN gateway.
+
+== Review checklist
+
+Set the result of each item in the table. A Deviation or Not applicable result needs a comment. Put links to the evidence in the comment.
+
+{{#report}}
+  "name": "base/reports/checklist"
+{{/report}}
+
+You can add your own items to the checklist.
+
+{{#createCards}}
+  "template": "base/templates/checklistItem",
+  "buttonLabel": "Add a checklist item"
+{{/createCards}}
+
+== Review notes
+
+The inventory of the OT devices is kept in the ERP and maintenance system.
+
+The OT security manager reviewed the vulnerability management on 18 November 2026 with the automation engineer and the IT manager. The results of the checklist items are:
+
+* Reporting findings as security issues: passed. A vulnerability that needs a fix at the plant is tracked as a work order in the ERP and maintenance system. A finding in the design of the plant is recorded as a security issue.
+* Addressing vulnerabilities: deviation. Firmware updates for the unit control PLCs wait for the maintenance outage in May 2027. The plant manager accepted the delay, because the PLCs are not reachable from outside the control network.
+* Supplier information: deviation. The governor vendor does not publish security advisories for the 4G service router.
+* Coverage of technologies: deviation. The inventory does not include the 4G service router, because the governor vendor manages it.
+
+The last two deviations go away when the router is removed (see the security issue about the vendor 4G modem).
+
+== Identified security issues from this review
+
+{{#report}}
+  "name": "secdeva/reports/reportSecurityIssue"
+{{/report}}

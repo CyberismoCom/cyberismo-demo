@@ -1,0 +1,14 @@
+{
+    "rank": "0|d",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:11.944Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/dataStore",
+    "title": "Process history archive",
+    "templateCardKey": "secdeva_pvzfnwam",
+    "lastUpdated": "2026-11-07T11:19:06.937Z",
+    "secdeva/fieldTypes/description": "Measurements, alarms and events. Integrity-critical for incident analysis and dam safety records",
+    "labels": [
+        "business-data"
+    ]
+}

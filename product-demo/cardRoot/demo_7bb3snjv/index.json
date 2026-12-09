@@ -1,0 +1,14 @@
+{
+    "rank": "0|i",
+    "workflowState": "Draft",
+    "createdAt": "2026-12-09T16:35:00.475Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/project2",
+    "title": "Gateway v2",
+    "templateCardKey": "secdeva_hfh3g4u2",
+    "base/fieldTypes/adoptionStep": "step1",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "secdeva_project",
+    "secdeva/fieldTypes/guidedSetUp": true,
+    "lastUpdated": "2026-12-09T16:35:00.477Z"
+}

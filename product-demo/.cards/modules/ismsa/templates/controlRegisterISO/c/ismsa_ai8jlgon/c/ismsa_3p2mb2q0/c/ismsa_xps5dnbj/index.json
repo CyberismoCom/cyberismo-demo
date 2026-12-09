@@ -1,0 +1,10 @@
+{
+    "title": "5.30 ICT readiness for business continuity",
+    "cardType": "ismsa/cardTypes/control",
+    "workflowState": "Open",
+    "rank": "0|aazr",
+    "base/fieldTypes/informationClassification": "internal",
+    "ismsa/fieldTypes/controlOrigin": "iso27001y2022Control",
+    "links": [],
+    "lastUpdated": "2026-08-16T20:13:38.661Z"
+}

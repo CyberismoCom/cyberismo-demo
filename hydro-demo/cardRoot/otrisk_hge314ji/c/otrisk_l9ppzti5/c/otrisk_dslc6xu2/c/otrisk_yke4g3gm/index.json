@@ -1,0 +1,17 @@
+{
+    "rank": "0|g",
+    "workflowState": "Needed",
+    "createdAt": "2026-11-08T17:31:15.055Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Perform penetration testing",
+    "templateCardKey": "secdeva_batir02o",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/adoptionStep": "step2",
+    "base/fieldTypes/identifier": "secdeva_control_penetration-testing",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/reviewMonth": "october",
+    "lastUpdated": "2026-11-08T17:31:15.080Z",
+    "base/fieldTypes/justification": "A penetration test of the remote access is planned for the test environment.",
+    "lastTransitioned": "2026-11-12T09:00:00.000Z"
+}

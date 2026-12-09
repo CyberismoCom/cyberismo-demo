@@ -1,0 +1,11 @@
+{
+    "title": "EU CRA Article 19 (8): Obligations of importers",
+    "cardType": "ismsa/cardTypes/complianceRequirement",
+    "workflowState": "",
+    "rank": "0|h",
+    "base/fieldTypes/informationClassification": "public",
+    "base/fieldTypes/identifier": "eucra_compliance-requirement_article-19-8",
+    "ismsa/fieldTypes/requirementOrigin": "Regulation (EU) 2024/2847 Cyber Resilience Act",
+    "links": [],
+    "lastUpdated": "2026-08-16T20:45:38.651Z"
+}

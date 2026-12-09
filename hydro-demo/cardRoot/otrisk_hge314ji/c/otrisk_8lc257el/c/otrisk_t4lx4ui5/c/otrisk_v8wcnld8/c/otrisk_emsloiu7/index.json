@@ -1,0 +1,32 @@
+{
+    "rank": "0|g",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:30.142Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_nikqfvo2",
+            "linkDescription": "Monitor and control [SCADA client]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_d2hjjs57",
+            "linkDescription": "Local operation [touch panel]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_4eqhj21n",
+            "linkDescription": "Local operation [touch panel]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/person",
+    "title": "Control room operator",
+    "templateCardKey": "secdeva_y83ovmvi",
+    "lastUpdated": "2026-11-07T11:19:07.539Z",
+    "secdeva/fieldTypes/description": "Operates the plant from the control room and local panels",
+    "labels": [
+        "unit-control",
+        "dam-safety",
+        "supervisory-control"
+    ]
+}

@@ -1,0 +1,5 @@
+Local operator panel at the dam.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

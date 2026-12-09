@@ -1,0 +1,57 @@
+{
+    "rank": "0|b",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:11.480Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_gko8wc0f",
+            "linkDescription": "Fetch updates [HTTPS]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_zeawxjbk",
+            "linkDescription": "Setpoints and telemetry [IEC 104]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_szwgroyq",
+            "linkDescription": "Authenticate [Kerberos]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_awgmz7qv",
+            "linkDescription": "Commands and status [S7comm+]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_o5mcevxf",
+            "linkDescription": "Gate commands and status [Modbus TCP]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_zbmnjtj8",
+            "linkDescription": "Switchyard control [IEC 61850 MMS]"
+        },
+        {
+            "linkType": "ismsa/linkTypes/presentsRisk",
+            "cardKey": "otrisk_qlsplgiu"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "SCADA server",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-12-09T17:15:58.979Z",
+    "secdeva/fieldTypes/technology": "Hitachi Energy MicroSCADA X",
+    "secdeva/fieldTypes/description": "Plant-wide supervision and control, alarms",
+    "labels": [
+        "remote-access",
+        "unit-control",
+        "dam-safety",
+        "grid-interface",
+        "business-data",
+        "patching",
+        "supervisory-control",
+        "engineering"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "rank": "0|f",
+    "workflowState": "Not needed",
+    "createdAt": "2026-11-08T17:31:15.055Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Protect the integrity of releases",
+    "templateCardKey": "secdeva_8nil3vzn",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/adoptionStep": "step2",
+    "base/fieldTypes/identifier": "secdeva_control_integrity-protection-of-release",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/reviewMonth": "june",
+    "lastUpdated": "2026-11-08T17:31:15.092Z",
+    "base/fieldTypes/justification": "The plant does not publish releases. The integrity of vendor updates is checked in the patch process.",
+    "lastTransitioned": "2026-11-12T09:00:00.000Z"
+}

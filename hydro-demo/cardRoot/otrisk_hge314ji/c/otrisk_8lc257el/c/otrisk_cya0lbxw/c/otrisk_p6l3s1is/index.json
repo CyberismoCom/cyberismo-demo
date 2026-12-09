@@ -1,0 +1,15 @@
+{
+    "rank": "0|b",
+    "workflowState": "Closed as done",
+    "createdAt": "2026-12-09T17:09:41.744Z",
+    "links": [],
+    "cardType": "base/cardTypes/reviewTask",
+    "title": "Document review - Security context",
+    "templateCardKey": "secdeva_5ltrfy5v",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "lastUpdated": "2026-12-09T17:09:41.747Z",
+    "base/fieldTypes/owner": "automation.engineer@example.com",
+    "base/fieldTypes/lastReviewed": "2026-11-10",
+    "lastTransitioned": "2026-11-10T09:00:00.000Z"
+}

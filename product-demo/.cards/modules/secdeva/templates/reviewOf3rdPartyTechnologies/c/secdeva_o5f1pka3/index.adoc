@@ -1,0 +1,32 @@
+== Introduction
+
+This document is a review of third-party technologies. This review focuses on the selection and documentation of the technologies. Vulnerabilities are reviewed separately.
+
+== Review
+
+The following major third-party technologies have been identified:
+
+{{#report}}
+  "name": "secdeva/reports/projectTechnologies"
+{{/report}}
+
+== Review checklist
+
+Set the result of each item in the table. A Deviation or Not applicable result needs a comment. Put links to the evidence in the comment.
+
+{{#report}}
+  "name": "base/reports/checklist"
+{{/report}}
+
+You can add your own items to the checklist.
+
+{{#createCards}}
+  "template": "base/templates/checklistItem",
+  "buttonLabel": "Add a checklist item"
+{{/createCards}}
+
+== Identified security issues from this review
+
+{{#report}}
+  "name": "secdeva/reports/reportSecurityIssue"
+{{/report}}

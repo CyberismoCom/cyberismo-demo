@@ -1,0 +1,23 @@
+This demo shows how IoT Company, a device manufacturer of about 60 people, manages the security of its organisation with Cyberismo. The company runs a governance programme: its documents, reviews, roles, assets, and risks. Follow the steps below in any order.
+
+The same company manages the security of its products in the demo "Product security and the EU CRA". Open it from the project list.
+
+== See where the company stands
+
+Open {{#xref}}"cardKey":"isms_l5k4ybm6"{{/xref}}. The dashboard shows the progress of each area and the next steps. Click a tile to open the next activity.
+
+== Check an activity and its evidence
+
+Open {{#xref}}"cardKey":"isms_gp17djr7"{{/xref}}. The activity shows its planned evidence, and the automated checks explain its assessment. A document is valid when it is approved and its review is done.
+
+== Read a policy
+
+Open {{#xref}}"cardKey":"isms_s2gpc8nn"{{/xref}}. The owner, the approver, and the approval date are on the card, and the review task records the last review.
+
+== Trace a risk
+
+The risk {{#xref}}"cardKey":"isms_t08tuwtc"{{/xref}} comes from the data platform and the customer runtime data. Activities of the governance programme mitigate it. See all the risks in {{#xref}}"cardKey":"isms_l7ij90ok"{{/xref}}.
+
+== Give feedback
+
+See https://docs.cyberismo.com/cards/docs_i13qzif0.html[Cyberismo documentation] for ways to give feedback and to join the discussion.

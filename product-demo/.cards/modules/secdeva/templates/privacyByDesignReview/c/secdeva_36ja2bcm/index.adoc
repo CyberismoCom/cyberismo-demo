@@ -1,0 +1,82 @@
+== Introduction
+
+This page documents the results of a privacy by design review.
+
+== Personal data processed in the product
+
+[NOTE]
+.Review instructions
+====
+Ensure that all personal data processed or stored by the product is listed in the table below. The entries must also justify why it is necessary to process this data, and when the data can be removed.
+
+Personal data is information that relates to an identified or identifiable individual. Information is personal data even when identification of the individual requires combining information from other sources.
+
+Examples of personal data
+
+* Name and username.
+* identification number;
+* location data; and
+* an online identifier such as a cookie or an IP address
+
+Examples of justification:
+
+* Access control and audit trail, which are necessary to protect the integrity of the system and for audit purposes during its life cycle
+* History of user collaboration such as messages, diary entries, case descriptions, which are necessary for ensuring that the history of the system is known for audit purposes and for future system improvement
+
+Examples of when the data shall be removed
+
+* The data is necessary during the complete lifetime of the system, and it shall be removed upon system disposal
+
+If the product does not process any personal data, then you can add a single row that states this fact.
+====
+
+[width="100%",cols="20%,41%,39%",options="header",]
+|===
+| *Personal data* | *Justification for processing or storing* | *When the data shall be removed
+(When there is no longer a legal basis)*
+| (example data)
+| (example justification)
+| (example of when the data shall be removed)
+|===
+
+== Review checklist
+
+[NOTE]
+.Review instructions
+====
+Set the result of each item in the table. A Deviation or Not applicable result needs a comment. Put links to the evidence in the comment. On the next reviews, make sure that the results are still up to date.
+
+If the product does not process any personal data, you can set the result of all items to Not applicable.
+
+If you find security issues, report them with the button in the section "Security issues".
+====
+
+{{#report}}
+  "name": "base/reports/checklist"
+{{/report}}
+
+You can add your own items to the checklist.
+
+{{#createCards}}
+  "template": "base/templates/checklistItem",
+  "buttonLabel": "Add a checklist item"
+{{/createCards}}
+
+== Security issues
+
+{{#report}}
+  "name": "secdeva/reports/reportSecurityIssue"
+{{/report}}
+
+== Appendix: Data protection impact assessments
+
+DPIA is required in the following cases:
+
+* product uses systematic and extensive profiling or automated decision-making to make significant decisions about people
+* product monitors a publicly accessible place on a large scale
+* product combines, compares or matches personal data from multiple sources
+* product processes genetic or biometric data for the purpose of uniquely identifying a natural person
+* product tracks an individual's online or offline location or behaviour
+* product processes sensitive personal data or data of highly personal nature
+* product uses new technologies
+* if one suspects the application may need to process personal data in a manner that is not typical for organization application portfolio

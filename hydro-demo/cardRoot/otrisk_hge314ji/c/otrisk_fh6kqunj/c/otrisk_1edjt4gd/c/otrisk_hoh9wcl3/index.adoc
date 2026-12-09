@@ -1,0 +1,5 @@
+Provides security expertise and guidance to the development team.
+
+This card assigns a person to a role. Add the assignee in the *Owner* field.
+
+In this assessment, the security advisor is the OT security manager, ot.security@example.com. The OT security manager owns the assessment and guides the plant staff in IEC 62443-3-2 and IEC 62443-3-3.

@@ -1,0 +1,88 @@
+The diagrams on this page are drawn top-down by Purdue level. The zones are stacked in the order of the navigation tree: enterprise (L4–L5), OT DMZ (L3.5), plant operations (L3) and control zones (L0–L2). Persons and external entities are placed in the highest row of the elements they connect to.
+
+== Zones and conduits
+
+Each zone is collapsed to a single box. The dataflows between two boxes are merged into one conduit, as in IEC 62443-3-2.
+
+{{#graph}}
+  "model": "secdeva/graphModels/dataflow",
+  "view": "secdeva/graphViews/zones"
+{{/graph}}
+
+== Remote access
+
+Interactive access paths into OT for plant engineers and vendors.
+
+{{#graph}}
+  "model": "secdeva/graphModels/dataflow",
+  "view": "secdeva/graphViews/label",
+  "labels": ["remote-access"]
+{{/graph}}
+
+== Engineering and configuration changes
+
+Paths that can change PLC programs, governor parameters and IED settings.
+
+{{#graph}}
+  "model": "secdeva/graphModels/dataflow",
+  "view": "secdeva/graphViews/label",
+  "labels": ["engineering"]
+{{/graph}}
+
+== Supervisory control
+
+Plant-wide supervision from the control room via the SCADA server.
+
+{{#graph}}
+  "model": "secdeva/graphModels/dataflow",
+  "view": "secdeva/graphViews/label",
+  "labels": ["supervisory-control"]
+{{/graph}}
+
+== Generating unit control
+
+Control of one generating unit: sequences, governor, excitation and protection.
+
+{{#graph}}
+  "model": "secdeva/graphModels/dataflow",
+  "view": "secdeva/graphViews/label",
+  "labels": ["unit-control"]
+{{/graph}}
+
+== Dam safety
+
+Spillway gate control, which is safety-critical for flood discharge.
+
+{{#graph}}
+  "model": "secdeva/graphModels/dataflow",
+  "view": "secdeva/graphViews/label",
+  "labels": ["dam-safety"]
+{{/graph}}
+
+== Grid interface
+
+Setpoints from the transmission system operator and switchyard control.
+
+{{#graph}}
+  "model": "secdeva/graphModels/dataflow",
+  "view": "secdeva/graphViews/label",
+  "labels": ["grid-interface"]
+{{/graph}}
+
+== Process data to business systems
+
+Process history flowing from L3 through the DMZ to enterprise consumers.
+
+{{#graph}}
+  "model": "secdeva/graphModels/dataflow",
+  "view": "secdeva/graphViews/label",
+  "labels": ["business-data"]
+{{/graph}}
+
+== Patch and antivirus distribution
+
+{{#graph}}
+  "model": "secdeva/graphModels/dataflow",
+  "view": "secdeva/graphViews/label",
+  "labels": ["patching"]
+{{/graph}}

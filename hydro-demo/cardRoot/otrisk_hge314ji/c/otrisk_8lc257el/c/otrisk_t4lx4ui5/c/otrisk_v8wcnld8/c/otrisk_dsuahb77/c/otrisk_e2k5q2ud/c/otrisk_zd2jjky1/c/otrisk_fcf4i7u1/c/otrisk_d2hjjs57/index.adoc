@@ -1,0 +1,5 @@
+Local operator panel in the powerhouse.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

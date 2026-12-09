@@ -1,0 +1,38 @@
+== Introduction
+
+This document is a review of threat mitigation testing.
+
+=== Scope of testing
+
+The scope of threat mitigation testing includes the security issues that have been linked to this card with 'tests' links.
+
+#TODO: Link the security issues that are in scope to this card.#
+
+{{#createLinks}}
+  "buttonLabel": "Link security issues",
+  "linkType": "secdeva/linkTypes/tests",
+  "direction": "outbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, "secdeva/cardTypes/securityIssue").
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Goal of testing
+
+The goal of threat mitigation testing is to test the effectiveness of the mitigation for a threat. In practice this means that each implemented mitigation will be tested as to
+
+* Whether it works as designed
+* Whether it is possible to bypass it
+
+=== Documentation and reporting
+
+#TODO: Add a link or an attachment to the detailed test plan and test results, for example to a test management system or to automated tests. If you're tracking manual testing in this tool, then describe the test plan and the test results here.#
+
+== Identified security issues
+
+{{#report}}
+  "name": "secdeva/reports/reportSecurityIssue"
+{{/report}}

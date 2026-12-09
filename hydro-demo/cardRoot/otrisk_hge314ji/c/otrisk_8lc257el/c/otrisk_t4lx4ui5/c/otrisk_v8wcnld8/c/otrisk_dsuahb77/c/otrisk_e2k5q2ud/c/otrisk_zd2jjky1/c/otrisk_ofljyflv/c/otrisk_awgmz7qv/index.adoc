@@ -1,0 +1,5 @@
+The access protection level and TLS (TIA Portal V17 and later) are to be verified.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

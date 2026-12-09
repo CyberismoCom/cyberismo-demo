@@ -1,0 +1,21 @@
+{
+    "rank": "0|c",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:30.261Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_9t2u2am0",
+            "linkDescription": "Remote desktop [RDP]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/person",
+    "title": "Plant engineer",
+    "templateCardKey": "secdeva_y83ovmvi",
+    "lastUpdated": "2026-11-07T11:19:07.902Z",
+    "secdeva/fieldTypes/description": "Utility automation engineer on the corporate network",
+    "labels": [
+        "remote-access",
+        "engineering"
+    ]
+}

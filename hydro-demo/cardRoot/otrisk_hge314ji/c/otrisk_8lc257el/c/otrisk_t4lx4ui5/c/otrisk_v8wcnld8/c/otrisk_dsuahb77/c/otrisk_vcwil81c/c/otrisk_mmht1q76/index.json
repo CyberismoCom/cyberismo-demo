@@ -1,0 +1,11 @@
+{
+    "rank": "0|e",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T13:53:46.028Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Dam control system",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T13:53:46.030Z",
+    "secdeva/fieldTypes/description": "Spillway gate control"
+}

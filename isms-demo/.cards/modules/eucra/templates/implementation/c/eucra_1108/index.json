@@ -1,0 +1,12 @@
+{
+    "cardType": "base/cardTypes/annualTask",
+    "title": "Review technical documentation",
+    "workflowState": "",
+    "rank": "0|zz",
+    "lastUpdated": "2026-08-16T20:45:38.673Z",
+    "links": [],
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "base/fieldTypes/adoptionStep": "step2",
+    "base/fieldTypes/identifier": "eucra_control_technical-documentation-review"
+}

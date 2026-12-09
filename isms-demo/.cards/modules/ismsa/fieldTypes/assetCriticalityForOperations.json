@@ -1,0 +1,20 @@
+{
+    "name": "ismsa/fieldTypes/assetCriticalityForOperations",
+    "displayName": "Overall asset criticality",
+    "dataType": "enum",
+    "enumValues": [
+        {
+            "enumValue": "high",
+            "enumDisplayValue": "High"
+        },
+        {
+            "enumValue": "medium",
+            "enumDisplayValue": "Medium"
+        },
+        {
+            "enumValue": "low",
+            "enumDisplayValue": "Low"
+        }
+    ],
+    "description": "The overall criticality of this asset, taking into account the criticality of its confidentiality, integrity and availability, and its criticality for health, safety and environment."
+}

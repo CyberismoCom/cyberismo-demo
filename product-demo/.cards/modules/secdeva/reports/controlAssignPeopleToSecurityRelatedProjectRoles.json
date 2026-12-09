@@ -1,0 +1,6 @@
+{
+    "name": "secdeva/reports/controlAssignPeopleToSecurityRelatedProjectRoles",
+    "displayName": "Activity - Assign people to security-related project roles",
+    "description": "The content of the activity 'Assign people to security-related project roles'",
+    "category": "Secure development"
+}

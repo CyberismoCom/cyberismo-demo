@@ -1,0 +1,6 @@
+{
+    "name": "secdeva/reports/controlDocumentProductSecurityContext",
+    "displayName": "Activity - Document product security context",
+    "description": "The content of the activity 'Document product security context'",
+    "category": "Secure development"
+}

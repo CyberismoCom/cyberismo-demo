@@ -1,0 +1,40 @@
+== Introduction
+
+This document records a review of the choice of activities for the security project. The purpose of this review is to verify that a security specialist has assessed the need for each activity based on the project's risk profile, and that the decisions have been appropriately justified.
+
+TIP: You can see a summary of the decisions in the Activities list, see {{#report}}"name": "secdeva/reports/xref", "identifier": "secdeva_register_internal-controls"{{/report}}.
+
+== Review checklist
+
+Set the result of each item in the table. A Deviation or Not applicable result needs a comment. Put links to the evidence in the comment.
+
+{{#report}}
+  "name": "base/reports/checklist"
+{{/report}}
+
+You can add your own items to the checklist.
+
+{{#createCards}}
+  "template": "base/templates/checklistItem",
+  "buttonLabel": "Add a checklist item"
+{{/createCards}}
+
+== Review notes
+
+The OT security manager reviewed the choice of activities on 20 November 2026 with the automation engineer. The results of the checklist items are:
+
+* Consistency with the risk level: passed.
+* Security context: passed. The activities follow from the security context and from the zone model of IEC 62443-3-2.
+* Assessment of each activity: passed.
+* Up-to-date choice of activities: passed. The choice was made in November 2026, at the start of the assessment.
+* Justification of the activities that are not needed: passed.
+
+The plant does not develop software, so the activities for code, such as static code analysis, manual code review, and tests of input validation and error handling, are not needed. The vendors are responsible for these activities in their own products. Privacy by design is not needed, because the OT systems do not process personal data other than user accounts.
+
+Penetration testing is needed. It is limited to the OT DMZ and the remote access path, and it is done when the units are not running, so that it does not disturb the control of the plant.
+
+== Identified security issues from this review
+
+{{#report}}
+  "name": "secdeva/reports/reportSecurityIssue"
+{{/report}}

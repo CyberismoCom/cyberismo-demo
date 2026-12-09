@@ -1,0 +1,17 @@
+== Role assignments
+
+Assign people to the security-related roles by editing the child cards. Add new role assignments, as needed.
+
+{{#report}}
+  "name": "secdeva/reports/reportRoleAssignment"
+{{/report}}
+
+== Role assignment review
+
+* Check that all the required roles have been assigned
+* Ensure that the nominations are up to date.
+* If needed, confirm with the assignee that they are aware of this role assignment.
+
+This card can be marked as *Passed* if the role assignments are complete and up to date. Otherwise, mark the card as *Failed*.
+
+The OT security manager reviewed the role assignments on 16 November 2026. All seven roles are assigned. Each assignee confirmed the role by email. The plant does not develop software, so the developer role covers changes to the configuration of the OT systems.

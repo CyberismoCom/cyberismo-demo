@@ -1,0 +1,20 @@
+{
+    "rank": "0|e",
+    "workflowState": "Draft",
+    "createdAt": "2026-12-09T17:15:09.735Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/appliesTo",
+            "cardKey": "otrisk_fp3avj1p"
+        },
+        {
+            "linkType": "ismsa/linkTypes/mitigates",
+            "cardKey": "otrisk_urhfmgvm"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/requirement",
+    "title": "Commands on the IEC 104 link are accepted only within the agreed limits",
+    "templateCardKey": "secdeva_t4mbumzb",
+    "base/fieldTypes/identifier": "secdeva_security_requirement",
+    "lastUpdated": "2026-12-09T17:15:56.567Z"
+}

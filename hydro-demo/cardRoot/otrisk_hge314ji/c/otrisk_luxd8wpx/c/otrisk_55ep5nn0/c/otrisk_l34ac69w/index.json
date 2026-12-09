@@ -1,0 +1,20 @@
+{
+    "rank": "0|b",
+    "workflowState": "Open",
+    "createdAt": "2026-11-08T17:40:41.431Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/increasesRisk",
+            "cardKey": "otrisk_ncltdckz"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/securityIssue",
+    "title": "Vendor 4G modem bypasses the OT DMZ",
+    "templateCardKey": "secdeva_acdtwvmg",
+    "secdeva/fieldTypes/securityIssueCategory": "flaw",
+    "lastUpdated": "2026-11-08T17:40:41.434Z",
+    "secdeva/fieldTypes/severity": "high",
+    "secdeva/fieldTypes/severityJustification": "Gives a direct path from the internet to a level 1 controller of the turbine, without the DMZ, the jump host or session recording.",
+    "secdeva/fieldTypes/rootCauseCategory": "thirdParty",
+    "secdeva/fieldTypes/rootCauseJustification": "Installed by the governor vendor for remote support, outside the plant's remote access process."
+}

@@ -1,0 +1,10 @@
+{
+    "cardType": "base/cardTypes/controlledDocument",
+    "title": "Attack surface specification - (Scope)",
+    "workflowState": "",
+    "rank": "0|a",
+    "lastUpdated": "2026-08-16T20:45:38.625Z",
+    "links": [],
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "eucra_document_attack-surface"
+}

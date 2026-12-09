@@ -1,0 +1,6 @@
+{
+    "name": "secdeva/reports/controlManageThreatModels",
+    "displayName": "Activity - Manage threat models",
+    "description": "The content of the activity 'Manage threat models'",
+    "category": "Secure development"
+}

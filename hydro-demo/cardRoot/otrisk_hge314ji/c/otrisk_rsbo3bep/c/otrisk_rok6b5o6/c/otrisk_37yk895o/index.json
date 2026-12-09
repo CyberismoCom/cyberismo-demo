@@ -1,0 +1,12 @@
+{
+    "rank": "0|b",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:08:55.619Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Coverage of technologies",
+    "templateCardKey": "secdeva_w2i89bfl",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_vulnerability-management_coverage-of-technologies",
+    "lastUpdated": "2026-12-09T17:08:55.623Z"
+}

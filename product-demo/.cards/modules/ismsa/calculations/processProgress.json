@@ -1,0 +1,5 @@
+{
+    "name": "ismsa/calculations/processProgress",
+    "displayName": "Process progress",
+    "description": "Calculates Documents list progress from controlled document approval states"
+}

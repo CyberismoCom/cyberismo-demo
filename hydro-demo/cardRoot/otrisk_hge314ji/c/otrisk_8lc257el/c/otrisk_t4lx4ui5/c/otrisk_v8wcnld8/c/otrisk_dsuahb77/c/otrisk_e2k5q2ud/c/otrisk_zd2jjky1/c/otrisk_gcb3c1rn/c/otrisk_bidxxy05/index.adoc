@@ -1,0 +1,5 @@
+Cyclic setpoints from the unit control PLC.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

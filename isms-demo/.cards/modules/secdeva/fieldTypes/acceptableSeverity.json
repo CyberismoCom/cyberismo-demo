@@ -1,0 +1,28 @@
+{
+    "name": "secdeva/fieldTypes/acceptableSeverity",
+    "displayName": "Acceptable severity",
+    "dataType": "enum",
+    "enumValues": [
+        {
+            "enumValue": "none",
+            "enumDisplayValue": "None"
+        },
+        {
+            "enumValue": "low",
+            "enumDisplayValue": "Low"
+        },
+        {
+            "enumValue": "medium",
+            "enumDisplayValue": "Medium"
+        },
+        {
+            "enumValue": "high",
+            "enumDisplayValue": "High"
+        },
+        {
+            "enumValue": "critical",
+            "enumDisplayValue": "Critical"
+        }
+    ],
+    "description": "If the severity of a security issue is higher than acceptable severity, then risk cannot be accepted."
+}

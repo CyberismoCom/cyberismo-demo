@@ -1,0 +1,49 @@
+{
+    "rank": "0|b",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:11.710Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_gko8wc0f",
+            "linkDescription": "Fetch updates [HTTPS]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_szwgroyq",
+            "linkDescription": "Authenticate [Kerberos]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_dl3qi0w9",
+            "linkDescription": "Store projects [SMB]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_awgmz7qv",
+            "linkDescription": "Download program [S7comm+]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_o5mcevxf",
+            "linkDescription": "Download program [Modbus/UMAS]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_avp5ozxr",
+            "linkDescription": "Parameterise [vendor protocol]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Engineering workstation",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:19:07.312Z",
+    "secdeva/fieldTypes/technology": "Siemens TIA Portal, vendor tools",
+    "secdeva/fieldTypes/description": "Programs PLCs and parameterises governor and IEDs",
+    "labels": [
+        "remote-access",
+        "engineering",
+        "dam-safety",
+        "patching"
+    ]
+}

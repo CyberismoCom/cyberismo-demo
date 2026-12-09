@@ -1,0 +1,20 @@
+{
+    "rank": "0|d",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:11.251Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_2x0bhc6x",
+            "linkDescription": "Download updates [HTTPS]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Patch and antivirus server",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:19:07.157Z",
+    "secdeva/fieldTypes/technology": "WSUS, AV update relay",
+    "labels": [
+        "patching"
+    ]
+}

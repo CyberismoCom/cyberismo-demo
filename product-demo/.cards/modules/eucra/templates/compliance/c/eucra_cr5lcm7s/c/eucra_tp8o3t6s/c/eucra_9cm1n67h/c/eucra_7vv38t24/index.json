@@ -1,0 +1,11 @@
+{
+    "title": "EU CRA Annex I (2) (1): Identify and document vulnerabilities and draw up an SBOM",
+    "cardType": "ismsa/cardTypes/complianceRequirement",
+    "workflowState": "",
+    "rank": "0|a",
+    "base/fieldTypes/informationClassification": "public",
+    "base/fieldTypes/identifier": "eucra_compliance-requirement_annex-I-2-1",
+    "ismsa/fieldTypes/requirementOrigin": "Regulation (EU) 2024/2847 Cyber Resilience Act",
+    "links": [],
+    "lastUpdated": "2026-08-16T20:45:38.642Z"
+}

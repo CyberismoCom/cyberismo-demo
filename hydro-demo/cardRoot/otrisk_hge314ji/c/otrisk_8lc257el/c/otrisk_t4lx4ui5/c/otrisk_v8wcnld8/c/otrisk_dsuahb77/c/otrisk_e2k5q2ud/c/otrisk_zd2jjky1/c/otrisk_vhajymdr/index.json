@@ -1,0 +1,25 @@
+{
+    "rank": "0|f",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:29.187Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_mqq9uikw",
+            "linkDescription": "Trip generator breaker [hardwired]"
+        },
+        {
+            "linkType": "ismsa/linkTypes/presentsRisk",
+            "cardKey": "otrisk_4zuosn9c"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Generator protection relay",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-12-09T17:16:00.200Z",
+    "secdeva/fieldTypes/technology": "IEC 61850 protection IED",
+    "labels": [
+        "unit-control",
+        "grid-interface"
+    ]
+}

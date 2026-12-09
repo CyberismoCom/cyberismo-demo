@@ -1,0 +1,28 @@
+{
+    "rank": "0|b",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T16:46:34.980Z",
+    "links": [
+        {
+            "linkType": "ismsa/linkTypes/presentsRisk",
+            "cardKey": "isms_t08tuwtc"
+        }
+    ],
+    "cardType": "ismsa/cardTypes/assetSupplier",
+    "title": "Amazon Web Services",
+    "templateCardKey": "ismsa_ydmkvdjt",
+    "ismsa/fieldTypes/assetHse": "low",
+    "lastUpdated": "2026-12-09T16:47:48.549Z",
+    "lastTransitioned": "2026-04-20T09:00:00.000Z",
+    "base/fieldTypes/owner": "architect@example.com",
+    "ismsa/fieldTypes/assetConfidentiality": "medium",
+    "ismsa/fieldTypes/assetIntegrity": "high",
+    "ismsa/fieldTypes/assetAvailability": "high",
+    "ismsa/fieldTypes/assetCriticalityForOperations": "high",
+    "ismsa/fieldTypes/assetRiskEvaluationNeeded": "yes",
+    "ismsa/fieldTypes/assetCompliance": "high",
+    "ismsa/fieldTypes/assetPersonalInformation": "none",
+    "ismsa/fieldTypes/assetContactDetails": "Through the AWS support console. The account manager is listed in the supplier agreement.",
+    "ismsa/fieldTypes/assetProvidedServices": "Hosting of the IoT Company data platform: compute, databases, storage, and key management.",
+    "base/fieldTypes/informationClassification": "internal"
+}

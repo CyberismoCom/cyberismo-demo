@@ -1,0 +1,5 @@
+SCADA client workstations in the control room.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

@@ -1,0 +1,26 @@
+{
+    "rank": "0|b",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:29.902Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_qypou2iq",
+            "linkDescription": "Events and settings [IEC 61850 MMS]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_bcv2b5or",
+            "linkDescription": "Control and events [IEC 61850 MMS]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Station gateway",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:19:07.385Z",
+    "secdeva/fieldTypes/technology": "IEC 61850 station gateway",
+    "labels": [
+        "grid-interface",
+        "supervisory-control"
+    ]
+}

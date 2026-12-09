@@ -1,0 +1,95 @@
+{{#graph}}
+  "model": "secdeva/graphModels/assetsRisksControls",
+  "view": "ismsa/graphViews/risk"
+{{/graph}}
+
+== Risk description
+
+=== Related assets
+
+The SCADA server, the process historian, the engineering workstation, and the OT domain controller in the plant operations zone. The paths from the enterprise zone go through the jump host, the historian mirror, and the patch and antivirus server in the OT DMZ.
+
+{{#createLinks}}
+  "buttonLabel": "Link affected assets",
+  "linkType": "ismsa/linkTypes/presentsRisk",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), secdeva_dataflowElement(X).
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, ("secdeva/cardTypes/threatModel"; "ismsa/cardTypes/asset"; "ismsa/cardTypes/assetData"; "ismsa/cardTypes/assetDevice"; "ismsa/cardTypes/assetInformationSystem"; "ismsa/cardTypes/assetSupplier")).
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Threat
+
+Ransomware enters the enterprise network, for example through a phishing email or a stolen VPN account. The attacker then moves into the OT network through the OT DMZ and encrypts the SCADA servers and the engineering workstation.
+
+=== Potential vulnerabilities
+
+The firewall between the enterprise zone and the OT DMZ allows more traffic than the data flows need. Some administrators use the same password in the corporate domain and in the OT domain. The SCADA backups are on a network share that the SCADA servers can write to.
+
+{{#createLinks}}
+  "buttonLabel": "Link security issues",
+  "linkType": "secdeva/linkTypes/increasesRisk",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, "secdeva/cardTypes/securityIssue").
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Consequences
+
+* The control room loses the view and the control of the generating units, the switchyard, and the dam.
+* The operators must run the plant from the local HMIs, or stop the units.
+* Loss of generation for several days while the servers are restored.
+* A significant incident that the company must report under the Finnish Cybersecurity Act.
+
+== Risk analysis
+
+=== Existing risk mitigations
+
+The OT domain is a separate forest with no trust to the corporate domain. Remote access needs multi-factor authentication at the VPN gateway and goes through the jump host. The patch and antivirus server keeps the antivirus signatures up to date on the Windows servers.
+
+{{#createLinks}}
+  "buttonLabel": "Link existing mitigations",
+  "linkType": "ismsa/linkTypes/mitigates",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, ("secdeva/cardTypes/requirement"; "base/cardTypes/task"; "base/cardTypes/monthlyTask"; "base/cardTypes/quarterlyTask"; "base/cardTypes/annualTask"; "ismsa/cardTypes/internalControl")).
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Justification for initial risk level
+
+Likelihood is moderate: ransomware attacks against energy companies are common, and the enterprise network has a large attack surface. Impact is very high: without the SCADA system the plant cannot be operated from the control room, and a full restore takes days.
+
+== Risk treatment
+
+=== Risk treatment plan
+
+Treatment is in progress:
+
+* Done in November 2026: the firewall rules between the enterprise zone and the OT DMZ allow only the documented data flows.
+* In progress: separate administrator accounts and passwords for the OT domain.
+* In progress: offline backups of the SCADA servers and the engineering workstation, with a restore test.
+* Planned for the first quarter of 2027: application allow-listing on the SCADA servers.
+
+{{#report}}
+  "name": "secdeva/reports/createSecurityRequirementForRisk"
+{{/report}}
+
+=== Justification for the residual risk
+
+With the stricter firewall rules and the separate OT accounts, ransomware must pass several barriers to reach the plant operations zone. Likelihood drops to low. Impact drops to high: the units and the dam can be run from the local HMIs while the SCADA servers are restored from the offline backups.
+
+== Risk monitoring
+
+Review this risk when the firewall rules between the zones change, after a ransomware incident in the energy sector, and at least annually.

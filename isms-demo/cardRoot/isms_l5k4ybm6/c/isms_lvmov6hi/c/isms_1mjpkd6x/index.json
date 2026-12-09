@@ -1,0 +1,21 @@
+{
+    "rank": "0|v",
+    "workflowState": "Needed",
+    "createdAt": "2026-12-09T16:35:53.941Z",
+    "links": [
+        {
+            "linkType": "ismsa/linkTypes/mitigates",
+            "cardKey": "isms_t08tuwtc"
+        }
+    ],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Manage vulnerabilities and updates",
+    "templateCardKey": "ismsa_5tfr97hq",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/adoptionStep": "step2",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/reviewMonth": "august",
+    "base/fieldTypes/identifier": "ismsa_control_manage-vulnerabilities-and-updates",
+    "lastUpdated": "2026-12-09T16:47:51.023Z",
+    "lastTransitioned": "2026-12-09T16:35:54.140Z"
+}

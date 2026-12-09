@@ -1,0 +1,14 @@
+{
+    "rank": "0|h",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:29.304Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Unit field devices",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:18:41.780Z",
+    "secdeva/fieldTypes/description": "L0 sensors and actuators: speed, vibration, wicket gate servos, breaker",
+    "labels": [
+        "unit-control"
+    ]
+}

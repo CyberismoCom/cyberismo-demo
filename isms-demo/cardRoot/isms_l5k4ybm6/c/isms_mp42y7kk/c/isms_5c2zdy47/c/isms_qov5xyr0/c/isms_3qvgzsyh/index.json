@@ -1,0 +1,33 @@
+{
+    "rank": "0|d",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T16:46:33.650Z",
+    "links": [
+        {
+            "linkType": "ismsa/linkTypes/presentsRisk",
+            "cardKey": "isms_wzlmjyvd"
+        }
+    ],
+    "cardType": "ismsa/cardTypes/assetInformationSystem",
+    "title": "GitHub",
+    "templateCardKey": "ismsa_kr1922mb",
+    "base/fieldTypes/informationClassification": "internal",
+    "lastUpdated": "2026-12-09T16:47:47.329Z",
+    "lastTransitioned": "2026-04-20T09:00:00.000Z",
+    "base/fieldTypes/owner": "architect@example.com",
+    "ismsa/fieldTypes/assetConfidentiality": "high",
+    "ismsa/fieldTypes/assetIntegrity": "high",
+    "ismsa/fieldTypes/assetAvailability": "medium",
+    "ismsa/fieldTypes/assetCriticalityForOperations": "high",
+    "ismsa/fieldTypes/assetRiskEvaluationNeeded": "yes",
+    "ismsa/fieldTypes/assetHse": "low",
+    "ismsa/fieldTypes/assetCompliance": "high",
+    "ismsa/fieldTypes/assetPersonalInformation": "none",
+    "ismsa/fieldTypes/assetLocation": "GitHub Enterprise Cloud",
+    "ismsa/fieldTypes/assetAdmins": "architect@example.com and it.manager@example.com",
+    "ismsa/fieldTypes/assetPublisher": "GitHub",
+    "ismsa/fieldTypes/assetAccessControl": "Single sign-on with Entra ID and MFA. Branch protection and reviews are required on the main branches.",
+    "ismsa/fieldTypes/assetBackups": "A daily mirror of all repositories to AWS S3.",
+    "ismsa/fieldTypes/assetUpdates": "GitHub updates the service.",
+    "ismsa/fieldTypes/assetLoggingAndMonitoring": "The audit log is streamed to AWS and checked in the access rights review."
+}

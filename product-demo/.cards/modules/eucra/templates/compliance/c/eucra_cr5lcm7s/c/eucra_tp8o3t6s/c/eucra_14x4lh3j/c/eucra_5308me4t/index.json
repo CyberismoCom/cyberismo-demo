@@ -1,0 +1,11 @@
+{
+    "title": "EU CRA Annex I (1) (2) (f): Integrity of data",
+    "cardType": "ismsa/cardTypes/complianceRequirement",
+    "workflowState": "",
+    "rank": "0|h",
+    "base/fieldTypes/informationClassification": "public",
+    "base/fieldTypes/identifier": "eucra_compliance-requirement_annex-I-1-2-f",
+    "ismsa/fieldTypes/requirementOrigin": "Regulation (EU) 2024/2847 Cyber Resilience Act",
+    "links": [],
+    "lastUpdated": "2026-08-16T20:45:38.644Z"
+}

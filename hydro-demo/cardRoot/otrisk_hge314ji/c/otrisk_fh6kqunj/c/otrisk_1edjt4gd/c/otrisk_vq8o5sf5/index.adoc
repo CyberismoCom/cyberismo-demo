@@ -1,0 +1,5 @@
+Implements features and fixes following secure coding practices.
+
+This card assigns a person to a role. Add the assignee in the *Owner* field.
+
+In this assessment, the developer is the automation engineer, automation.engineer@example.com. The automation engineer makes the changes to the PLC programs, the SCADA configuration, and the relay settings.

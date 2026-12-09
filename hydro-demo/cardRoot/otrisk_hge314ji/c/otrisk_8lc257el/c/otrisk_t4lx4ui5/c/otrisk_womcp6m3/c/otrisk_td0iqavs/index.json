@@ -1,0 +1,26 @@
+{
+    "rank": "0|d",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:30.385Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_1mvndoy5",
+            "linkDescription": "Remote access [TLS VPN]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_vmh9qhxf",
+            "linkDescription": "Remote support [4G VPN]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/person",
+    "title": "Remote vendor engineer",
+    "templateCardKey": "secdeva_y83ovmvi",
+    "lastUpdated": "2026-11-07T11:19:07.973Z",
+    "secdeva/fieldTypes/description": "OEM support for governor and SCADA",
+    "labels": [
+        "remote-access",
+        "engineering"
+    ]
+}

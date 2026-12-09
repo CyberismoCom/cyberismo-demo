@@ -1,0 +1,21 @@
+{
+    "rank": "0|t",
+    "workflowState": "Needed",
+    "createdAt": "2026-12-09T16:35:53.941Z",
+    "links": [
+        {
+            "linkType": "ismsa/linkTypes/mitigates",
+            "cardKey": "isms_xdjbvqpt"
+        }
+    ],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Review access rights",
+    "templateCardKey": "ismsa_eje07exc",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/adoptionStep": "step2",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/reviewMonth": "june",
+    "base/fieldTypes/identifier": "ismsa_control_review-access-rights",
+    "lastUpdated": "2026-12-09T16:47:54.695Z",
+    "lastTransitioned": "2026-12-09T16:35:54.729Z"
+}

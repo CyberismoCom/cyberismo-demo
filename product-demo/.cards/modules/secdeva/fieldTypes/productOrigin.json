@@ -1,0 +1,19 @@
+{
+    "name": "secdeva/fieldTypes/productOrigin",
+    "displayName": "Origin",
+    "dataType": "enum",
+    "enumValues": [
+        {
+            "enumValue": "own",
+            "enumDisplayValue": "Own product",
+            "enumDescription": "A product developed by your own organisation."
+        },
+        {
+            "enumValue": "thirdParty",
+            "enumDisplayValue": "Third party",
+            "enumDescription": "A product or component that comes from another manufacturer or maintainer rather than from your own organisation."
+        }
+    ],
+    "description": "Whether the product is developed by your own organisation or comes from a third party",
+    "category": "Solution structure"
+}

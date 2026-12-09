@@ -1,0 +1,15 @@
+{
+    "rank": "0|b",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-08T17:41:26.593Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/product",
+    "title": "Governor vendor 4G service router",
+    "templateCardKey": "secdeva_thirdpar01",
+    "secdeva/fieldTypes/productOrigin": "thirdParty",
+    "base/fieldTypes/informationClassification": "internal",
+    "lastUpdated": "2026-11-08T17:41:26.596Z",
+    "secdeva/fieldTypes/productVendor": "Turbine governor vendor (illustrative)",
+    "secdeva/fieldTypes/deliveryModel": "weConsumeAsService",
+    "secdeva/fieldTypes/sbomComponentType": "device"
+}

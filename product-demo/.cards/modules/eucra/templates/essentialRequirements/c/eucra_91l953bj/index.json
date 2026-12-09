@@ -1,0 +1,9 @@
+{
+    "title": "No known exploitable vulnerabilities",
+    "cardType": "secdeva/cardTypes/requirement",
+    "workflowState": "",
+    "rank": "0|b",
+    "base/fieldTypes/identifier": "eucra_security-requirement_no-known-exploitable-vulnerabilities",
+    "links": [],
+    "lastUpdated": "2026-08-16T20:45:38.662Z"
+}

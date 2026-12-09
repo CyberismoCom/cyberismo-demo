@@ -1,0 +1,24 @@
+== Introduction
+
+This document is a review of the security requirement management
+
+== Review checklist
+
+Set the result of each item in the table. A Deviation or Not applicable result needs a comment. Put links to the evidence in the comment.
+
+{{#report}}
+  "name": "base/reports/checklist"
+{{/report}}
+
+You can add your own items to the checklist.
+
+{{#createCards}}
+  "template": "base/templates/checklistItem",
+  "buttonLabel": "Add a checklist item"
+{{/createCards}}
+
+== Identified security issues from this review
+
+{{#report}}
+  "name": "secdeva/reports/reportSecurityIssue"
+{{/report}}

@@ -1,0 +1,37 @@
+== Introduction
+
+This document records a review of security issue management in the security project.
+
+== Review checklist
+
+Set the result of each item in the table. A Deviation or Not applicable result needs a comment. Put links to the evidence in the comment.
+
+{{#report}}
+  "name": "base/reports/checklist"
+{{/report}}
+
+You can add your own items to the checklist.
+
+{{#createCards}}
+  "template": "base/templates/checklistItem",
+  "buttonLabel": "Add a checklist item"
+{{/createCards}}
+
+== Review notes
+
+The security issues of the assessment are in the Security issues list of this project. The fixes that need work at the plant are tracked as work orders in the ERP and maintenance system.
+
+The OT security manager reviewed the security issue management on 19 November 2026 with the maintenance lead. The results of the checklist items are:
+
+* Issue management process: passed. The assessment has found one security issue so far, the vendor 4G modem. It was analysed and linked to its risk within one week.
+* Security issues in the issue tracker: passed. The work orders for security fixes have a separate work order type, and the open ones are analysed.
+* Disclosure to stakeholders: passed. The OT security manager told the governor vendor about the modem issue in November 2026. No incident has occurred that the company must report under the Finnish Cybersecurity Act.
+* Findings from vulnerability tracking tools: deviation. The firmware updates for the unit control PLCs are deferred to the maintenance outage in May 2027. The plant manager accepted the deferral.
+* Security issue register: passed. The modem issue is open, and the treatment of its risk is in progress.
+
+== Identified security issues from this review
+
+{{#report}}
+  "name": "secdeva/reports/reportSecurityIssue"
+{{/report}}
+

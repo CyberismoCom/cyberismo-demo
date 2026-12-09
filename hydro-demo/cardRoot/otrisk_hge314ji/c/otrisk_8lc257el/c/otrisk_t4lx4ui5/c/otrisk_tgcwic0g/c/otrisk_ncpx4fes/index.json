@@ -1,0 +1,20 @@
+{
+    "rank": "0|c",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:10.776Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_5fjoi0vg",
+            "linkDescription": "Read run hours [HTTPS]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "ERP and maintenance system",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:19:06.708Z",
+    "secdeva/fieldTypes/technology": "SAP S/4HANA PM",
+    "labels": [
+        "business-data"
+    ]
+}

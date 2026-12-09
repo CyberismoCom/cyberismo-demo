@@ -1,0 +1,17 @@
+== References
+
+* IEC 62443-3-3 SR 5.1 Network segmentation
+* IEC 62443-3-3 SR 5.2 Zone boundary protection
+
+== Background and justification
+
+Ransomware in the enterprise zone can reach the SCADA servers only through the network connections between the zones. Each open connection that the data flows do not need is a path for it.
+
+== Requirement desciption
+
+The plant shall allow traffic between the enterprise zone and the OT zones only for the data flows that the threat model defines.
+
+If the firewall between the zones allows a connection that no data flow needs, then the plant shall remove the rule.
+
+
+

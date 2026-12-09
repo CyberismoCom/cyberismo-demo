@@ -1,0 +1,13 @@
+{
+    "rank": "0|ab",
+    "workflowState": "Assigned",
+    "createdAt": "2026-12-09T17:09:32.515Z",
+    "links": [],
+    "cardType": "base/cardTypes/roleAssignment",
+    "title": "Technical writer",
+    "templateCardKey": "secdeva_pkt9kvr0",
+    "base/fieldTypes/informationClassification": "internal",
+    "lastUpdated": "2026-12-09T17:09:32.521Z",
+    "base/fieldTypes/owner": "maintenance.lead@example.com",
+    "lastTransitioned": "2026-11-18T09:00:00.000Z"
+}

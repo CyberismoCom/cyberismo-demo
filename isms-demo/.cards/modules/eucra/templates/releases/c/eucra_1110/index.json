@@ -1,0 +1,11 @@
+{
+    "cardType": "base/cardTypes/task",
+    "title": "EU conformity assessment procedure",
+    "workflowState": "",
+    "base/fieldTypes/adoptionStep": "step1",
+    "base/fieldTypes/informationClassification": "internal",
+    "rank": "0|s",
+    "lastUpdated": "2026-08-16T20:45:38.675Z",
+    "links": [],
+    "base/fieldTypes/identifier": "eucra_control_eu-conformity-assessment"
+}

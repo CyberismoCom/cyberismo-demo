@@ -1,0 +1,64 @@
+select("title";"progress";"ismsa/fieldTypes/failureCount";"rank").
+
+result(Card) :-
+   parent(Card, {{cardKey}}),
+   field(Card, "cardType", "ismsa/cardTypes/riskRegister"),
+   not hiddenInTreeView(Card),
+   {{#if onlyWithContent}}ismsa_dashboardHasContent(Card),{{/if}}
+   #true.
+
+result(Card) :-
+   parent(Card, {{cardKey}}),
+   field(Card, "cardType", "ismsa/cardTypes/register"),
+   not hiddenInTreeView(Card),
+   {{#if onlyWithContent}}ismsa_dashboardHasContent(Card),{{/if}}
+   #true.
+
+orderBy("rank", "ASC").
+
+% A register that has nothing to count has no progress value. The report then shows
+% "Not measured", not 0%.
+
+resultField(Card, "hasProgress", "yes", "shortText") :-
+    result(Card),
+    field(Card, "progress", _).
+
+% With the parameter onlyWithContent, a register is shown only when it has a card under it that
+% is not a register.
+
+ismsa_dashboardHasContent(Register) :-
+    parent(Register, {{cardKey}}),
+    ancestor(Card, Register),
+    not base_projectCardType(Card, "ismsa/cardTypes/register"),
+    not base_projectCardType(Card, "ismsa/cardTypes/riskRegister"),
+    not hiddenInTreeView(Card).
+
+field(Register, "ismsa/fieldTypes/failureCount", Count + Count2) :-
+    field(Register, "cardType", "ismsa/cardTypes/register"),
+    Count = #count {
+        (Card, Category, Title, Message) :
+        base_policyCheckFailure(Card, Category, Title, Message),
+        ancestor(Card, Register),
+        not hiddenInTreeView(Card)
+    },
+    Count2 = #count {
+        (Card, Category, Title, Message) :
+        base_policyCheckFailure(Card, Category, Title, Message),
+        Card = Register,
+        not hiddenInTreeView(Card)
+    }.
+
+field(Register, "ismsa/fieldTypes/failureCount", Count + Count2) :-
+    field(Register, "cardType", "ismsa/cardTypes/riskRegister"),
+    Count = #count {
+        (Card, Category, Title, Message) :
+        base_policyCheckFailure(Card, Category, Title, Message),
+        ancestor(Card, Register),
+        not hiddenInTreeView(Card)
+    },
+    Count2 = #count {
+        (Card, Category, Title, Message) :
+        base_policyCheckFailure(Card, Category, Title, Message),
+        Card = Register,
+        not hiddenInTreeView(Card)
+    }.

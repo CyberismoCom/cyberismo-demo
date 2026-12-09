@@ -1,0 +1,11 @@
+{
+    "cardType": "base/cardTypes/review",
+    "title": "Product documentation review of (Scope)",
+    "workflowState": "",
+    "rank": "0|a",
+    "lastUpdated": "2026-08-16T20:45:38.675Z",
+    "links": [],
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 730,
+    "base/fieldTypes/identifier": "eucra_review_product-documentation"
+}

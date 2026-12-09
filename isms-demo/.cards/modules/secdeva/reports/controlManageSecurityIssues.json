@@ -1,0 +1,6 @@
+{
+    "name": "secdeva/reports/controlManageSecurityIssues",
+    "displayName": "Activity - Manage security issues",
+    "description": "The content of the activity 'Manage security issues'",
+    "category": "Secure development"
+}

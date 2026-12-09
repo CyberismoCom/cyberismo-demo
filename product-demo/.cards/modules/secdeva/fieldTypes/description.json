@@ -1,0 +1,6 @@
+{
+    "name": "secdeva/fieldTypes/description",
+    "displayName": "Description",
+    "dataType": "longText",
+    "description": "A description of the entity"
+}

@@ -1,0 +1,40 @@
+{{#report}}
+  "name": "secdeva/reports/activityStatus"
+{{/report}}
+
+.View diagram
+[%collapsible]
+====
+{{#graph}}
+  "model": "secdeva/graphModels/processDiagram",
+  "view": "secdeva/graphViews/processTask"
+{{/graph}}
+====
+
+Digital products and solutions typically use many third-party technologies, which range from small libraries and packages to major dependencies such as toolkits, frameworks or applications. These technologies may introduce cybersecurity risks that must be managed and periodically reviewed, as the risks change over time.
+
+== How to decide if this activity is needed
+
+Managing the risks related to all third-party technologies is required. This activity is needed if third-party technologies are in use.
+
+Reusing components from other internal projects may also introduce risks. Therefore, the risks related internal technologies shall be managed with the same process as the risks related to third-party technologies.
+
+== How to implement
+
+1. For libraries and packages, the code reviewer shall consider the license, security and quality risks before approving a pull request that adds a new third-party dependency. Vulnerability management shall be in place. The development team should review the used third-party libraries and packages periodically, to remove unnecessary dependencies and to consider the risks that may have changed over time.
+
+2. For applications, frameworks, databases, toolkits and other significant third-party technologies, create a technology assessment document and follow the instructions from the template. The developent team should review the used significant third-party technologies periodically, to remove unnecessary dependencies and to consider the risks that may have changed over time. See {{#report}}"name": "secdeva/reports/xref", "identifier": "secdeva_register_technology-assessments"{{/report}} for how to create technology assessments.
+
+3. In general, the development team must ensure that all third-party libraries, packages and significant dependencies are documented in a software bill of material (SBOM).
+
+4. Conduct a review of third-party technologies to ensure that third-party technologies have been identified and assessed. This review focuses on the identification and selection of the technolgies, vulnerability management is reviewed separately.
+
+== References
+
+* IEC 62443-4-1 SM-9
+* ISO 27001 A8.8
+* EU CRA Article 13 (5)
+* EU CRA Annex I (1) (2) (a)
+* EU CRA Annex I (2) (1)
+* EU CRA Annex I (2) (2)
+* EU CRA Annex I (2) (4)

@@ -1,0 +1,12 @@
+{
+    "title": "Organizational controls",
+    "cardType": "ismsa/cardTypes/register",
+    "workflowState": "",
+    "rank": "0|a",
+    "base/fieldTypes/informationClassification": "internal",
+    "ismsa/fieldTypes/adoptionStep": "step1",
+    "ismsa/fieldTypes/progress": "control-progress",
+    "labels": [],
+    "links": [],
+    "lastUpdated": "2026-08-16T20:13:38.646Z"
+}

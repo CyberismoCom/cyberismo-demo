@@ -1,0 +1,14 @@
+{
+    "name": "secdeva/linkTypes/affects",
+    "outboundDisplayName": "affects version",
+    "inboundDisplayName": "affected by",
+    "sourceCardTypes": [
+        "secdeva/cardTypes/securityIssue"
+    ],
+    "destinationCardTypes": [
+        "secdeva/cardTypes/version"
+    ],
+    "enableLinkDescription": false,
+    "displayName": "Affects",
+    "description": "Links a security issue to a component it affects"
+}

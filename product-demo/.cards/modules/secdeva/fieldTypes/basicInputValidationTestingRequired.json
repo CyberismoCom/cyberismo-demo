@@ -1,0 +1,6 @@
+{
+    "name": "secdeva/fieldTypes/basicInputValidationTestingRequired",
+    "displayName": "Input validation testing required?",
+    "dataType": "boolean",
+    "description": "Whether basic input validation testing is required"
+}

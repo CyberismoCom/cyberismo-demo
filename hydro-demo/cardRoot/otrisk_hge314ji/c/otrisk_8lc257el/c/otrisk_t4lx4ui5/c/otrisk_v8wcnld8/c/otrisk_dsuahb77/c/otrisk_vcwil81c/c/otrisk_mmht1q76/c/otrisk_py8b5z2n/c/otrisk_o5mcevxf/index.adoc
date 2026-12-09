@@ -1,0 +1,5 @@
+Serves operational commands and engineering (UMAS) on the same port, without authentication.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

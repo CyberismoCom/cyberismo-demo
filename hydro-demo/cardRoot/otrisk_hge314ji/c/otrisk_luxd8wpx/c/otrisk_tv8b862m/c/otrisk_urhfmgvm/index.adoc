@@ -1,0 +1,92 @@
+{{#graph}}
+  "model": "secdeva/graphModels/assetsRisksControls",
+  "view": "ismsa/graphViews/risk"
+{{/graph}}
+
+== Risk description
+
+=== Related assets
+
+The TSO communication gateway in the OT DMZ, its IEC 104 interfaces, and the SCADA server, which passes the setpoints to the unit control PLCs.
+
+{{#createLinks}}
+  "buttonLabel": "Link affected assets",
+  "linkType": "ismsa/linkTypes/presentsRisk",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), secdeva_dataflowElement(X).
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, ("secdeva/cardTypes/threatModel"; "ismsa/cardTypes/asset"; "ismsa/cardTypes/assetData"; "ismsa/cardTypes/assetDevice"; "ismsa/cardTypes/assetInformationSystem"; "ismsa/cardTypes/assetSupplier")).
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Threat
+
+An attacker who gets access to the communication link between the TSO control centre and the plant, or who takes over the TSO communication gateway, sends forged or changed IEC 104 commands. The attacker can also block the commands of the TSO.
+
+=== Potential vulnerabilities
+
+IEC 104 has no authentication and no encryption. The secure authentication of IEC 62351 is not in use on this link.
+
+{{#createLinks}}
+  "buttonLabel": "Link security issues",
+  "linkType": "secdeva/linkTypes/increasesRisk",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, "secdeva/cardTypes/securityIssue").
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Consequences
+
+* The units follow wrong active power setpoints.
+* Unexpected changes in output disturb the balance of the grid.
+* The plant does not meet the requirements of the TSO, and the TSO can impose penalties.
+
+== Risk analysis
+
+=== Existing risk mitigations
+
+The link runs over a private network that the TSO operates. The gateway accepts connections only from the addresses of the TSO control centre. The SCADA system limits the setpoints to the operating range of the units.
+
+{{#createLinks}}
+  "buttonLabel": "Link existing mitigations",
+  "linkType": "ismsa/linkTypes/mitigates",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, ("secdeva/cardTypes/requirement"; "base/cardTypes/task"; "base/cardTypes/monthlyTask"; "base/cardTypes/quarterlyTask"; "base/cardTypes/annualTask"; "ismsa/cardTypes/internalControl")).
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Justification for initial risk level
+
+Likelihood is low: the attacker needs access to the private network of the TSO or to the OT DMZ. Impact is high: wrong setpoints affect the generation and the grid, but the limits in the unit control stop the machines from being damaged.
+
+== Risk treatment
+
+=== Risk treatment plan
+
+The risk is analysed, and no treatment is decided yet. The OT security manager proposes these measures to the plant manager in January 2027:
+
+* Rate and range checks for the setpoints in the SCADA system, with an alarm to the control room when a command is outside the normal pattern
+* A discussion with the TSO about IEC 62351 secure authentication on the link
+
+{{#report}}
+  "name": "secdeva/reports/createSecurityRequirementForRisk"
+{{/report}}
+
+=== Justification for the residual risk
+
+With the checks in the SCADA system, the operators see a manipulated command before it has an effect. The expected likelihood is very low. Impact stays high, because a manipulated command can still change the output of the units.
+
+== Risk monitoring
+
+Review this risk when the TSO changes the communication requirements or the link, and at least annually.

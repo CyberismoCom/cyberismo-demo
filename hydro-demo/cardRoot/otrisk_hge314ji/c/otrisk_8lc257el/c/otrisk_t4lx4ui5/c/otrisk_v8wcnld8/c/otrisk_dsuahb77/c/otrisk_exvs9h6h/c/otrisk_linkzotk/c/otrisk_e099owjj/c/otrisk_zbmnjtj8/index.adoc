@@ -1,0 +1,5 @@
+Switchyard control from the SCADA server.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}
