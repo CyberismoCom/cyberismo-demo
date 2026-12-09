@@ -1,9 +1,9 @@
 {
     "cardType": "ismsa/cardTypes/internalControl",
     "title": "Assign people to security-related project roles",
-    "workflowState": "In scope",
+    "workflowState": "Needed",
     "rank": "0|b",
-    "lastUpdated": "2026-08-11T20:10:25.894Z",
+    "lastUpdated": "2026-12-09T16:04:07.656Z",
     "links": [],
     "base/fieldTypes/adoptionStep": "step1",
     "base/fieldTypes/informationClassification": "internal",

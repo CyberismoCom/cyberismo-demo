@@ -1,0 +1,38 @@
+{
+    "name": "ismsa/workflows/complianceScoping",
+    "displayName": "Choice of compliance requirements",
+    "states": [
+        {
+            "name": "Needed",
+            "category": "initial"
+        },
+        {
+            "name": "Not needed",
+            "category": "closed"
+        }
+    ],
+    "transitions": [
+        {
+            "name": "Create",
+            "fromState": [
+                ""
+            ],
+            "toState": "Needed"
+        },
+        {
+            "name": "Mark as not needed",
+            "toState": "Not needed",
+            "fromState": [
+                "Needed"
+            ]
+        },
+        {
+            "name": "Mark as needed",
+            "toState": "Needed",
+            "fromState": [
+                "Not needed"
+            ]
+        }
+    ],
+    "description": "Needed (default) - Not needed lifecycle for the choice of compliance requirements"
+}

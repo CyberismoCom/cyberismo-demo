@@ -1,0 +1,15 @@
+{
+    "rank": "0|gp",
+    "workflowState": "Open",
+    "createdAt": "2026-12-09T16:07:56.090Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Manage development tools",
+    "templateCardKey": "secdeva_6hi0ey5v",
+    "base/fieldTypes/informationClassification": "internal",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/adoptionStep": "step2",
+    "base/fieldTypes/identifier": "secdeva_control_manage-development-tools",
+    "base/fieldTypes/reviewMonth": "april",
+    "lastUpdated": "2026-12-09T16:07:56.091Z"
+}

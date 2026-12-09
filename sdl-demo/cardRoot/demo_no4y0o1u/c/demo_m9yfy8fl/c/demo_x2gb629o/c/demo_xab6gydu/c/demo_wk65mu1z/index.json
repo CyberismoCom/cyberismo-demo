@@ -1,9 +1,9 @@
 {
     "cardType": "ismsa/cardTypes/internalControl",
     "title": "Manage third-party vulnerabilities",
-    "workflowState": "In scope",
+    "workflowState": "Needed",
     "rank": "0|a",
-    "lastUpdated": "2026-08-28T21:00:46.371Z",
+    "lastUpdated": "2026-12-09T16:04:07.651Z",
     "links": [],
     "base/fieldTypes/adoptionStep": "step1",
     "base/fieldTypes/informationClassification": "internal",

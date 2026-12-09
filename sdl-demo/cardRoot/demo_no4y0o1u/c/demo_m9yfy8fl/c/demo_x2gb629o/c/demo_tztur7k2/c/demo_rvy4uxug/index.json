@@ -1,0 +1,14 @@
+{
+    "rank": "0|gm",
+    "workflowState": "Open",
+    "createdAt": "2026-12-09T16:07:55.814Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Use cryptography properly and effectively",
+    "templateCardKey": "secdeva_mrpww21s",
+    "base/fieldTypes/informationClassification": "internal",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/adoptionStep": "step2",
+    "base/fieldTypes/identifier": "secdeva_control_use-of-cryptography",
+    "lastUpdated": "2026-12-09T16:07:55.815Z"
+}

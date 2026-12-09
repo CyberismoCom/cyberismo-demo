@@ -1,14 +1,15 @@
 {
     "title": "Determine the support period",
     "cardType": "ismsa/cardTypes/internalControl",
-    "workflowState": "Open",
+    "workflowState": "Needed",
     "rank": "0|gl",
     "base/fieldTypes/informationClassification": "internal",
     "base/fieldTypes/adoptionStep": "step1",
     "base/fieldTypes/identifier": "eucra_control_support-period",
     "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
-    "lastUpdated": "2026-08-11T20:52:46.028Z",
+    "lastUpdated": "2026-12-09T16:04:07.654Z",
     "links": [],
     "templateCardKey": "eucra_a18d3a6s",
-    "createdAt": "2026-08-11T20:52:46.028Z"
+    "createdAt": "2026-08-11T20:52:46.028Z",
+    "lastTransitioned": "2026-11-16T11:36:59.798Z"
 }
