@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/fieldTypes/fuzzTestingRequired",
-    "displayName": "Fuzz testing required?",
-    "dataType": "boolean",
-    "description": "Whether fuzz testing is required"
-}

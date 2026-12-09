@@ -1,6 +1,0 @@
-{
-    "name": "ismsa/fieldTypes/soaScopeStatement",
-    "displayName": "Scope statement",
-    "dataType": "longText",
-    "description": "Scope of the Statement of Applicability"
-}

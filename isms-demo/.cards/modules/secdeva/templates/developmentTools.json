@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/templates/developmentTools",
-    "displayName": "Development tools",
-    "description": "A document that lists the development tools of a project, with the approved version and the validation of each tool",
-    "category": "Secure development documentation"
-}

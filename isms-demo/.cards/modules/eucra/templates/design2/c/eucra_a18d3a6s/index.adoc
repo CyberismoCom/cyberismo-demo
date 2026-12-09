@@ -1,3 +1,0 @@
-{{#report}}
-  "name": "eucra/reports/controlDetermineTheSupportPeriod"
-{{/report}}

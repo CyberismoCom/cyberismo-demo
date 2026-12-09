@@ -1,1 +1,0 @@
-Check that each activity has been assessed and marked as either needed or not needed in the Activities list.

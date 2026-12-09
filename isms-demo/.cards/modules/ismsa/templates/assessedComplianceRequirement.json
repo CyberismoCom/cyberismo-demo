@@ -1,6 +1,0 @@
-{
-    "displayName": "Compliance requirement (assessed)",
-    "description": "An external compliance requirement from regulations, standards, or stakeholders, with an automatic assessment",
-    "category": "Cybersecurity management",
-    "name": "ismsa/templates/assessedComplianceRequirement"
-}

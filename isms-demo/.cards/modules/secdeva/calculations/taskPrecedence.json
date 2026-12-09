@@ -1,5 +1,0 @@
-{
-    "name": "secdeva/calculations/taskPrecedence",
-    "displayName": "Task precedence",
-    "description": "Defines ordering and dependency relationships between secure development tasks"
-}

@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/templates/roleAssignments",
-    "displayName": "Role assignments",
-    "category": "Secure development",
-    "description": "A review of the role assignments of a security project. Includes the actual role assignments as child cards."
-}

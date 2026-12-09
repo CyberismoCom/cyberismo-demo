@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/fieldTypes/rootCauseJustification",
-    "displayName": "Root cause justification",
-    "dataType": "longText",
-    "description": "Justification for the root cause categorization"
-}

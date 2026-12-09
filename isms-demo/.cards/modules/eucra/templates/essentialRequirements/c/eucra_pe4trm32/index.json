@@ -1,9 +1,0 @@
-{
-    "title": "Limit attack surfaces",
-    "cardType": "secdeva/cardTypes/requirement",
-    "workflowState": "",
-    "rank": "0|k",
-    "base/fieldTypes/identifier": "eucra_security-requirement_limit-attack-surfaces",
-    "links": [],
-    "lastUpdated": "2026-08-16T20:45:38.664Z"
-}

@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/reports/processScoping",
-    "displayName": "Choice of activities",
-    "description": "A summary of the choice of activities: which activities are needed and which are not",
-    "category": "Secure development"
-}

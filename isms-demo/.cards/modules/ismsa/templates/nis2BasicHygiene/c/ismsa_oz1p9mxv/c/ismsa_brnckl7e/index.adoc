@@ -1,3 +1,0 @@
-== Requirement content
-
-Confidential information is processed securely.

@@ -1,3 +1,0 @@
-== Requirement content
-
-Networks and information systems are secured against malicious and other unauthorized software.

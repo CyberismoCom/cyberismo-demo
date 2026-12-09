@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/templates/releaseIntegrityProtectionReview",
-    "displayName": "Release integrity protection review",
-    "description": "Review of the integrity protection of releases",
-    "category": "Secure development reviews"
-}

@@ -1,1 +1,0 @@
-Security requirements have been identified in sufficient level of detail and recorded in the Security requirements list.

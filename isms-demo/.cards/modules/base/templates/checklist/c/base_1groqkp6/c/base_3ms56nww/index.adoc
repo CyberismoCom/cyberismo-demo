@@ -1,1 +1,0 @@
-Check that each requirement has one or more tests, and that the tests are recorded.

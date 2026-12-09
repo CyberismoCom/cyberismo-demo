@@ -1,3 +1,0 @@
-== Requirement content
-
-Identification and authentication for internal and external services and devices has been secured.

@@ -1,9 +1,0 @@
-{
-    "title": "Data minimisation",
-    "cardType": "secdeva/cardTypes/requirement",
-    "workflowState": "",
-    "rank": "0|h",
-    "base/fieldTypes/identifier": "eucra_security-requirement_data-minimisation",
-    "links": [],
-    "lastUpdated": "2026-08-16T20:45:38.664Z"
-}

@@ -1,7 +1,0 @@
-selectAll.
-result(Card) :-
-   {{#if directOnly}}parent(Card, {{cardKey}}){{else}}ancestor(Card, {{cardKey}}){{/if}},
-   field(Card, "cardType", "ismsa/cardTypes/register"),
-   not hiddenInTreeView(Card).
-
-orderBy("rank", "ASC").

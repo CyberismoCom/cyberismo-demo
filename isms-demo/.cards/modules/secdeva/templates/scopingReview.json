@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/templates/scopingReview",
-    "displayName": "Review of the choice of activities",
-    "description": "A review of the decisions about which activities are needed",
-    "category": "Secure development reviews"
-}

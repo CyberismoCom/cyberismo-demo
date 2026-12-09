@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/fieldTypes/basicStressTestingRequired",
-    "displayName": "Stress testing required?",
-    "dataType": "boolean",
-    "description": "Whether basic stress testing is required"
-}

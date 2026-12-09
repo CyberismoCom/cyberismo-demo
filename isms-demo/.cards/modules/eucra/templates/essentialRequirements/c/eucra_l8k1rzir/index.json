@@ -1,9 +1,0 @@
-{
-    "title": "Secure by default",
-    "cardType": "secdeva/cardTypes/requirement",
-    "workflowState": "",
-    "rank": "0|c",
-    "base/fieldTypes/identifier": "eucra_security-requirement_secure-by-default",
-    "links": [],
-    "lastUpdated": "2026-08-16T20:45:38.663Z"
-}

@@ -1,6 +1,0 @@
-{
-    "displayName": "Product security risk (deprecated)",
-    "description": "A cybersecurity risk present in a product. Included for backward compatibility",
-    "category": "Deprecated",
-    "name": "secdeva/templates/productRisk"
-}

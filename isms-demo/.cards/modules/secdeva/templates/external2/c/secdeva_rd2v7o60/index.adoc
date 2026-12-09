@@ -1,4 +1,0 @@
-{{#report}}
-  "name": "secdeva/reports/threatModelEntity",
-  "variant": "external"
-{{/report}}

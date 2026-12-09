@@ -1,9 +1,0 @@
-{
-    "title": "Product labeling",
-    "cardType": "secdeva/cardTypes/requirement",
-    "workflowState": "",
-    "rank": "0|o",
-    "lastUpdated": "2026-08-16T20:45:38.663Z",
-    "base/fieldTypes/identifier": "eucra_security-requirement_product-labeling",
-    "links": []
-}

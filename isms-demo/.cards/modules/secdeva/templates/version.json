@@ -1,6 +1,0 @@
-{
-    "displayName": "Release (deprecated)",
-    "description": "A product release. Replaced by secdeva/templates/release and included for backward compatibility",
-    "category": "Deprecated",
-    "name": "secdeva/templates/version"
-}

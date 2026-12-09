@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/reports/createThreatModel",
-    "displayName": "Create a threat model",
-    "description": "Create a new threat model, if needed. Used within the threat model activity",
-    "category": "Secure development"
-}

@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/fieldTypes/technology",
-    "displayName": "Technology",
-    "dataType": "shortText",
-    "description": "Technology or framework"
-}

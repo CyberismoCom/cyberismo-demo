@@ -1,3 +1,0 @@
-== Requirement content
-
-Services and devices are configured securely.

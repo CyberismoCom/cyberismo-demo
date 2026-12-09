@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/templates/attackSurfaceSpecification",
-    "displayName": "Attack surface specification",
-    "description": "Specification of the intended exposed attack surface",
-    "category": "Secure development specifications"
-}

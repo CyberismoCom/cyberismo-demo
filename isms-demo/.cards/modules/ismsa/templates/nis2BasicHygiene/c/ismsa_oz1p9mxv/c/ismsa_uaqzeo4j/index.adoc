@@ -1,3 +1,0 @@
-== Requirement content
-
-Critical services and information assets are backed up.

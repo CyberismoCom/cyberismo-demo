@@ -1,6 +1,0 @@
-{
-    "name": "secdeva/fieldTypes/severityJustification",
-    "displayName": "Severity justification",
-    "dataType": "longText",
-    "description": "Justification for the severity assessment"
-}
