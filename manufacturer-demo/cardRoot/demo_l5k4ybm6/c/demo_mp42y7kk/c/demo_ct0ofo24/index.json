@@ -1,0 +1,14 @@
+{
+    "rank": "0|g",
+    "workflowState": "Ready",
+    "createdAt": "2026-12-09T16:35:50.651Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/register",
+    "title": "Security projects",
+    "templateCardKey": "ismsa_l2yyn7ac",
+    "base/fieldTypes/informationClassification": "internal",
+    "ismsa/fieldTypes/adoptionStep": "step2",
+    "base/fieldTypes/identifier": "ismsa_register_development-projects",
+    "lastUpdated": "2026-12-09T16:35:50.652Z",
+    "lastTransitioned": "2026-10-01T09:00:00.000Z"
+}

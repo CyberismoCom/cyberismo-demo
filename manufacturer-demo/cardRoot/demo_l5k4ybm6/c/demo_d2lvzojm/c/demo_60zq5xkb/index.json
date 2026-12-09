@@ -1,0 +1,16 @@
+{
+    "rank": "0|c",
+    "workflowState": "Passed",
+    "createdAt": "2026-12-09T16:39:26.579Z",
+    "links": [],
+    "cardType": "base/cardTypes/review",
+    "title": "Management review 2026",
+    "templateCardKey": "ismsa_52nlelt6",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "base/fieldTypes/identifier": "ismsa_review_management-review",
+    "lastUpdated": "2026-12-09T16:39:26.579Z",
+    "base/fieldTypes/owner": "ciso@example.com",
+    "base/fieldTypes/lastReviewed": "2026-11-12",
+    "lastTransitioned": "2026-11-12T09:00:00.000Z"
+}

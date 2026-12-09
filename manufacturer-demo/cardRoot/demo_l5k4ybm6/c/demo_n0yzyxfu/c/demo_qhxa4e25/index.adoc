@@ -1,0 +1,99 @@
+== Introduction
+
+This policy sets the rules for how the organisation receives reports about security issues, and for how it notifies authorities, users, and other stakeholders about vulnerabilities and incidents.
+
+== Scope
+
+This policy applies to:
+
+* The IoT device, including its Linux based firmware and the open source components in it
+* The IoT Company data platform on AWS
+* Gateway v2, from the start of its development
+* All employees of IoT Company Oy who receive or handle reports about security issues
+
+== Receiving reports about security issues
+
+=== Reporting channels
+
+[width="100%",cols="40%,60%",options="header"]
+|===
+|Reporter |Channel
+
+|External security researchers and other reporters that we do not know yet
+|security@example.com, published in www.example.com/.well-known/security.txt and on the security page of the web site
+
+|Customers, including integrators, asset owners, end users, and maintenance personnel
+|security@example.com, or their customer support contact, who forwards the report to security@example.com
+
+|Suppliers of third-party components
+|security@example.com, or the supplier contact person, who forwards the report to security@example.com
+
+|Internal developers, testers, and security testers
+|A security issue in Jira, in the project of the product
+|===
+
+=== Recognition and compensation
+
+IoT Company does not have a paid bug bounty programme. With the agreement of the reporter, we thank the reporter by name in the security advisory. The CEO decided this on 14 March 2026, because the products are used in closed OT networks and the number of external reports is small.
+
+=== Triage
+
+A public reporting channel is shared by many products, so each report must get to the team that can act on it.
+
+The security response engineer monitors security@example.com on working days, and the security advisor is the backup. The security response engineer finds the affected product, creates a security issue in Jira for that product, and assigns it within 1 working day.
+
+=== Communication with the reporter
+
+We confirm that we received the report within 2 working days. We tell the reporter about the progress at least every 14 days. We agree with the reporter on the date of publication, and our target is to publish within 90 days from the report.
+
+== Notifying about vulnerabilities and incidents
+
+=== Notifications to authorities
+
+For an actively exploited vulnerability or a severe incident that has an impact on the security of the products, we report to NCSC-FI through the single reporting platform of ENISA, as the EU Cyber Resilience Act, Article 14, requires. We send an early warning within 24 hours, a notification within 72 hours, and a final report within 14 days after a corrective measure is available for a vulnerability, or within 1 month for a severe incident. For a personal data breach, we notify the Office of the Data Protection Ombudsman within 72 hours, as GDPR requires.
+
+=== Notifications to users
+
+We publish a security advisory on the web site, and send it by email to the security contacts of the customers. The advisory describes the affected versions, the impact, the update, and the measures that customers can take before they install the update, for example network segmentation of the device.
+
+=== Notifications to the maintainers of third-party components
+
+When we find a vulnerability in a third-party component, for example SQLite, we report it to the maintainer through the channel that the maintainer publishes. If the component is made by a supplier, we report it to the supplier contact. We follow the disclosure policy of the maintainer.
+
+=== Responsibilities and internal deadlines
+
+[width="100%",cols="40%,30%,30%",options="header"]
+|===
+|Notification |Responsible |Internal deadline
+
+|CRA early warning to NCSC-FI
+|security.response@example.com
+|Within 12 hours from awareness
+
+|CRA notification and final report
+|security.response@example.com, approved by ciso@example.com
+|2 working days before the external deadline
+
+|Personal data breach notification
+|ciso@example.com
+|Within 48 hours from awareness
+
+|Security advisory to users
+|security.advisor@example.com, with communications@example.com
+|On the day when the update is available
+
+|Report to a third-party maintainer
+|security.advisor@example.com
+|Within 5 working days from the finding
+|===
+
+== Reviews
+
+{{#createCards}}
+    "template": "base/templates/reviewTask",
+    "buttonLabel": "Add a new review task"
+{{/createCards}}
+
+{{#report}}
+  "name": "base/reports/childrenTable"
+{{/report}}

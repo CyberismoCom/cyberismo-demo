@@ -1,0 +1,55 @@
+== Sources
+
+The review was done on 15 October 2026. The organisation follows these sources:
+
+* The EU Cyber Resilience Act (CRA), its implementing acts, and the harmonised standards: quality@example.com
+* The General Data Protection Regulation (GDPR): hr@example.com
+* NIS2, through the requirements of the customers: ciso@example.com
+* The guidance of NCSC-FI: security.response@example.com
+
+== Changes since the last review
+
+[width="100%",cols="35%,35%,30%",options="header"]
+|===
+|Change |Effect on the organisation |Action
+
+|CRA: the reporting obligations apply from 11 September 2026.
+|Actively exploited vulnerabilities and severe incidents in the IoT device are reported to NCSC-FI through the ENISA single reporting platform.
+|Done. The vulnerability handling and incident processes were updated in August 2026.
+
+|CRA: draft harmonised standards were published for comment.
+|The standards can change the requirements for the IoT device and Gateway v2.
+|Minor finding. Compare the final standards with the product requirements when they are published. Owner: quality@example.com.
+
+|NIS2: more customers ask about supply chain security.
+|Sales and the CISO answer more security questionnaires.
+|Done. A standard answer set was made in June 2026.
+
+|GDPR: no changes that affect the organisation.
+|None.
+|None.
+
+|NCSC-FI: new guidance on the CRA reporting process.
+|The guidance confirms the contact points and the reporting steps.
+|Done. The incident process refers to the guidance.
+|===
+
+== Actions
+
+Create a task for each larger change.
+
+{{#createCards}}
+  "template": "base/templates/oneTimeTask",
+  "buttonLabel": "Add a new task"
+{{/createCards}}
+
+{{#report}}
+  "name": "base/reports/childrenTable"
+{{/report}}
+
+== Review
+
+* Check that each source has been followed since the last review.
+* Check that the Compliance requirements list, the activities, the process descriptions, and the templates have been updated, or that a task exists for each update.
+
+Mark the review as *Passed* when the changes have been reviewed and the actions are recorded. Otherwise, mark it as *Failed*. Both transitions set the *Last reviewed* field to the current date.

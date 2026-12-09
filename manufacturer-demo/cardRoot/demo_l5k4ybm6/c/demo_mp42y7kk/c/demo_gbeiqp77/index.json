@@ -1,0 +1,14 @@
+{
+    "rank": "0|i",
+    "workflowState": "Draft",
+    "createdAt": "2026-12-09T16:45:19.152Z",
+    "links": [],
+    "cardType": "base/cardTypes/review",
+    "title": "Review of the Assets list (December 2026)",
+    "templateCardKey": "ismsa_8g2qk2hj",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "base/fieldTypes/identifier": "ismsa_review_asset-register",
+    "lastUpdated": "2026-12-09T16:45:19.153Z",
+    "base/fieldTypes/owner": "it.manager@example.com"
+}

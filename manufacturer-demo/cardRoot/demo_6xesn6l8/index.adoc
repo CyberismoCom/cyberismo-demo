@@ -1,0 +1,43 @@
+This demo shows how IoT Company, a device manufacturer of about 60 people, manages its security with Cyberismo. The company manages the security of its organisation in a governance programme, and the security of each product in a security project. Follow the steps below in any order.
+
+== See where the company stands
+
+Open {{#xref}}"cardKey":"demo_l5k4ybm6"{{/xref}}. The dashboard shows the progress of each area and the next steps. Click a tile to open the next activity.
+
+== Check an activity and its evidence
+
+Open {{#xref}}"cardKey":"demo_gp17djr7"{{/xref}}. The activity shows its planned evidence, and the automated checks explain its assessment. A document is valid when it is approved and its review is done.
+
+== Trace a risk of the company
+
+The risk {{#xref}}"cardKey":"demo_t08tuwtc"{{/xref}} comes from the data platform and the customer runtime data, and activities of the governance programme mitigate it. See all the risks in {{#xref}}"cardKey":"demo_l7ij90ok"{{/xref}}.
+
+== See where a product stands
+
+Open {{#xref}}"cardKey":"demo_no4y0o1u"{{/xref}}. The dashboard shows the progress of each phase, the next steps of the team, and what needs attention.
+
+== Find the next step of the product team
+
+Open the phase {{#xref}}"cardKey":"demo_umemr27e"{{/xref}}. Each activity shows its status and the evidence behind it. Mark an activity as not needed with the transition *Mark as not needed*. The tool asks for a justification, and the progress updates at once.
+
+== Model a threat
+
+Open {{#xref}}"cardKey":"demo_mrjvy0w6"{{/xref}}. Change a component or a data flow, and the diagrams update.
+
+== Trace a risk of the product
+
+The risk {{#xref}}"cardKey":"demo_mjibofs4"{{/xref}} is increased by the security issue {{#xref}}"cardKey":"demo_af76k982"{{/xref}}, and the security requirement {{#xref}}"cardKey":"demo_i8gd0sav"{{/xref}} mitigates it.
+
+== Prepare for the EU CRA
+
+The {{#xref}}"cardKey":"demo_hga9xbt4"{{/xref}} records how long the product gets security updates, and why.
+
+== Set up a new product
+
+Open {{#xref}}"cardKey":"demo_7bb3snjv"{{/xref}}. This project has just started, and it opens on a guided set-up. Answer the questions, and the project gets the activities that it needs.
+
+To start another product, open {{#xref}}"cardKey":"demo_ct0ofo24"{{/xref}} and select *Create a security project*.
+
+== Give feedback
+
+See https://docs.cyberismo.com/cards/docs_i13qzif0.html[Cyberismo documentation] for ways to give feedback and to join the discussion.

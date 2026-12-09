@@ -1,0 +1,69 @@
+{{#graph}}
+  "model": "ismsa/graphModels/assetsRisksControls",
+  "view": "ismsa/graphViews/risk"
+{{/graph}}
+
+== Risk description
+
+=== Related assets
+
+See linked assets.
+
+The related asset is linked to this risk, and the graph above shows it. It is "Microsoft 365".
+
+=== Threat
+
+An attacker gets the password of an employee through phishing and signs in to Microsoft 365. The attacker reads email and files, or sends phishing email to customers from a trusted account.
+
+=== Potential vulnerabilities
+
+An account can be taken over through these weaknesses:
+
+. Employees can be tricked into giving their password or approving a sign-in request.
+. Legacy sign-in methods that do not support MFA can let an attacker in.
+
+=== Consequences
+
+If an account is taken over, the effects are moderate:
+
+* Internal email and documents, including customer correspondence, are exposed.
+* The attacker sends fraudulent email or invoices to customers and partners.
+* Staff must spend time on investigation and recovery.
+
+== Risk analysis
+
+=== Existing controls
+
+The activity "Run security training and awareness" teaches staff to recognise phishing. The activity "Apply basic security practices" requires MFA for all accounts and a password manager for all staff.
+
+=== Justification for initial risk level
+
+The initial likelihood is moderate because phishing attacks against Microsoft 365 users are frequent. The initial impact is moderate because product source code and signing keys are not in Microsoft 365.
+
+== Risk treatment
+
+=== Risk treatment plan
+
+{{#report}}
+  "name": "base/reports/childrenTable"
+{{/report}}
+
+{{#createCards}}
+  "template": "base/templates/oneTimeTask",
+  "buttonLabel": "Add new tasks to treatment plan"
+{{/createCards}}
+
+{{#createCards}}
+  "template": "ismsa/templates/control",
+  "buttonLabel": "Add new controls to treatment plan"
+{{/createCards}}
+
+
+=== Justification for the residual risk
+
+The residual likelihood is low because MFA is enforced with conditional access, and legacy sign-in is blocked. Phishing exercises are done twice a year, and the results have improved. The residual impact stays moderate.
+
+== Risk monitoring
+
+When reviewing a risk that needs monitoring, evaluate the effectiveness of current controls.
+Consider the impacts of any significant incidents or other significant changes, and update this section accordingly.

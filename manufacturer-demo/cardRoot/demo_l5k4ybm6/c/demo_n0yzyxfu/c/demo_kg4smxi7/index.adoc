@@ -1,0 +1,522 @@
+
+This document describes the business context for IoT Company Oy and its products.
+
+== Introduction
+:icons: font
+
+In a competitive commercial environment, it is never possible to have "perfect security". Resources are always limited, and we want to allocate them wisely. Therefore, it makes sense to start the choice of cybersecurity work from the business context. Taking a business view helps in prioritisation and in choosing the controls that are proportional to the assets that we are protecting and to the risks that we have identified.
+
+It is useful to analyse and document the business context for the following aspects
+
+* A high-level description of the company, system or product, including purpose, users and main use cases
+* Motivation: business goals, reasons for investing in cybersecurity and security objectives
+* Environment: external compliance requirements, supply chain, delivery chain, the lifecycle of the solutions, competition and product security context
+* High-level assets that need protection
+* Damage scenarios and optionally, an analysis of threat agents
+* Conclusions about the choice of cybersecurity work and recommended next steps
+
+== Target of evaluation
+
+.Review instructions
+[%collapsible]
+====
+Target of evaluation(ToE) is the company, system or product subject to the business context analysis. Definition of the ToE should cover at least the following:
+
+* the purpose of the company, system or product
+* high level system architecture
+* users, stake holders and collaborators
+* main use cases
+====
+
+This cybersecurity business context analysis concerns IoT Company Oy, a device manufacturer in Tampere, Finland, with about 60 employees. It covers the company, the IoT device, the IoT Company data platform, and the new Gateway v2 product.
+
+The goal of IoT Company is to help industrial companies in the EU run their plants better with reliable runtime data and reports.
+
+The main services and use cases of IoT Company are:
+
+* The IoT device is installed in the OT network of the customer plant. It collects runtime data, for example from a distributed control system (DCS).
+* The device sends the data to the IoT Company data platform, a cloud service on AWS (region eu-north-1).
+* The data platform gives reports to the users at the customer.
+* We give support and security updates for the devices during their support period.
+
+The stakeholders of IoT Company with their needs and expectations are listed in the following table.
+
+[cols="1,2"]
+|===
+|Stakeholder | Needs and expectations
+
+| Plant operators and engineers (users)
+a| * Correct and timely reports
+* No disturbance to the plant process
+* Easy and secure login to the data platform
+
+| OT and security teams of the customers
+a| * Clear network requirements for the device
+* Security updates and vulnerability notifications
+* Answers to security questionnaires
+
+| Customers
+a| * Security of the supply chain, especially NIS2 entities
+* Customer data stays in the EU
+* Products that meet the CRA
+
+| Employees
+a| * Clear security rules
+* Tools that work well, also in remote work
+* Training
+
+| Subcontractors
+a| * Clear requirements from Nordic Electronics Manufacturing Oy for the manufacture of the hardware
+* Secure handling of the firmware images
+
+| Suppliers
+a| * Correct use of the services of AWS, Microsoft, GitHub, Atlassian, and 1Password
+* Payment and contract terms
+
+| Shareholders
+a| * Growth and profitability
+* No damage to the reputation of the company
+
+| Authorities
+a| * Compliance with the CRA, the GDPR, and other laws
+* Reports of actively exploited vulnerabilities and severe incidents in time
+
+| Security researchers
+a| * A clear way to report vulnerabilities
+* Fair handling and credit for reports
+
+| System integrators
+a| * Installation instructions and the security guide of the device
+* Support during commissioning
+
+|===
+
+
+
+== Motivation
+
+=== Business environment
+
+.Review instructions
+[%collapsible]
+====
+Business environment contains the landscape for the company, system or product.
+
+* Scale of the business and the potential customer base
+* Business objectives
+* Main challenges the company, system or product is to face during its life cycle.
+====
+
+The business environment is a niche B2B market for industrial monitoring in the EU. The customers are industrial companies, for example in the process industry and the energy sector. Sales cycles are long, and security is a common topic in tenders.
+
+The business objectives for IoT Company are
+
+* Grow sales in the Nordic countries and in Germany.
+* Launch Gateway v2 in 2027.
+* Meet the CRA requirements for all products before they apply on 11 December 2027.
+
+The main opportunities for IoT Company are
+
+* Customers that are NIS2 entities prefer suppliers that can show good security.
+* Early compliance with the CRA is a sales argument.
+* Gateway v2 can be secure by design from the start.
+
+The main challenges for IoT Company are
+
+* The CRA work is large for a small team.
+* Devices stay in use in OT networks for ten years or more.
+* Customers send many security questionnaires.
+* We depend on one contract manufacturer and on many open source components.
+
+
+=== Motivation to invest in cybersecurity
+
+.Review instructions
+[%collapsible]
+====
+This section should contain a description of the motivation for investing in cybersecurity.
+====
+
+The CRA makes product security mandatory, and the reporting obligations apply from 11 September 2026. Customers that are NIS2 entities ask us for evidence of supply chain security. A security incident in a customer plant through our device would severely damage the trust of all our customers.
+
+=== Security objectives
+
+.Review instructions
+[%collapsible]
+====
+Security objectives can be created to ensure:
+
+* Confidentiality
+* Integrity
+* Availability
+* Accountability
+* Authenticity / Trustworthiness
+* Non-repudiation
+* Privacy
+* Dependability
+====
+
+Security objectives of IoT Company are:
+
+* Integrity and availability of the customer process: the device only reads data and never disturbs the DCS.
+* Confidentiality and integrity of customer runtime data in transit and in the data platform.
+* Authenticity of the firmware: devices accept only signed firmware updates.
+* Confidentiality of the source code and the signing keys.
+* Availability of the data platform at the level agreed in customer contracts.
+* Privacy of the users, according to the GDPR.
+
+== Environment
+
+=== High-level requirements
+
+.Review instructions
+[%collapsible]
+====
+
+This section should describe the most important requirements from customers, internal stakeholders, authorities and standards.
+
+For an ISMS, list the interested parties, such as customers, employees, owners, suppliers, and authorities, and their requirements that are relevant to information security. Say which of these requirements the ISMS addresses. Include the requirements for the use of AI, for example customer contracts that limit or forbid the use of AI with customer information. Keep the legal and regulatory requirements in the Compliance requirements list. See ISO/IEC 27001:2022 clause 4.2.
+====
+
+The most important requirements for IoT Company are
+
+* Customers: answers to security questionnaires, an SBOM of the device, and notifications of vulnerabilities.
+* Customers: customer data is stored and processed in the EU.
+* Customers: some contracts forbid giving customer data to AI services. The IT rules cover this.
+* Customers that are NIS2 entities: supply chain security clauses in contracts.
+* Employees: clear and practical security rules.
+* Owners: continuity of the business and protection of the reputation.
+
+The ISMS addresses all these requirements. The legal and regulatory requirements are in the Compliance requirements list.
+
+=== Supply chain
+
+.Review instructions
+[%collapsible]
+====
+
+This section should describe the most suppliers for company, system or product.
+Include also considerations about the security posture of the key suppliers.
+====
+
+The most important suppliers for IoT Company are
+
+* Nordic Electronics Manufacturing Oy manufactures the device hardware and installs the factory firmware image. We review its security once a year. The signing keys stay with IoT Company.
+* AWS hosts the data platform in the region eu-north-1. AWS has ISO/IEC 27001 certification and SOC 2 reports.
+* Microsoft 365, GitHub, Jira, and 1Password are the main SaaS services for office work and development.
+* Open source components in the firmware, for example Linux and SQLite. We track them in the SBOM and monitor them for vulnerabilities.
+
+=== Delivery chain and lifecycle (for products and services)
+
+.Review instructions
+[%collapsible]
+====
+This section should describe the role of this product or solution in the Operational Technology (OT) delivery chain.
+
+* Is this a repeatable product that can be used in multiple environments?
+
+* Is this a customer specific solution?
+
+* Is this a service that supports multiple customer specific solutions?
+
+This section should also describe the lifecycle phases of this product or solution:
+
+* Design and implementation
+* Delivery to the customer or end user environment
+* Operations and maintenance during the operations phase
+* End of life
+====
+
+The IoT device is a repeatable product that is used at many customer sites. The data platform is a service that supports all customers. The lifecycle phases are:
+
+* Design and implementation: in-house, according to IEC 62443-4-1.
+* Manufacturing: at Nordic Electronics Manufacturing Oy.
+* Delivery: the customer or a system integrator installs the device in the OT network.
+* Operations and maintenance: we give security updates for a support period of at least five years.
+* End of life: we inform customers 12 months before the end of support. The customer resets the device to delete the data.
+
+
+
+=== Security context
+
+.Review instructions
+[%collapsible]
+====
+Security context defines the security provided by the environment, where the target of evaluation is intended to be used.
+
+Check that the assumptions about the product security context have been documented.
+
+The security context could include:
+
+* Expected location in the network
+* Physical or cyber security that is required to be provided by the deployment environment
+* Whether isolation from network perspective is expected to be provided by the deployment environment
+
+You can describe the product security context here, or link to a separate document.
+====
+
+The device is installed in a separate zone of the customer OT network, for example a DMZ, according to the zones and conduits of IEC 62443. It reads data from the DCS and does not write to it. It opens only outbound TLS connections to the data platform.
+
+We assume that the customer controls physical access to the device and that the customer firewall allows only the connections given in the security guide of the device.
+
+
+=== Competition
+
+.Review instructions
+[%collapsible]
+====
+This section should describe the competitors, their security posture and security related trends among the competition.
+====
+
+The main competitors of IoT Company are:
+
+* Large automation vendors with their own monitoring services. Many of them have IEC 62443-4-1 certified development processes.
+* Small IoT companies in the Nordic countries and in Germany. Their security posture varies.
+* The trend is that customers use security as a selection criterion in tenders.
+
+=== Cybersecurity management context
+
+.Review instructions
+[%collapsible]
+====
+This section should describe or link to separate documentation about
+
+* Security related roles and responsibilities related to the system
+* Incident management process for the company, system or product
+====
+
+The security roles are in the security role assignments. The information security policy, the risk management process, the process for managing vulnerabilities and updates, and the coordinated vulnerability disclosure policy are in the Documents list. Incidents are recorded in the Incidents list.
+
+=== Climate change and sustainability
+
+.Review instructions
+[%collapsible]
+====
+
+This section should describe
+
+* What kinds of effect climate change could have for company, system or product
+* How company, system or product could affect the climate change (e.g. use of AI)
+* Whether interested parties have requirements related to climate change, for example customers who ask for sustainability information
+
+====
+
+Climate change is posing escalating challenges on all human activities, including businesses.
+In some cases, impacts associated with climate change could disrupt supply chains,
+open new vulnerabilities for malicious actors to exploit, or cause other problems that could
+be interlinked with cybersecurity.
+
+Extreme weather can delay the deliveries of electronic components and the logistics of the contract manufacturer. Storms can cause power cuts at the Tampere office and the test lab.
+
+The device uses little power. The data platform uses cloud capacity in a region that uses mainly renewable energy. Our use of AI is small.
+
+Some customers ask for the carbon footprint of the product and other sustainability information in tenders.
+
+=== Geopolitical situation
+
+.Review instructions
+[%collapsible]
+====
+This section should describe how the geopolitical situation could affect the company, system, or product, for example:
+
+* dependence on service providers from outside the EU, and the effect of sanctions or policy changes on them
+* state-sponsored threat actors and the threat level in the countries where the organisation operates
+* regulation that changes the demand for the products and services
+====
+
+AWS, Microsoft, and GitHub are US companies. Changes in US policy can affect their services, although the data stays in EU regions. Many electronic components come from Asia, and export restrictions can cause shortages. State-sponsored actors target critical infrastructure in Finland and in the EU, and so also the OT networks of our customers. The CRA and NIS2 increase the demand for secure products. The risk assessment considers the cloud dependence, the component supply, and the state-sponsored actors.
+
+== Assets
+
+=== Assets that need protection
+
+.Review instructions
+[%collapsible]
+====
+This section should lists the most important assets categories that need protection. Assets may include
+
+* information assets
+* connected systems
+* the process that is being controlled or monitored
+* physical assets
+* hardware
+* 3rd party technologies, especially if there are export restrictions, 3rd party IPR or DRM considerations
+* sensitive data
+* training material and simulators
+* other copyrighted material such as images, icons and logos.
+
+Preferably, assets should be prioritized or the most critical assets should be identified.
+====
+
+The primary assets are:
+
+* The customer process that the device is connected to (the most critical)
+* Customer runtime data and reports
+* Product development: the firmware, the data platform software, and their source code
+* Delivery of the devices and the security updates
+* Customer support and vulnerability handling
+
+The supporting assets are:
+
+* The firmware signing keys and the build pipeline in GitHub
+* The data platform environment in AWS
+* Microsoft 365 and Entra ID
+* Laptops managed with Intune
+* The device test lab in the Tampere office
+* The contract manufacturer
+* Key personnel
+
+=== Roadmap
+
+.Review instructions
+[%collapsible]
+====
+Cybersecurity work should be planned in the light of the overall product or solution roadmap. This section should document
+
+* Ongoing development efforts
+* Planned development efforts
+====
+
+The ongoing development efforts related to IoT Company are:
+
+* CRA compliance of the IoT device: SBOM, vulnerability handling, and security updates
+* Start of the Gateway v2 project
+
+The planned development efforts related to IoT Company are:
+
+* Development of Gateway v2 in 2027
+* Reporting to the CRA single reporting platform through NCSC-FI
+
+The security advisor takes part in each project from the start. Gateway v2 gets a threat model in its design phase.
+
+The CISO uses about half of the work time for security. The security advisor works full time on product security, and the security response engineer works half time on product security operations.
+
+
+== Threat intelligence
+
+=== Damage scenarios in the order of decreasing priority
+
+.Review instructions
+[%collapsible]
+====
+
+NIST SP800-82 based possible damage scenarios
+
+* Impact on national security — resist an act of terrorism
+* Injury or death of employees or persons in the community
+* Release, diversion, or theft of hazardous materials
+* Environmental damage, Product contamination
+* Own or customer’s monetary loss
+* Loss of own or customer brand image
+* Loss of confidence of customers or customer’s customers
+* Violation of regulatory requirements, legal issues
+* Reduction or loss of production
+* Damage to equipment
+* Loss of proprietary or confidential information
+====
+
+The most important damage scenarios for IoT Company are:
+
+* An attack through the device disturbs the customer process and causes a loss of production.
+* A malicious firmware update reaches many devices.
+* Customer runtime data or reports leak.
+* We do not meet the CRA, which leads to fines or a sales ban.
+* Customers lose confidence in our products.
+* The source code or the signing keys leak.
+
+=== Threat landscape
+
+.Review instructions
+[%collapsible]
+====
+What kinds of threats intelligence sources are relevant for the company, system or product.
+
+What kinds of threat are most relevant for the company, system or product, see for example https://www.enisa.europa.eu/publications/interoperable-eu-risk-management-toolbox
+====
+
+The most relevant threat intelligence sources for IoT Company are:
+
+* Alerts and weekly reviews of NCSC-FI
+* ICS advisories of CISA
+* Security advisories of AWS, Microsoft, and GitHub
+* Vulnerability databases for the components in the SBOM
+* The ENISA threat landscape report
+
+The most relevant threat categories for IoT Company are:
+
+* Ransomware and other malware
+* Phishing and account takeover
+* Supply chain attacks through open source components or the contract manufacturer
+* Attacks against OT networks
+* Denial of service against the data platform
+* Exploitation of vulnerabilities in the device
+
+=== Threat agents
+
+.Review instructions
+[%collapsible]
+====
+Identifying possible threat agents is an OPTIONAL step in business context analysis.
+
+You may identify potential attacker to understand their motivations and capabilities. Consider the following aspects
+
+* Targeted - Untargeted
+* Authenticated - Unauthenticated
+* Potential unfriendly threat agents
+* Attacker location
+* Internal - external
+* Amount of resources
+====
+
+The most relevant threat agents for IoT Company are:
+
+* Cyber criminals: external, mostly untargeted, for example ransomware.
+* State-sponsored actors: external, targeted at the OT networks of customers, with many resources.
+* Hacktivists: external, targeted at visible industrial companies.
+* Insiders who make mistakes, for example in configuration.
+
+== Conclusions
+
+.Review instructions
+[%collapsible]
+====
+This section should document
+
+* high-level conclusions about the cybersecurity priorities or
+* the recommended next steps.
+* any identified cybersecurity related opportunities
+====
+
+The first priority is product security according to the CRA: vulnerability handling, signed updates, and the SBOM. The second priority is to protect the source code and the signing keys. An ISMS based on ISO/IEC 27001 helps us answer customer questions with evidence. The next steps are the threat model of Gateway v2 and an incident response exercise with the CRA reporting steps.
+
+== Scope of Information Security Management System
+
+.Review instructions
+[%collapsible]
+====
+This section should define the scope of the information security management system (ISMS). See ISO/IEC 27001:2022 clause 4.3.
+
+* the organisational units, locations, services, and information systems in the scope
+* the exclusions, with a reason for each
+* the interfaces and dependencies between the activities in the scope and the activities of other organisations
+====
+
+The ISMS covers all of IoT Company Oy: the Tampere office and the device test lab, remote work in Finland, the development and support of the IoT device, Gateway v2, and the data platform, and the information systems that we use (Microsoft 365, Intune, GitHub, Jira, AWS, and 1Password).
+
+Exclusions:
+
+* Manufacturing at Nordic Electronics Manufacturing Oy. The manufacturer is responsible for it, and we manage it as a supplier.
+* The physical security of the AWS data centres. AWS is responsible for it.
+
+The interfaces are the OT networks of the customers, the contract manufacturer, and the cloud service providers. Certification of the ISMS is out of scope for now.
+
+== Reviews
+
+{{#createCards}}
+    "template": "base/templates/reviewTask",
+    "buttonLabel": "Add new review task"
+{{/createCards}}
+
+{{#report}}
+  "name": "base/reports/childrenTable"
+{{/report}}

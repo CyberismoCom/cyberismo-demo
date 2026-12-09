@@ -1,6 +1,0 @@
-{
-    "name": "ismsa/fieldTypes/soaVersion",
-    "displayName": "Version",
-    "dataType": "number",
-    "description": "Version number of the Statement of Applicability"
-}

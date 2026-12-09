@@ -1,0 +1,19 @@
+{{#graph}}
+  "model": "ismsa/graphModels/assetsRisksControls",
+  "view": "ismsa/graphViews/asset"
+{{/graph}}
+
+== Asset description
+
+The IoT Company data platform is the cloud service that receives runtime data from the IoT devices. It gives reports to customer users. The platform runs on AWS in the eu-north-1 region.
+
+== Related risks
+
+{{#createCards}}
+  "template": "ismsa/templates/risk",
+  "buttonLabel": "Add new risk"
+{{/createCards}}
+
+{{#report}}
+  "name": "ismsa/reports/relatedRisks"
+{{/report}}

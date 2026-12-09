@@ -1,0 +1,11 @@
+{
+    "rank": "0|cq",
+    "workflowState": "None",
+    "createdAt": "2026-12-09T16:35:00.476Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/technologyAssessmentRegister",
+    "title": "Technology assessments",
+    "templateCardKey": "secdeva_rpvcmv6f",
+    "base/fieldTypes/identifier": "secdeva_register_technology-assessments",
+    "lastUpdated": "2026-12-09T16:35:00.483Z"
+}

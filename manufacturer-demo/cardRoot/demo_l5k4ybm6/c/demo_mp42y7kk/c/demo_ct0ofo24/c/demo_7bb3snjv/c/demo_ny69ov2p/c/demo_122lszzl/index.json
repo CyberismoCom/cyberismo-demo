@@ -1,0 +1,13 @@
+{
+    "rank": "0|bn",
+    "workflowState": "None",
+    "createdAt": "2026-12-09T16:35:00.476Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/riskRegister",
+    "title": "Risks",
+    "templateCardKey": "secdeva_266nlbuz",
+    "base/fieldTypes/informationClassification": "internal",
+    "ismsa/fieldTypes/acceptableRiskLevel": "low",
+    "base/fieldTypes/identifier": "secdeva_register_risks",
+    "lastUpdated": "2026-12-09T16:35:00.481Z"
+}

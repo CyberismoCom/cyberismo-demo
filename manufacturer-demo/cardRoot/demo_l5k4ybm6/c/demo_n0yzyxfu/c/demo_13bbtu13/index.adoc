@@ -1,0 +1,45 @@
+== Purpose
+
+This plan defines the security training and the awareness activities of the year, and who takes part in them.
+
+== Target groups and training
+
+[width="100%",cols="25%,35%,20%,20%",options="header"]
+|===
+|Target group |Training or activity |When |Responsible
+
+|All employees and contractors
+|Security basics e-learning at onboarding and once a year. Phishing exercises. Short security tips in the monthly staff meeting
+|Onboarding, course in March 2026, phishing exercises each quarter
+|CISO
+
+|Management
+|Briefing on the risk status, the CRA obligations, and the role of the management in incidents. Participation in the incident response exercise
+|September 2026
+|CISO
+
+|People who use AI in their work
+|AI literacy: the IT rules for AI tools, the information allowed in them, the limits of AI results, and how to report problems. Article 4 of the EU AI Act requires this
+|Onboarding, update in May 2026
+|IT manager
+
+|Developers and administrators
+|Secure development training based on IEC 62443-4-1 and the CRA. AWS security training for the data platform team. The training of the Gateway v2 team is planned in its project
+|April and October 2026
+|Security advisor
+|===
+
+== Records
+
+The e-learning service records the completed courses. HR keeps the participation lists of the other sessions in SharePoint. The CISO reports the participation rates in the security metrics report.
+
+== Reviews
+
+{{#createCards}}
+    "template": "base/templates/reviewTask",
+    "buttonLabel": "Add a new review task"
+{{/createCards}}
+
+{{#report}}
+  "name": "base/reports/childrenTable"
+{{/report}}

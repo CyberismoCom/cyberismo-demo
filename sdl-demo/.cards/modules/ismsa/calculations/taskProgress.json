@@ -1,5 +1,0 @@
-{
-    "name": "ismsa/calculations/taskProgress",
-    "displayName": "Task progress",
-    "description": "Calculates Tasks list progress from task and security target states"
-}

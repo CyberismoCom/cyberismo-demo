@@ -1,0 +1,19 @@
+{{#graph}}
+  "model": "ismsa/graphModels/assetsRisksControls",
+  "view": "ismsa/graphViews/asset"
+{{/graph}}
+
+== Asset description
+
+Customer runtime data is the measurement and event data that the IoT devices send from customer OT networks. The IoT Company data platform stores the data and uses it for the reports that customers see. The data shows how customer plants operate, so its integrity and confidentiality are important to customers.
+
+== Related risks
+
+{{#createCards}}
+  "template": "ismsa/templates/risk",
+  "buttonLabel": "Add new risk"
+{{/createCards}}
+
+{{#report}}
+  "name": "ismsa/reports/relatedRisks"
+{{/report}}

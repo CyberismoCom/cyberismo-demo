@@ -1,0 +1,18 @@
+{
+    "rank": "0|b",
+    "workflowState": "Treatment planned",
+    "createdAt": "2026-12-09T16:46:40.430Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/risk",
+    "title": "Unapproved firmware installed at the contract manufacturer",
+    "templateCardKey": "ismsa_cu9vhbb0",
+    "lastUpdated": "2026-12-09T16:46:40.432Z",
+    "lastTransitioned": "2026-06-15T09:00:00.000Z",
+    "base/fieldTypes/owner": "quality@example.com",
+    "ismsa/fieldTypes/riskInitialLikelihood": "low",
+    "ismsa/fieldTypes/riskInitialImpact": "high",
+    "ismsa/fieldTypes/riskMitigationStrategy": "mitigate",
+    "ismsa/fieldTypes/riskResidualLikelihood": "veryLow",
+    "ismsa/fieldTypes/riskResidualImpact": "high",
+    "base/fieldTypes/informationClassification": "internal"
+}

@@ -1,0 +1,13 @@
+{
+    "rank": "0|b",
+    "workflowState": "Open",
+    "createdAt": "2026-12-09T16:39:07.281Z",
+    "links": [],
+    "cardType": "base/cardTypes/reviewTask",
+    "title": "Document review - Security monitoring plan",
+    "templateCardKey": "ismsa_och5vlv0",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "lastUpdated": "2026-12-09T16:39:07.284Z",
+    "base/fieldTypes/owner": "security.advisor@example.com"
+}

@@ -1,0 +1,15 @@
+{
+    "rank": "0|e",
+    "workflowState": "Assigned",
+    "createdAt": "2026-12-09T16:37:17.647Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/securityRole",
+    "title": "External communications responsible",
+    "templateCardKey": "ismsa_klg8x57h",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "ismsa_role_external-communications",
+    "lastUpdated": "2026-12-09T16:37:17.649Z",
+    "base/fieldTypes/owner": "communications@example.com",
+    "ismsa/fieldTypes/deputy": "ceo@example.com",
+    "lastTransitioned": "2026-04-02T09:00:00.000Z"
+}

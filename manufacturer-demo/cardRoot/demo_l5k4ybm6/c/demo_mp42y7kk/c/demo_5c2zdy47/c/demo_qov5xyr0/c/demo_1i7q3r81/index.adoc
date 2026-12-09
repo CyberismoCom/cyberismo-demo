@@ -1,0 +1,19 @@
+{{#graph}}
+  "model": "ismsa/graphModels/assetsRisksControls",
+  "view": "ismsa/graphViews/asset"
+{{/graph}}
+
+== Asset description
+
+Microsoft 365 gives the company email, Teams, SharePoint, and user accounts in Entra ID. All employees use it every day. Entra ID is also the single sign-on for GitHub and the data platform.
+
+== Related risks
+
+{{#createCards}}
+  "template": "ismsa/templates/risk",
+  "buttonLabel": "Add new risk"
+{{/createCards}}
+
+{{#report}}
+  "name": "ismsa/reports/relatedRisks"
+{{/report}}

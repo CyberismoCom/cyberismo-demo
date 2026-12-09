@@ -1,0 +1,79 @@
+== Introduction
+
+This document lists the authorities that the organisation must or can contact, when to contact them, and how. Keep a copy where the people in the incident management process can find it, also when the normal systems are not available.
+
+NIS2 does not apply to IoT Company Oy, so this document has no competent authority for NIS2.
+
+== Authorities
+
+[width="100%",cols="20%,30%,30%,20%",options="header"]
+|===
+|Authority |When to contact |Reporting channel or contact details |Who contacts
+
+|National CSIRT: Traficom National Cyber Security Centre Finland (NCSC-FI)
+|Actively exploited vulnerabilities and severe incidents of the products (CRA, Article 14), and other significant incidents
+|The CRA single reporting platform of ENISA; for other reports, see the NCSC-FI web site
+|security.response@example.com, backup ciso@example.com
+
+|Data protection authority: Office of the Data Protection Ombudsman
+|A personal data breach
+|The notification form on the web site of the Office of the Data Protection Ombudsman
+|ciso@example.com
+
+|Market surveillance authorities: Traficom
+|Requests about the conformity of the products with the CRA
+|See the Traficom web site
+|quality@example.com
+
+|Police
+|A suspected crime
+|The online crime report of the Finnish Police, or the emergency number 112 in an emergency
+|ciso@example.com, with ceo@example.com
+|===
+
+== Registrations
+
+Some regulations require that the organisation registers with an authority before anything happens. For example, an entity under NIS2 gives its information to the competent authority (NIS2 Directive, Article 3(4)). The national law sets the authority and the deadline, for example section 41 of the Cybersecurity Act in Finland.
+
+[width="100%",cols="25%,25%,25%,25%",options="header"]
+|===
+|Regulation |Authority |Date of registration, or "not required" |Who keeps the information up to date
+
+|NIS2 (national law)
+|Not applicable
+|Not required, because NIS2 does not apply to IoT Company Oy
+|ciso@example.com checks this in each review
+
+|CRA (Regulation (EU) 2024/2847)
+|ENISA single reporting platform, through NCSC-FI
+|Not required before the first report
+|security.response@example.com
+|===
+
+Check the registrations in the review of this document. Update the information when it changes, for example when the contact details or the services change.
+
+== Reporting deadlines
+
+[width="100%",cols="30%,40%,30%",options="header"]
+|===
+|Regulation |Event |Deadline
+
+|GDPR (Regulation (EU) 2016/679), Article 33
+|A personal data breach
+|Without undue delay and, where feasible, within 72 hours
+
+|CRA (Regulation (EU) 2024/2847), Article 14
+|An actively exploited vulnerability or a severe incident that has an impact on the security of a product
+|Early warning within 24 hours, notification within 72 hours, final report within 14 days after a fix (vulnerability) or 1 month (incident)
+|===
+
+== Reviews
+
+{{#createCards}}
+    "template": "base/templates/reviewTask",
+    "buttonLabel": "Add a new review task"
+{{/createCards}}
+
+{{#report}}
+  "name": "base/reports/childrenTable"
+{{/report}}

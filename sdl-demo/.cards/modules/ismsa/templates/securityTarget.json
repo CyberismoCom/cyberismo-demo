@@ -1,6 +1,0 @@
-{
-    "displayName": "Cybersecurity target",
-    "description": "A cybersecurity target that needs to be stored in the Security targets list.",
-    "category": "Cybersecurity management",
-    "name": "ismsa/templates/securityTarget"
-}

@@ -1,0 +1,32 @@
+{
+    "rank": "0|c",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T16:46:29.609Z",
+    "links": [
+        {
+            "linkType": "ismsa/linkTypes/presentsRisk",
+            "cardKey": "demo_wzlmjyvd"
+        }
+    ],
+    "cardType": "ismsa/cardTypes/asset",
+    "title": "Product source code and firmware signing keys",
+    "templateCardKey": "ismsa_eezz5laa",
+    "lastUpdated": "2026-12-09T16:47:14.210Z",
+    "lastTransitioned": "2026-04-20T09:00:00.000Z",
+    "base/fieldTypes/owner": "architect@example.com",
+    "ismsa/fieldTypes/assetConfidentiality": "high",
+    "ismsa/fieldTypes/assetIntegrity": "high",
+    "ismsa/fieldTypes/assetAvailability": "medium",
+    "ismsa/fieldTypes/assetCriticalityForOperations": "high",
+    "ismsa/fieldTypes/assetRiskEvaluationNeeded": "yes",
+    "ismsa/fieldTypes/assetHse": "low",
+    "ismsa/fieldTypes/assetCompliance": "high",
+    "ismsa/fieldTypes/assetPersonalInformation": "none",
+    "ismsa/fieldTypes/assetType": "Data",
+    "ismsa/fieldTypes/assetLocation": "GitHub (source code) and an offline hardware security module in the Tampere office (signing keys)",
+    "ismsa/fieldTypes/assetBackups": "GitHub is mirrored daily to AWS S3. The signing keys have an encrypted backup in a bank safe deposit box.",
+    "ismsa/fieldTypes/dataCategories": [
+        "cryptographicKeyMaterial"
+    ],
+    "base/fieldTypes/informationClassification": "confidential"
+}

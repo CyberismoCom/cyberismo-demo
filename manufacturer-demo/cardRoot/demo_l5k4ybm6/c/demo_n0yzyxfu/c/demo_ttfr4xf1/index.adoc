@@ -1,0 +1,78 @@
+== Introduction
+
+This plan lists the records that the organisation keeps, why it keeps them, for how long, and how it protects them.
+
+== Records
+
+[width="100%",cols="18%,18%,14%,14%,18%,18%",options="header"]
+|===
+|Type of record |Reason |Retention period |Owner |Storage location |Protection
+
+|Incident records and notifications to authorities
+|Evidence for authorities and customers, CRA Article 14 and GDPR Article 33
+|5 years after the incident is closed
+|ciso@example.com
+|The Incidents list of the governance programme
+|Access for the security team only, backups
+
+|Approved documents and reviews of the governance programme
+|Evidence of the management system, ISO/IEC 27001 clause 7.5
+|5 years after the document is replaced
+|ciso@example.com
+|The governance programme
+|Version history in GitHub, access control, backups
+
+|Technical documentation of the products
+|CRA Article 31 and Annex VII
+|10 years after the product is placed on the market, or the support period if it is longer
+|product.owner@example.com
+|The product projects in GitHub and SharePoint
+|Access control, MFA, backups
+
+|EU declaration of conformity
+|CRA Article 28
+|10 years after the product is placed on the market, or the support period if it is longer
+|quality@example.com
+|SharePoint, quality folder
+|Read-only after approval, backups
+
+|Contracts with customers and suppliers
+|Legal claims and the Finnish Accounting Act
+|10 years after the contract ends
+|ceo@example.com
+|SharePoint, contracts folder
+|Access for management only
+
+|Personal data of employees
+|Employment law and payroll
+|As the law requires, normally 2 to 10 years after employment ends
+|hr@example.com
+|The HR system and SharePoint, HR folder
+|Access for HR only, GDPR deletion rules
+
+|Security logs of Microsoft 365 and AWS
+|Investigation of incidents
+|1 year
+|it.manager@example.com
+|Microsoft Purview and AWS CloudTrail
+|Write-once storage, restricted access
+|===
+
+== Deletion and archiving
+
+The owner of each record type checks once a year which records have passed their retention period, and deletes them or moves them to the archive folder in SharePoint. The CISO decides about a legal hold, for example during a dispute or an investigation, and the CEO approves it.
+
+== Checks
+
+Each year in the review of this plan, the CISO takes samples of each record type and checks that the records exist and that they can be read. The CISO records the result in the review task. The first check was done on 22 October 2026.
+
+== Reviews
+
+{{#createCards}}
+    "template": "base/templates/reviewTask",
+    "buttonLabel": "Add a new review task"
+{{/createCards}}
+
+{{#report}}
+  "name": "base/reports/childrenTable"
+{{/report}}

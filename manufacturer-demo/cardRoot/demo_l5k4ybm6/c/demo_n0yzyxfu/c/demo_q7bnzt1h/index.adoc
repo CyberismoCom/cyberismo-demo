@@ -1,0 +1,35 @@
+== Scope
+
+The review was done on 16 September 2026 by the IT manager (it.manager@example.com). The CISO (ciso@example.com) reviewed the administrator rights of the IT manager.
+
+* Microsoft Entra ID (the identity provider) and Microsoft 365
+* AWS, the IoT Company data platform
+* GitHub
+* Jira
+* 1Password
+* The AI tools, and their API keys and integrations
+
+== Review
+
+* Check that each account belongs to a current employee, contractor, or approved service.
+* Check that the accounts of the people who have left or changed roles have been removed or changed.
+* Check that the administrator and other privileged rights are given only to the people who need them.
+* Check that multi-factor authentication is on for remote access and for privileged accounts.
+* Check the accounts of the AI tools, the API keys, and the permissions of the AI agents and integrations, for example MCP servers. Each has an owner, and only the access that its task needs.
+
+== Findings
+
+All accounts belong to current employees, contractors, or approved services. Multi-factor authentication is on for all accounts in Entra ID, AWS, and GitHub. Two accounts of people who left were already removed.
+
+Minor finding: one GitHub personal access token of a former integration had no owner. The token was revoked during the review. Action: record an owner for each GitHub token in the Assets list. Owner: it.manager@example.com.
+
+{{#createCards}}
+  "template": "base/templates/oneTimeTask",
+  "buttonLabel": "Add a new task"
+{{/createCards}}
+
+{{#report}}
+  "name": "base/reports/childrenTable"
+{{/report}}
+
+Mark the review as *Passed* when the access rights are correct or the changes are recorded. Otherwise, mark it as *Failed*. Both transitions set the *Last reviewed* field to the current date.

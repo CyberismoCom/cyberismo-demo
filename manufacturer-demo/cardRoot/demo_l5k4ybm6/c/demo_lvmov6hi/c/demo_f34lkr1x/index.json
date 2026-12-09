@@ -1,0 +1,16 @@
+{
+    "rank": "0|n",
+    "workflowState": "Needed",
+    "createdAt": "2026-12-09T16:35:53.262Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Manage the assets of the organisation",
+    "templateCardKey": "ismsa_3l6gvmty",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/adoptionStep": "step2",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/reviewMonth": "april",
+    "base/fieldTypes/identifier": "ismsa_control_manage-assets",
+    "lastUpdated": "2026-12-09T16:35:53.457Z",
+    "lastTransitioned": "2026-12-09T16:35:53.457Z"
+}

@@ -1,0 +1,18 @@
+{
+    "title": "IoT device",
+    "cardType": "secdeva/cardTypes/project2",
+    "workflowState": "Active",
+    "rank": "0|b",
+    "base/fieldTypes/adoptionStep": "step1",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "secdeva_project",
+    "links": [],
+    "lastUpdated": "2026-12-09T16:06:38.476Z",
+    "templateCardKey": "secdeva_1viupwcw",
+    "createdAt": "2026-08-11T20:10:22.604Z",
+    "base/fieldTypes/owner": "product.owner@example.com",
+    "lastTransitioned": "2026-08-11T20:11:50.337Z",
+    "secdeva/fieldTypes/guidedSetUp": false,
+    "secdeva/fieldTypes/description": "An IoT device that is installed on customer OT networks. It connects to a cloud data platform, which gives reports to the users. It must protect the customer OT network and the data that it sends.",
+    "secdeva/fieldTypes/projectWritesSoftware": "yes"
+}

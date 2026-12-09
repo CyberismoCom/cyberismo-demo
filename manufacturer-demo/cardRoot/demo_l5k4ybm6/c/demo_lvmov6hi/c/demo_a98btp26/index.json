@@ -1,0 +1,21 @@
+{
+    "rank": "0|q",
+    "workflowState": "Needed",
+    "createdAt": "2026-12-09T16:35:53.941Z",
+    "links": [
+        {
+            "linkType": "ismsa/linkTypes/mitigates",
+            "cardKey": "demo_t08tuwtc"
+        }
+    ],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Operate security monitoring",
+    "templateCardKey": "ismsa_xvd1kzy7",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/adoptionStep": "step2",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/reviewMonth": "october",
+    "base/fieldTypes/identifier": "ismsa_control_operate-security-monitoring",
+    "lastUpdated": "2026-12-09T16:47:52.251Z",
+    "lastTransitioned": "2026-12-09T16:35:54.534Z"
+}

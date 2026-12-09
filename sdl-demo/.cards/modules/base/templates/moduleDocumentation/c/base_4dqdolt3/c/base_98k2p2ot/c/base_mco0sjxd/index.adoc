@@ -1,4 +1,0 @@
-{{#report}}
-  "name": "base/reports/moduleResources",
-  "type": "fieldTypes"
-{{/report}}

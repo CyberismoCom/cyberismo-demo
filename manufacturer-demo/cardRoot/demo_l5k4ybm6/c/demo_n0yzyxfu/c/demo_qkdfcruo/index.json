@@ -1,0 +1,17 @@
+{
+    "rank": "0|d",
+    "workflowState": "Approved",
+    "createdAt": "2026-12-09T16:37:25.873Z",
+    "links": [],
+    "cardType": "base/cardTypes/controlledDocument",
+    "title": "Authority contacts for IoT Company",
+    "templateCardKey": "ismsa_2tgy3wzp",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "base/fieldTypes/identifier": "ismsa_document_authority-contacts",
+    "lastUpdated": "2026-12-09T16:37:25.874Z",
+    "base/fieldTypes/owner": "quality@example.com",
+    "base/fieldTypes/approver": "ciso@example.com",
+    "base/fieldTypes/approvalDate": "2026-05-11",
+    "lastTransitioned": "2026-05-11T09:00:00.000Z"
+}

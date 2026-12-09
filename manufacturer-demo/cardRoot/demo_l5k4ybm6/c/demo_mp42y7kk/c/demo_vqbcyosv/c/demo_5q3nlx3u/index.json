@@ -1,0 +1,28 @@
+{
+    "rank": "0|c",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T16:46:36.363Z",
+    "links": [
+        {
+            "linkType": "ismsa/linkTypes/presentsRisk",
+            "cardKey": "demo_v4dwgcjp"
+        }
+    ],
+    "cardType": "ismsa/cardTypes/assetSupplier",
+    "title": "Nordic Electronics Manufacturing Oy",
+    "templateCardKey": "ismsa_ydmkvdjt",
+    "ismsa/fieldTypes/assetHse": "low",
+    "lastUpdated": "2026-12-09T16:47:17.877Z",
+    "lastTransitioned": "2026-04-20T09:00:00.000Z",
+    "base/fieldTypes/owner": "quality@example.com",
+    "ismsa/fieldTypes/assetConfidentiality": "medium",
+    "ismsa/fieldTypes/assetIntegrity": "high",
+    "ismsa/fieldTypes/assetAvailability": "high",
+    "ismsa/fieldTypes/assetCriticalityForOperations": "high",
+    "ismsa/fieldTypes/assetRiskEvaluationNeeded": "yes",
+    "ismsa/fieldTypes/assetCompliance": "high",
+    "ismsa/fieldTypes/assetPersonalInformation": "none",
+    "ismsa/fieldTypes/assetContactDetails": "The account manager and the quality contact are listed in the manufacturing agreement.",
+    "ismsa/fieldTypes/assetProvidedServices": "Manufacturing of the IoT device hardware, and installation of the signed factory firmware.",
+    "base/fieldTypes/informationClassification": "internal"
+}

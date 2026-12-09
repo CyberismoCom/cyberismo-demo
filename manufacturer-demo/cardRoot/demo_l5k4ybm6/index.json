@@ -1,0 +1,22 @@
+{
+    "rank": "0|g",
+    "workflowState": "Draft",
+    "createdAt": "2026-12-09T16:34:59.180Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/moduleHome",
+    "title": "Governance programme of IoT Company",
+    "templateCardKey": "ismsa_xtkwa8qe",
+    "base/fieldTypes/informationClassification": "internal",
+    "ismsa/fieldTypes/adoptionStep": "step1",
+    "base/fieldTypes/identifier": "ismsa_home",
+    "lastUpdated": "2026-12-09T16:34:59.181Z",
+    "ismsa/fieldTypes/homeScopeDescription": "The information security of IoT Company: its people, offices, IT services, and the cloud data platform of its products. The security of the products themselves is in the product projects.",
+    "base/fieldTypes/owner": "ciso@example.com",
+    "ismsa/fieldTypes/homeCra": "yes",
+    "ismsa/fieldTypes/homeNis2": "no",
+    "ismsa/fieldTypes/homeAiUse": "no",
+    "ismsa/fieldTypes/homeCentralWork": "yes",
+    "ismsa/fieldTypes/homeFullIsms": "yes",
+    "ismsa/fieldTypes/homeAssetRisks": "yes",
+    "ismsa/fieldTypes/homeOwnServices": "yes"
+}

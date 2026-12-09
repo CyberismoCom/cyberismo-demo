@@ -1,0 +1,14 @@
+{
+    "rank": "0|g",
+    "workflowState": "Draft",
+    "createdAt": "2026-12-09T16:35:50.556Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/register",
+    "title": "Tasks",
+    "templateCardKey": "ismsa_vj3wbmbv",
+    "base/fieldTypes/informationClassification": "internal",
+    "ismsa/fieldTypes/adoptionStep": "step2",
+    "ismsa/fieldTypes/progress": "task-progress",
+    "base/fieldTypes/identifier": "ismsa_register_isms-tasks",
+    "lastUpdated": "2026-12-09T16:35:50.557Z"
+}

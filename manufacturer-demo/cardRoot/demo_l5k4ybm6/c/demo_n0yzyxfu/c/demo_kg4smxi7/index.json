@@ -1,0 +1,17 @@
+{
+    "rank": "0|e",
+    "workflowState": "Approved",
+    "createdAt": "2026-12-09T16:37:34.095Z",
+    "links": [],
+    "cardType": "base/cardTypes/controlledDocument",
+    "title": "Business context analysis for IoT Company",
+    "templateCardKey": "ismsa_3y0d95yv",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "base/fieldTypes/identifier": "ismsa_document_business-context-analysis",
+    "lastUpdated": "2026-12-09T16:37:34.096Z",
+    "base/fieldTypes/owner": "ciso@example.com",
+    "base/fieldTypes/approver": "ceo@example.com",
+    "base/fieldTypes/approvalDate": "2026-03-09",
+    "lastTransitioned": "2026-03-09T09:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+    "rank": "0|b",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T16:46:28.264Z",
+    "links": [
+        {
+            "linkType": "ismsa/linkTypes/presentsRisk",
+            "cardKey": "demo_t08tuwtc"
+        }
+    ],
+    "cardType": "ismsa/cardTypes/asset",
+    "title": "Customer runtime data",
+    "templateCardKey": "ismsa_eezz5laa",
+    "lastUpdated": "2026-12-09T16:47:15.413Z",
+    "lastTransitioned": "2026-04-20T09:00:00.000Z",
+    "base/fieldTypes/owner": "product.owner@example.com",
+    "ismsa/fieldTypes/assetConfidentiality": "medium",
+    "ismsa/fieldTypes/assetIntegrity": "high",
+    "ismsa/fieldTypes/assetAvailability": "medium",
+    "ismsa/fieldTypes/assetCriticalityForOperations": "high",
+    "ismsa/fieldTypes/assetRiskEvaluationNeeded": "yes",
+    "ismsa/fieldTypes/assetHse": "low",
+    "ismsa/fieldTypes/assetCompliance": "high",
+    "ismsa/fieldTypes/assetPersonalInformation": "none",
+    "ismsa/fieldTypes/assetType": "Data",
+    "ismsa/fieldTypes/assetLocation": "IoT Company data platform on AWS, region eu-north-1",
+    "ismsa/fieldTypes/assetBackups": "Daily snapshots of the database, kept for 35 days in another AWS account.",
+    "ismsa/fieldTypes/dataCategories": [
+        "controlData",
+        "logData"
+    ],
+    "base/fieldTypes/informationClassification": "internal"
+}

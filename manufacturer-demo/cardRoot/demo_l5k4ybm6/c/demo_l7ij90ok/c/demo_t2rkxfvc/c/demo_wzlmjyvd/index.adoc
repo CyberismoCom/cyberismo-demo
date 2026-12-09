@@ -1,0 +1,70 @@
+{{#graph}}
+  "model": "ismsa/graphModels/assetsRisksControls",
+  "view": "ismsa/graphViews/risk"
+{{/graph}}
+
+== Risk description
+
+=== Related assets
+
+See linked assets.
+
+The related assets are linked to this risk, and the graph above shows them. They are "Product source code and firmware signing keys" and "GitHub".
+
+=== Threat
+
+An attacker or a malicious insider steals the private keys that sign the firmware of the IoT device. With the keys, the attacker can sign malicious firmware that the devices accept as genuine.
+
+=== Potential vulnerabilities
+
+The keys can be exposed through these weaknesses:
+
+. Only one hardware security module (HSM) holds the keys, so key operations depend on a few people and one location.
+. The steps of the signing and backup procedures are not yet written down in full.
+. A build server or a developer laptop that is compromised could send unapproved images to the HSM for signing.
+
+=== Consequences
+
+If the keys are stolen, the effects are severe:
+
+* Malicious firmware can be installed on customer devices in OT networks.
+* All devices in the field must get new keys, which needs a costly recall or a field update.
+* Customers lose trust, and the company must report the incident under the CRA.
+
+== Risk analysis
+
+=== Existing controls
+
+The keys are in an offline HSM in a locked room of the Tampere office. The activity "Set the information security policy" includes the cryptography rules, which define who can use the keys and how. Only two named people can sign releases, and each signing is logged.
+
+=== Justification for initial risk level
+
+The initial likelihood is low because the HSM is offline and physical access to it is restricted. The initial impact is very high because stolen keys would let an attacker control every device in the field.
+
+== Risk treatment
+
+=== Risk treatment plan
+
+{{#report}}
+  "name": "base/reports/childrenTable"
+{{/report}}
+
+{{#createCards}}
+  "template": "base/templates/oneTimeTask",
+  "buttonLabel": "Add new tasks to treatment plan"
+{{/createCards}}
+
+{{#createCards}}
+  "template": "ismsa/templates/control",
+  "buttonLabel": "Add new controls to treatment plan"
+{{/createCards}}
+
+
+=== Justification for the residual risk
+
+The residual likelihood is very low after the second HSM and the key ceremony procedure are in use. The procedure requires two people for each key operation. The residual impact stays very high because the consequences of a stolen key do not change.
+
+== Risk monitoring
+
+When reviewing a risk that needs monitoring, evaluate the effectiveness of current controls.
+Consider the impacts of any significant incidents or other significant changes, and update this section accordingly.

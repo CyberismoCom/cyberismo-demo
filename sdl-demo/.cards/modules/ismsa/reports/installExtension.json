@@ -1,6 +1,0 @@
-{
-    "name": "ismsa/reports/installExtension",
-    "displayName": "Add a library",
-    "category": "Uncategorised report",
-    "description": "If an extension is available for the card, then display a button to add the library."
-}

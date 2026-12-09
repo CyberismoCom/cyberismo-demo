@@ -1,0 +1,17 @@
+{
+    "rank": "0|s",
+    "workflowState": "Approved",
+    "createdAt": "2026-12-09T16:45:09.916Z",
+    "links": [],
+    "cardType": "base/cardTypes/controlledDocument",
+    "title": "Cryptography rules",
+    "templateCardKey": "ismsa_7t9gylyd",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "base/fieldTypes/identifier": "ismsa_document_cryptography-rules",
+    "lastUpdated": "2026-12-09T16:45:09.918Z",
+    "base/fieldTypes/owner": "it.manager@example.com",
+    "base/fieldTypes/approver": "ciso@example.com",
+    "base/fieldTypes/approvalDate": "2026-06-01",
+    "lastTransitioned": "2026-06-01T09:00:00.000Z"
+}

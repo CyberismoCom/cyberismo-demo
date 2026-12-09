@@ -1,0 +1,56 @@
+This document documents and justifies the support period.
+
+== Justification for the support period
+
+The following information must be considered when determining the support period, when applicable:
+
+1.{empty} The length of time during which the product is expected to be in use, taking into account reasonable user expectations regarding the support period, and the nature of the product and its intended purpose.
+
+The expected time of use of the product is:
+
+about 10 years. Customers install the IoT device in OT networks of industrial plants, where equipment is typically used for a long time.
+
+2.{empty} Any relevant laws that may determine the lifetime of products.
+
+* [ ] Relevant laws have not been identified
+* [x] Relevant laws have been identified
+
+The EU Cyber Resilience Act (CRA) applies to the IoT device. It requires a support period of at least five years. No other law sets the lifetime of the product.
+
+3.{empty} The support periods of competing products that offer a similar functionality
+
+The support periods of similar products are:
+
+Comparable industrial IoT gateways typically offer 5 to 10 years of security updates.
+
+4.{empty} The availability of the operating environment
+
+The device runs in customer OT networks and sends data to the IoT Company data platform on AWS. The company controls the data platform and will keep it available for the whole support period.
+
+5.{empty} The support periods of integrated components that provide core functions and are sourced from third parties
+
+The firmware uses an embedded Linux kernel from a long-term support (LTS) branch. When an LTS branch ends, the company moves the firmware to a newer LTS branch. SQLite is in the public domain, and its developers have committed to support it for a long time.
+
+6.{empty} Any relevant guidance provided by the dedicated administrative cooperation group (ADCO)
+
+* [x] Relevant guidance has not been identified
+* [ ] Relevant guidance has been identified
+
+ADCO has not published guidance on support periods for this product category. The company checks for new guidance in the yearly review of this document.
+
+== Determined support period
+
+NOTE: The support period shall be at least five years. Where the product is expected to be in use for less than five years, the support period shall correspond to the expected use time.
+
+The support period is 7 years from the end of sales.
+
+== Identified security issues
+
+{{#createCards}}
+  "template": "secdeva/templates/securityIssue",
+  "buttonLabel": "Create a new security issue"
+{{/createCards}}
+
+{{#report}}
+  "name": "secdeva/reports/securityIssueList"
+{{/report}}

@@ -1,3 +1,0 @@
-== Requirement content
-
-Sufficient event logging is enabled for critical activities.

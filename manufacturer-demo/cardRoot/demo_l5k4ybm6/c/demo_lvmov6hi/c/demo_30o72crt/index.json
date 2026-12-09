@@ -1,0 +1,16 @@
+{
+    "rank": "0|s",
+    "workflowState": "Needed",
+    "createdAt": "2026-12-09T16:35:53.941Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Plan business continuity and recovery",
+    "templateCardKey": "ismsa_28j0nsou",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/adoptionStep": "step2",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/reviewMonth": "september",
+    "base/fieldTypes/identifier": "ismsa_control_continuity-and-recovery",
+    "lastUpdated": "2026-12-09T16:35:54.338Z",
+    "lastTransitioned": "2026-12-09T16:35:54.338Z"
+}

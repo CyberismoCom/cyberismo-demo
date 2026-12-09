@@ -1,0 +1,15 @@
+{
+    "rank": "0|f",
+    "workflowState": "Assigned",
+    "createdAt": "2026-12-09T16:37:17.647Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/securityRole",
+    "title": "Compliance responsible",
+    "templateCardKey": "ismsa_lzathhu9",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "ismsa_role_compliance",
+    "lastUpdated": "2026-12-09T16:37:17.650Z",
+    "base/fieldTypes/owner": "quality@example.com",
+    "ismsa/fieldTypes/deputy": "ciso@example.com",
+    "lastTransitioned": "2026-04-02T09:00:00.000Z"
+}

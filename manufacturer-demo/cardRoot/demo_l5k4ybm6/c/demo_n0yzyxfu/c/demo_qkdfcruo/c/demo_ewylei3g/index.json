@@ -1,0 +1,15 @@
+{
+    "rank": "0|b",
+    "workflowState": "Closed as done",
+    "createdAt": "2026-12-09T16:37:25.874Z",
+    "links": [],
+    "cardType": "base/cardTypes/reviewTask",
+    "title": "Document review - Authority contacts",
+    "templateCardKey": "ismsa_rbij86u1",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "lastUpdated": "2026-12-09T16:37:25.875Z",
+    "base/fieldTypes/owner": "security.response@example.com",
+    "base/fieldTypes/lastReviewed": "2026-05-11",
+    "lastTransitioned": "2026-05-11T09:00:00.000Z"
+}

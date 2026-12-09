@@ -1,0 +1,16 @@
+{
+    "rank": "0|h",
+    "workflowState": "Passed",
+    "createdAt": "2026-12-09T16:38:34.369Z",
+    "links": [],
+    "cardType": "base/cardTypes/review",
+    "title": "Supplier security review (October 2026)",
+    "templateCardKey": "ismsa_g5z7kgur",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "base/fieldTypes/identifier": "ismsa_review_supplier-security",
+    "lastUpdated": "2026-12-09T16:38:34.370Z",
+    "base/fieldTypes/owner": "ciso@example.com",
+    "base/fieldTypes/lastReviewed": "2026-10-08",
+    "lastTransitioned": "2026-10-08T09:00:00.000Z"
+}
