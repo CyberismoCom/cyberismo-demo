@@ -1,14 +1,14 @@
 {
-    "title": "Operations",
+    "title": "Activities",
     "cardType": "ismsa/cardTypes/register",
     "workflowState": "Draft",
-    "rank": "0|f",
+    "rank": "0|c",
     "base/fieldTypes/informationClassification": "internal",
     "ismsa/fieldTypes/adoptionStep": "step1",
     "ismsa/fieldTypes/progress": "secdeva_internal-control-progress",
-    "base/fieldTypes/identifier": "secdeva_register_operations-controls",
-    "lastUpdated": "2026-08-11T20:10:22.615Z",
+    "base/fieldTypes/identifier": "secdeva_register_foundation-controls",
+    "lastUpdated": "2026-12-09T18:36:40.257Z",
     "links": [],
-    "templateCardKey": "secdeva_unkzaglu",
+    "templateCardKey": "secdeva_jc38exc9",
     "createdAt": "2026-08-11T20:10:22.605Z"
 }
