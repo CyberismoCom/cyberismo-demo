@@ -1,0 +1,11 @@
+{
+    "rank": "0|mp",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T14:33:09.106Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/group",
+    "title": "Off-site users and external parties",
+    "templateCardKey": "secdeva_4la1ihw8",
+    "lastUpdated": "2026-11-07T14:33:09.108Z",
+    "secdeva/fieldTypes/description": "Users, vendors and organisations that connect to the plant from outside the site"
+}

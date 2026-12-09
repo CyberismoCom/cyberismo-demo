@@ -1,0 +1,18 @@
+{
+    "rank": "0|c",
+    "workflowState": "Active",
+    "createdAt": "2026-11-08T17:31:15.054Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/project2",
+    "title": "Koskela hydro power plant OT security assessment",
+    "templateCardKey": "secdeva_hfh3g4u2",
+    "base/fieldTypes/adoptionStep": "step1",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "secdeva_project",
+    "lastUpdated": "2026-12-09T17:05:42.958Z",
+    "secdeva/fieldTypes/guidedSetUp": false,
+    "lastTransitioned": "2026-11-10T09:00:00.000Z",
+    "base/fieldTypes/owner": "ot.security@example.com",
+    "secdeva/fieldTypes/projectWritesSoftware": "no",
+    "secdeva/fieldTypes/description": "The OT security assessment of the Koskela hydro power plant: the dam, the generating units, the substation, and the remote connections to the transmission system operator and the vendors. It finds and treats the risks to safe and reliable power generation."
+}

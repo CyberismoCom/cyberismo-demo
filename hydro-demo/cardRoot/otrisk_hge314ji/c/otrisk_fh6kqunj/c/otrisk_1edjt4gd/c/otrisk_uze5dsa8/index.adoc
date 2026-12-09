@@ -1,0 +1,5 @@
+Designs the system architecture and ensures security is addressed in architectural decisions.
+
+This card assigns a person to a role. Add the assignee in the *Owner* field.
+
+In this assessment, the architect is the automation engineer, automation.engineer@example.com. The automation engineer designs the zones and conduits of the plant together with the IT manager.

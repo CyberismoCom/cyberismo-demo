@@ -1,0 +1,27 @@
+{
+    "rank": "0|b",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:11.014Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_nt5hvi0c",
+            "linkDescription": "Remote desktop [RDP]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_awiw26g1",
+            "linkDescription": "Administer [RDP]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Jump host",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:18:41.200Z",
+    "secdeva/fieldTypes/technology": "Windows Server 2022, RDS",
+    "secdeva/fieldTypes/description": "Single entry point for interactive access to OT; session recording",
+    "labels": [
+        "remote-access",
+        "engineering"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "rank": "0|b",
+    "workflowState": "Approved",
+    "createdAt": "2026-11-07T11:02:20.924Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/threatModel",
+    "title": "Threat model for Koskela hydro power plant",
+    "templateCardKey": "secdeva_ncnm6dgu",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "secdeva_document_threat-model",
+    "lastUpdated": "2026-11-07T11:02:27.303Z",
+    "secdeva/fieldTypes/diagramLayout": "zoneLayers",
+    "base/fieldTypes/owner": "automation.engineer@example.com",
+    "base/fieldTypes/approver": "ot.security@example.com",
+    "base/fieldTypes/approvalDate": "2026-11-12",
+    "lastTransitioned": "2026-11-12T09:00:00.000Z"
+}

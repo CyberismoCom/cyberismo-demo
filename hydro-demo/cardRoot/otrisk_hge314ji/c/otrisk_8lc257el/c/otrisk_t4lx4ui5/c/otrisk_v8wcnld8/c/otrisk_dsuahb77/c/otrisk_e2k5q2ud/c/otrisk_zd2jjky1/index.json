@@ -1,0 +1,11 @@
+{
+    "rank": "0|i",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T13:53:35.413Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Unit control system",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T13:53:35.415Z",
+    "secdeva/fieldTypes/description": "Turbine and generator control and protection (per unit)"
+}

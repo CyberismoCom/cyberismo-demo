@@ -1,0 +1,5 @@
+The security mode depends on the configuration.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

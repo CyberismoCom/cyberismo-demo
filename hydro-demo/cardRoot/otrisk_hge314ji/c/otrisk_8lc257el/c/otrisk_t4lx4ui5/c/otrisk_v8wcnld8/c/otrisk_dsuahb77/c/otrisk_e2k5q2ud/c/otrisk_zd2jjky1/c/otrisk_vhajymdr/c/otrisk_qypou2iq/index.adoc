@@ -1,0 +1,5 @@
+Events and settings from the station gateway.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

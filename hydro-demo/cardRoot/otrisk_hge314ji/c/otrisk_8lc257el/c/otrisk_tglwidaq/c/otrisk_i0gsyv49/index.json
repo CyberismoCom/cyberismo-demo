@@ -1,0 +1,14 @@
+{
+    "rank": "0|en",
+    "workflowState": "Needed",
+    "createdAt": "2026-11-08T17:31:15.055Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Decide which activities are needed",
+    "templateCardKey": "secdeva_8mbuiznr",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/adoptionStep": "step1",
+    "base/fieldTypes/identifier": "secdeva_control_scope-secure-development-activities",
+    "lastUpdated": "2026-12-09T17:05:42.162Z",
+    "lastTransitioned": "2026-11-08T17:31:15.633Z"
+}

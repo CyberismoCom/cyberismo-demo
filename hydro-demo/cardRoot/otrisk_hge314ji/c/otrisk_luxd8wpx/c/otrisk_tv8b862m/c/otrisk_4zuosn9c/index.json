@@ -1,0 +1,18 @@
+{
+    "rank": "0|d",
+    "workflowState": "Treatment planned",
+    "createdAt": "2026-12-09T17:10:15.046Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/risk",
+    "title": "Unauthorised change of the protection relay settings during contractor maintenance",
+    "templateCardKey": "secdeva_zw1zyota",
+    "base/fieldTypes/informationClassification": "internal",
+    "lastUpdated": "2026-12-09T17:10:15.048Z",
+    "lastTransitioned": "2026-11-20T09:00:00.000Z",
+    "base/fieldTypes/owner": "ot.security@example.com",
+    "ismsa/fieldTypes/riskInitialLikelihood": "low",
+    "ismsa/fieldTypes/riskInitialImpact": "veryHigh",
+    "ismsa/fieldTypes/riskMitigationStrategy": "mitigate",
+    "ismsa/fieldTypes/riskResidualLikelihood": "veryLow",
+    "ismsa/fieldTypes/riskResidualImpact": "veryHigh"
+}

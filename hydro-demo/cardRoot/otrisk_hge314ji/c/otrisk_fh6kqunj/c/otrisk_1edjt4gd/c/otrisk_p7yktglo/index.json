@@ -1,0 +1,13 @@
+{
+    "rank": "0|c",
+    "workflowState": "Assigned",
+    "createdAt": "2026-12-09T17:09:32.515Z",
+    "links": [],
+    "cardType": "base/cardTypes/roleAssignment",
+    "title": "Security response engineer",
+    "templateCardKey": "secdeva_ud0l4m4r",
+    "base/fieldTypes/informationClassification": "internal",
+    "lastUpdated": "2026-12-09T17:09:32.521Z",
+    "base/fieldTypes/owner": "it.manager@example.com",
+    "lastTransitioned": "2026-11-18T09:00:00.000Z"
+}

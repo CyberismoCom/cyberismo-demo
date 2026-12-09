@@ -1,0 +1,5 @@
+Creates and maintains security-related documentation and user guidance.
+
+This card assigns a person to a role. Add the assignee in the *Owner* field.
+
+In this assessment, the technical writer is the maintenance lead, maintenance.lead@example.com. The maintenance lead keeps the work instructions for contractors and the operating instructions up to date.

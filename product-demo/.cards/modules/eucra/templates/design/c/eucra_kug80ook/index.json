@@ -1,0 +1,12 @@
+{
+    "title": "Determine and document the support period",
+    "cardType": "base/cardTypes/annualTask",
+    "workflowState": "",
+    "rank": "0|t",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 360,
+    "base/fieldTypes/adoptionStep": "step1",
+    "base/fieldTypes/identifier": "eucra_control_support-period",
+    "links": [],
+    "lastUpdated": "2026-08-16T20:45:38.661Z"
+}

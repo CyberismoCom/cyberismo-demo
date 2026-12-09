@@ -1,0 +1,12 @@
+{
+    "rank": "0|c",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:09:14.067Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Selection of libraries and packages",
+    "templateCardKey": "secdeva_x0odnb1z",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_3rd-party-technologies_selection-of-libraries-and-packages",
+    "lastUpdated": "2026-12-09T17:09:14.070Z"
+}

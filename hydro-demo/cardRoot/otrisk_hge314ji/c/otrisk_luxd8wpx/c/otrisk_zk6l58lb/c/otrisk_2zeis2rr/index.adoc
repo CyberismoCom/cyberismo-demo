@@ -1,0 +1,17 @@
+== References
+
+* IEC 62443-3-3 SR 3.1 Communication integrity
+* IEC 62443-3-3 SR 3.5 Input validation
+
+== Background and justification
+
+The TSO sends setpoints to the plant over the IEC 104 link. A manipulated command can change the output of the units outside the planned range.
+
+== Requirement desciption
+
+The TSO communication gateway shall accept setpoints from the TSO only within the agreed operating range of the units.
+
+If a command is outside the range, then the gateway shall reject it and raise an alarm in the SCADA system.
+
+
+

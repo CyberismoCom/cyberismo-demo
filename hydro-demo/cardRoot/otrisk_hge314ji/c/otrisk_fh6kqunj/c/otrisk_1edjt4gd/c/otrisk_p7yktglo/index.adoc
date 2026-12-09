@@ -1,0 +1,5 @@
+Handles security incidents, vulnerability reports, and coordinated disclosure.
+
+This card assigns a person to a role. Add the assignee in the *Owner* field.
+
+In this assessment, the security response engineer is the IT manager, it.manager@example.com. The IT manager handles security incidents in the OT network together with the OT security manager, and reports significant incidents under the Finnish Cybersecurity Act.

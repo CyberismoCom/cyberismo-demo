@@ -1,0 +1,23 @@
+{
+    "rank": "0|c",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:29.662Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_oyozo5db",
+            "linkDescription": "Gate drives and levels [4–20 mA]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Spillway gate PLC",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:19:07.686Z",
+    "secdeva/fieldTypes/technology": "Schneider Modicon M580",
+    "secdeva/fieldTypes/description": "Spillway gate positioning; safety-critical for flood discharge",
+    "labels": [
+        "engineering",
+        "dam-safety",
+        "supervisory-control"
+    ]
+}

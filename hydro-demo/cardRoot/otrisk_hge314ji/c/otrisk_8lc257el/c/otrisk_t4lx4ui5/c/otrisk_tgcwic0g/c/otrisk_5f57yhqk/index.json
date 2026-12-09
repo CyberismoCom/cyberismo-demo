@@ -1,0 +1,21 @@
+{
+    "rank": "0|d",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:10.895Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_9t2u2am0",
+            "linkDescription": "Remote desktop [RDP]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Remote access VPN gateway",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:19:08.050Z",
+    "secdeva/fieldTypes/technology": "Fortinet SSL VPN + MFA",
+    "labels": [
+        "remote-access",
+        "engineering"
+    ]
+}

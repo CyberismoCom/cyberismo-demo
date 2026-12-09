@@ -1,0 +1,13 @@
+{
+    "rank": "0|aab",
+    "workflowState": "Assigned",
+    "createdAt": "2026-12-09T17:09:32.515Z",
+    "links": [],
+    "cardType": "base/cardTypes/roleAssignment",
+    "title": "Architect",
+    "templateCardKey": "secdeva_5gf4oxrr",
+    "base/fieldTypes/informationClassification": "internal",
+    "lastUpdated": "2026-12-09T17:09:32.518Z",
+    "base/fieldTypes/owner": "automation.engineer@example.com",
+    "lastTransitioned": "2026-11-18T09:00:00.000Z"
+}

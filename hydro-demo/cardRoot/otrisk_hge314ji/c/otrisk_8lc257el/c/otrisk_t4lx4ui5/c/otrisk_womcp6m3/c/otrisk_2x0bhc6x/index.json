@@ -1,0 +1,14 @@
+{
+    "rank": "0|f",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:30.624Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/external",
+    "title": "Vendor update service",
+    "templateCardKey": "secdeva_rd2v7o60",
+    "lastUpdated": "2026-11-07T11:19:07.083Z",
+    "secdeva/fieldTypes/description": "Microsoft Update and AV vendor cloud",
+    "labels": [
+        "patching"
+    ]
+}

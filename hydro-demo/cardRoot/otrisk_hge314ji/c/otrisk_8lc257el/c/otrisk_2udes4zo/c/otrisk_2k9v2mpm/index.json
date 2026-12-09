@@ -1,0 +1,12 @@
+{
+    "rank": "0|d",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:09:23.289Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Justification of the activities that are not needed",
+    "templateCardKey": "secdeva_5qh2rmta",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_process-scoping_justification-of-out-of-scope-controls",
+    "lastUpdated": "2026-12-09T17:09:23.291Z"
+}

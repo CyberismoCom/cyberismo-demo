@@ -1,0 +1,15 @@
+{
+    "rank": "0|e",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:11.827Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "OT domain controller",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:19:07.829Z",
+    "secdeva/fieldTypes/technology": "Active Directory (separate OT forest)",
+    "labels": [
+        "engineering",
+        "supervisory-control"
+    ]
+}

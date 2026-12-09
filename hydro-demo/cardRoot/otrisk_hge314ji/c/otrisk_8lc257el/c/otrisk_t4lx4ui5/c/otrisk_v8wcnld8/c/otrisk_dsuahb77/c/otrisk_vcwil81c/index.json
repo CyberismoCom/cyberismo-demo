@@ -1,0 +1,11 @@
+{
+    "rank": "0|c",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:02:34.636Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/trustBoundary",
+    "title": "Dam and spillway control zone (L0–L2)",
+    "templateCardKey": "secdeva_3e4v272u",
+    "lastUpdated": "2026-11-07T13:35:53.171Z",
+    "secdeva/fieldTypes/trustBoundaryType": "networkFiltered"
+}

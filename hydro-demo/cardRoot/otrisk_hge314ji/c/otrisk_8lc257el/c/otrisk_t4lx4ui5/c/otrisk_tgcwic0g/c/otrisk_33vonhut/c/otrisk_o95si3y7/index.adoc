@@ -1,0 +1,5 @@
+Power BI reports for corporate users.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

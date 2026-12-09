@@ -1,0 +1,12 @@
+{
+    "rank": "0|f",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:09:23.289Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Up-to-date choice of activities",
+    "templateCardKey": "secdeva_9dia9lga",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_process-scoping_up-to-date-scoping",
+    "lastUpdated": "2026-12-09T17:09:23.292Z"
+}

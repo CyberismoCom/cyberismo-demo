@@ -1,0 +1,5 @@
+Remote access for vendors, with multi-factor authentication.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

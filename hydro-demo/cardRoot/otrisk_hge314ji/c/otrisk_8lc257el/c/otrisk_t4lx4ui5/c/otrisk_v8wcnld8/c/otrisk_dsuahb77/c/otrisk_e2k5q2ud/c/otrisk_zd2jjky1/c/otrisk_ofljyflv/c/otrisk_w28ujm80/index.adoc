@@ -1,0 +1,5 @@
+Ethernet port in the control cabinet for a maintenance laptop.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

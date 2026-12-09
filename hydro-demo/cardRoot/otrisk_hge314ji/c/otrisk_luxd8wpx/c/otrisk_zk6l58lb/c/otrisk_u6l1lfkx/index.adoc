@@ -1,0 +1,17 @@
+== References
+
+* IEC 62443-3-3 SR 1.1 Human user identification and authentication
+* IEC 62443-3-3 SR 2.1 Authorisation enforcement
+
+== Background and justification
+
+A wrong setting of a protection relay can damage the generator or trip the unit. Contractor laptops are not controlled by the plant, and the relays keep their default front-port passwords.
+
+== Requirement desciption
+
+The plant shall change the protection relay settings only from the plant engineering workstation, with a personal account.
+
+When the maintenance of a relay ends, the plant engineer shall compare the settings with the approved settings.
+
+
+

@@ -1,0 +1,20 @@
+{
+    "rank": "0|f",
+    "workflowState": "Draft",
+    "createdAt": "2026-12-09T17:15:11.057Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/appliesTo",
+            "cardKey": "otrisk_odtdipgf"
+        },
+        {
+            "linkType": "ismsa/linkTypes/mitigates",
+            "cardKey": "otrisk_sm9wgarr"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/requirement",
+    "title": "The process history is replicated and its restore is tested every year",
+    "templateCardKey": "secdeva_t4mbumzb",
+    "base/fieldTypes/identifier": "secdeva_security_requirement",
+    "lastUpdated": "2026-12-09T17:15:57.780Z"
+}

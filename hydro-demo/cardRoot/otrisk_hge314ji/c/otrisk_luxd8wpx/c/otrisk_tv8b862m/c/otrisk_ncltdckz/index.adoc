@@ -1,0 +1,52 @@
+{{#graph}}
+  "model": "secdeva/graphModels/assetsRisksControls",
+  "view": "ismsa/graphViews/risk"
+{{/graph}}
+
+== Risk description
+
+=== Related assets
+
+The turbine governor of the generating unit, through the governor vendor service modem (see the links of this risk).
+
+=== Threat
+
+An attacker who obtains the vendor's remote access credentials, or exploits the cellular router, connects directly to the governor's service interface and changes its parameters or setpoints.
+
+=== Potential vulnerabilities
+
+The modem bypasses the OT DMZ, the jump host and its session recording (see the linked security issue).
+
+=== Consequences
+
+* Turbine overspeed or a forced unit trip
+* Damage to the turbine or the generator
+* Loss of generation capacity, with penalties from the grid operator
+
+== Risk analysis
+
+=== Existing risk mitigations
+
+The modem is meant to be switched on only during service visits, but this is not enforced or monitored.
+
+=== Justification for initial risk level
+
+Likelihood is moderate: the modem is reachable from the internet whenever it is on, and its credentials are managed by the vendor. Impact is very high: the governor controls the turbine speed directly.
+
+== Risk treatment
+
+=== Risk treatment plan
+
+Route all remote vendor access through the remote access VPN and the jump host, and remove the modem (see the linked security requirement).
+
+{{#report}}
+  "name": "secdeva/reports/createSecurityRequirementForRisk"
+{{/report}}
+
+=== Justification for the residual risk
+
+With the modem removed, an attacker must pass the VPN with multi-factor authentication and the jump host. Likelihood drops to low; the impact of a successful attack stays very high.
+
+== Risk monitoring
+
+Review this risk when the governor vendor's service model changes, and at least annually.

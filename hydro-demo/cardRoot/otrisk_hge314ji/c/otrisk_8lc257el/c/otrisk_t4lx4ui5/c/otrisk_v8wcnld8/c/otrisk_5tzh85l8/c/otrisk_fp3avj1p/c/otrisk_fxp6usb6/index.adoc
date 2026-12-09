@@ -1,0 +1,5 @@
+IEC 60870-5-104 without IEC 62351 security, protected only by the firewall and the dedicated link to the TSO.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

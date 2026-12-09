@@ -1,0 +1,12 @@
+{
+    "rank": "0|d",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:09:04.841Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Findings from vulnerability tracking tools",
+    "templateCardKey": "secdeva_25gmrb0o",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_manage-defects_findings-from-vulnerability-tracking-tools",
+    "lastUpdated": "2026-12-09T17:09:04.843Z"
+}

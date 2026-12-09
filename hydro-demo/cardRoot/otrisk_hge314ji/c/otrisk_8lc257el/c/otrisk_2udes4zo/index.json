@@ -1,0 +1,15 @@
+{
+    "rank": "0|e",
+    "workflowState": "Passed",
+    "createdAt": "2026-12-09T17:09:23.289Z",
+    "links": [],
+    "cardType": "base/cardTypes/review",
+    "title": "2026-11-16 Review of the choice of activities - Koskela hydro power plant OT security assessment",
+    "templateCardKey": "secdeva_y7fp69uz",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "secdeva_review_process-scoping",
+    "lastUpdated": "2026-12-09T17:09:23.489Z",
+    "base/fieldTypes/owner": "ot.security@example.com",
+    "base/fieldTypes/lastReviewed": "2026-11-16",
+    "lastTransitioned": "2026-11-16T09:00:00.000Z"
+}

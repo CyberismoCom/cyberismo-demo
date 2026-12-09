@@ -1,0 +1,17 @@
+{
+    "rank": "0|gj",
+    "workflowState": "Not needed",
+    "createdAt": "2026-11-08T17:31:15.055Z",
+    "links": [],
+    "cardType": "ismsa/cardTypes/internalControl",
+    "title": "Ensure secure development in subprojects",
+    "templateCardKey": "secdeva_aw7rt8ow",
+    "base/fieldTypes/adoptionStep": "step2",
+    "base/fieldTypes/informationClassification": "internal",
+    "ismsa/fieldTypes/internalControlReviewPeriod": "12months",
+    "base/fieldTypes/reviewMonth": "june",
+    "base/fieldTypes/identifier": "secdeva_control_subprojects",
+    "lastUpdated": "2026-11-08T17:31:15.086Z",
+    "base/fieldTypes/justification": "The assessment has no subprojects.",
+    "lastTransitioned": "2026-11-12T09:00:00.000Z"
+}

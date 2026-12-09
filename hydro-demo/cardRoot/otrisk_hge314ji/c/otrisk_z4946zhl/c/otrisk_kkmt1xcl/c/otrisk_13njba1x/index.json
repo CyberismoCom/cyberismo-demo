@@ -1,0 +1,12 @@
+{
+    "rank": "0|e",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:09:04.841Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Disclosure to stakeholders",
+    "templateCardKey": "secdeva_k2qon3cq",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_manage-defects_disclosure-to-stakeholders",
+    "lastUpdated": "2026-12-09T17:09:04.845Z"
+}

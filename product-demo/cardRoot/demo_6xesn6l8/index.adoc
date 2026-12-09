@@ -1,0 +1,33 @@
+This demo shows how IoT Company, a device manufacturer of about 60 people, manages the security of its products with Cyberismo. Each product has a security project. Follow the steps below in any order.
+
+The demo "Hydro power plant OT security assessment" shows the security assessment of an industrial plant. Open it from the project list.
+
+== See where a product stands
+
+Open {{#xref}}"cardKey":"demo_no4y0o1u"{{/xref}}. The dashboard shows the progress of each phase, the next steps of the team, and what needs attention.
+
+== Find the next step of the team
+
+Open the phase {{#xref}}"cardKey":"demo_umemr27e"{{/xref}}. Each activity shows its status and the evidence behind it. Mark an activity as not needed with the transition *Mark as not needed*. The tool asks for a justification, and the progress updates at once.
+
+== Model a threat
+
+Open {{#xref}}"cardKey":"demo_mrjvy0w6"{{/xref}}. Change a component or a data flow, and the diagrams update.
+
+== Trace a risk
+
+The risk {{#xref}}"cardKey":"demo_mjibofs4"{{/xref}} is increased by the security issue {{#xref}}"cardKey":"demo_af76k982"{{/xref}}, and the security requirement {{#xref}}"cardKey":"demo_i8gd0sav"{{/xref}} mitigates it.
+
+== Prepare for the EU CRA
+
+The {{#xref}}"cardKey":"demo_hga9xbt4"{{/xref}} records how long the product gets security updates, and why.
+
+== Set up a new product
+
+Open {{#xref}}"cardKey":"demo_7bb3snjv"{{/xref}}. This project has just started, and it opens on a guided set-up. Answer the questions, and the project gets the activities that it needs.
+
+To start another product, select *Create* at the top right, choose the template *Security project*, and select *Create on top level*.
+
+== Give feedback
+
+See https://docs.cyberismo.com/cards/docs_i13qzif0.html[Cyberismo documentation] for ways to give feedback and to join the discussion.

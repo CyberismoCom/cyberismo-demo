@@ -1,0 +1,11 @@
+{
+    "rank": "0|dt",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T13:53:30.257Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Engineering system",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T13:53:30.258Z",
+    "secdeva/fieldTypes/description": "Programming and parameterisation of controllers and protection relays"
+}

@@ -1,0 +1,20 @@
+{
+    "rank": "0|c",
+    "workflowState": "Draft",
+    "createdAt": "2026-12-09T17:15:07.075Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/appliesTo",
+            "cardKey": "otrisk_ctxsmari"
+        },
+        {
+            "linkType": "ismsa/linkTypes/mitigates",
+            "cardKey": "otrisk_qlsplgiu"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/requirement",
+    "title": "Only defined data flows between the enterprise zone and the OT zones",
+    "templateCardKey": "secdeva_t4mbumzb",
+    "base/fieldTypes/identifier": "secdeva_security_requirement",
+    "lastUpdated": "2026-12-09T17:15:54.129Z"
+}

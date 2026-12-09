@@ -1,0 +1,21 @@
+This demo shows how the operator of the Koskela hydro power plant assesses the OT security of the plant with Cyberismo. The assessment follows IEC 62443-3-2: it models the systems and the data flows, finds the risks, and sets the security requirements. Follow the steps below in any order.
+
+== See where the assessment stands
+
+Open {{#xref}}"cardKey":"otrisk_hge314ji"{{/xref}}. The dashboard shows the progress of each phase, the next steps, and what needs attention.
+
+== Explore the plant
+
+Open {{#xref}}"cardKey":"otrisk_t4lx4ui5"{{/xref}}. The diagrams show the zones of the plant, the systems in each zone, and the data flows between them. Open an element to see its interfaces and the risks that it presents.
+
+== Trace a risk
+
+The risk {{#xref}}"cardKey":"otrisk_ncltdckz"{{/xref}} comes from a vendor modem that bypasses the OT DMZ. The security issue {{#xref}}"cardKey":"otrisk_l34ac69w"{{/xref}} records the finding, and the security requirement {{#xref}}"cardKey":"otrisk_tuz3ojui"{{/xref}} mitigates the risk.
+
+== See all the risks
+
+Open {{#xref}}"cardKey":"otrisk_tv8b862m"{{/xref}}. Each risk has an initial and a residual level, and a treatment plan.
+
+== Give feedback
+
+See https://docs.cyberismo.com/cards/docs_i13qzif0.html[Cyberismo documentation] for ways to give feedback and to join the discussion.

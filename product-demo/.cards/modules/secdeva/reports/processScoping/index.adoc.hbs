@@ -1,0 +1,62 @@
+{{#each results}}
+Adoption step of this project (you can change it here): {{#field}}"cardKey": "{{this.project.key}}", "field": "base/fieldTypes/adoptionStep", "display": "inline"{{/field}}
+
+{{#unless (eq this.project.[base/fieldTypes/adoptionStep].value "step3")}}
+The following tables do not include activities on higher adoption steps. To include them, select a higher adoption step.
+{{/unless}}
+
+
+{{#if open}}
+=== Activities that are not decided yet
+
+[cols="3,4,2"]
+|===
+| Activity | Justification of the need | Workflow state
+
+{{#each open}}
+| {{#xref}}"cardKey": "{{this.key}}"{{/xref}}
+| {{#field}}"cardKey": "{{this.key}}", "field": "base/fieldTypes/justification", "display": "inline"{{/field}}
+| {{#field}}"cardKey": "{{this.key}}", "field": "workflowState", "display": "inline"{{/field}}
+
+{{/each}}
+|===
+
+{{/if}}
+
+{{#if inScope}}
+=== Activities that are needed
+
+[cols="3,4,2"]
+|===
+| Activity | Justification of the need | Workflow state
+
+{{#each inScope}}
+| {{#xref}}"cardKey": "{{this.key}}"{{/xref}}
+| {{#field}}"cardKey": "{{this.key}}", "field": "base/fieldTypes/justification", "display": "inline"{{/field}}
+| {{#field}}"cardKey": "{{this.key}}", "field": "workflowState", "display": "inline"{{/field}}
+
+{{/each}}
+|===
+
+{{/if}}
+
+{{#if outOfScope}}
+=== Activities that are not needed
+
+[cols="3,4,2"]
+|===
+| Activity | Justification of the need | Workflow state
+
+{{#each outOfScope}}
+| {{#xref}}"cardKey": "{{this.key}}"{{/xref}}
+| {{#field}}"cardKey": "{{this.key}}", "field": "base/fieldTypes/justification", "display": "inline"{{/field}}
+| {{#field}}"cardKey": "{{this.key}}", "field": "workflowState", "display": "inline"{{/field}}
+
+{{/each}}
+|===
+
+{{/if}}
+
+
+{{/each}}
+

@@ -1,0 +1,93 @@
+{{#graph}}
+  "model": "secdeva/graphModels/assetsRisksControls",
+  "view": "ismsa/graphViews/risk"
+{{/graph}}
+
+== Risk description
+
+=== Related assets
+
+The generator protection relay and the bay control and protection IEDs of the switchyard. The relays are set through their front ports.
+
+{{#createLinks}}
+  "buttonLabel": "Link affected assets",
+  "linkType": "ismsa/linkTypes/presentsRisk",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), secdeva_dataflowElement(X).
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, ("secdeva/cardTypes/threatModel"; "ismsa/cardTypes/asset"; "ismsa/cardTypes/assetData"; "ismsa/cardTypes/assetDevice"; "ismsa/cardTypes/assetInformationSystem"; "ismsa/cardTypes/assetSupplier")).
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Threat
+
+A contractor field technician connects a maintenance laptop to the front port of a protection relay during a maintenance outage. Malware on the laptop, or a technician who acts against the work instructions, changes the protection settings or disables a protection function.
+
+=== Potential vulnerabilities
+
+The front ports of the relays use the default passwords of the manufacturer. The contractors use their own laptops, which are also used at other sites. Nobody compares the relay settings before and after maintenance.
+
+{{#createLinks}}
+  "buttonLabel": "Link security issues",
+  "linkType": "secdeva/linkTypes/increasesRisk",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, "secdeva/cardTypes/securityIssue").
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Consequences
+
+* A protection function does not trip on a fault, and the generator or the switchyard equipment is damaged.
+* A fire in the power house, with a risk to the people on site.
+* Unwanted trips of the generator, with loss of generation.
+
+== Risk analysis
+
+=== Existing risk mitigations
+
+Contractors work only under a work permit from the maintenance lead. Relay maintenance is done only during planned outages. The relay cabinets are locked, and the field technicians are escorted on site.
+
+{{#createLinks}}
+  "buttonLabel": "Link existing mitigations",
+  "linkType": "ismsa/linkTypes/mitigates",
+  "direction": "inbound",
+  "query": {{#quoted}}
+result(X) :- secdeva_closestProject({{{@root.cardKey}}}, Project), secdeva_closestProject(X, Project), base_projectCardType(X, ("secdeva/cardTypes/requirement"; "base/cardTypes/task"; "base/cardTypes/monthlyTask"; "base/cardTypes/quarterlyTask"; "base/cardTypes/annualTask"; "ismsa/cardTypes/internalControl")).
+select(1, "results", "title").
+select(1, "results", "cardType").
+order(1, "results", 1, "title", "ASC").
+{{/quoted}}
+{{/createLinks}}
+
+=== Justification for initial risk level
+
+Likelihood is low: a change needs physical access to the relay and a maintenance window, and it is done by a known contractor. Impact is very high: a disabled protection function can destroy the generator.
+
+== Risk treatment
+
+=== Risk treatment plan
+
+Treatment is planned. The plant manager approved the plan in November 2026. The measures start in the first quarter of 2027:
+
+* The plant gives the contractors plant-owned maintenance laptops that are kept only for the plant.
+* The automation engineer changes the default passwords of the front ports to passwords that are unique to each relay.
+* After each maintenance, the automation engineer compares the relay settings with the approved settings and signs off the result.
+
+{{#report}}
+  "name": "secdeva/reports/createSecurityRequirementForRisk"
+{{/report}}
+
+=== Justification for the residual risk
+
+With plant-owned laptops, unique passwords, and a settings check after each maintenance, an unauthorised change is unlikely to go unnoticed. Likelihood drops to very low. The impact of a changed protection setting stays very high.
+
+== Risk monitoring
+
+Review this risk when the maintenance contractor changes, when relays are replaced, and at least annually.

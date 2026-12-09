@@ -1,0 +1,15 @@
+{
+    "rank": "0|c",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:11.132Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Historian mirror",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T11:19:06.784Z",
+    "secdeva/fieldTypes/technology": "AVEVA PI Server",
+    "secdeva/fieldTypes/description": "Read-only replica of process history for IT consumers",
+    "labels": [
+        "business-data"
+    ]
+}

@@ -1,0 +1,14 @@
+== References
+
+* IEC 62443-3-3 SR 1.13 Access via untrusted networks
+* IEC 62443-3-3 SR 5.1 Network segmentation
+
+== Background and justification
+
+Remote access must pass the controls of the OT DMZ: multi-factor authentication at the VPN gateway, the jump host and its session recording. A direct connection into a control zone bypasses all of them.
+
+== Requirement desciption
+
+The plant shall allow remote access of vendors to the control zones only through the remote access VPN gateway and the OT DMZ jump host.
+
+If a direct remote access path to a control zone is found, then the plant shall disconnect it.

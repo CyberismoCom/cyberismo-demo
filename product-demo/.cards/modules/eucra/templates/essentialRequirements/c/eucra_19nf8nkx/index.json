@@ -1,0 +1,9 @@
+{
+    "title": "Protect the availability of essential functions",
+    "cardType": "secdeva/cardTypes/requirement",
+    "workflowState": "",
+    "rank": "0|i",
+    "base/fieldTypes/identifier": "eucra_security-requirement_availability-of-essential-functions",
+    "links": [],
+    "lastUpdated": "2026-08-16T20:45:38.662Z"
+}

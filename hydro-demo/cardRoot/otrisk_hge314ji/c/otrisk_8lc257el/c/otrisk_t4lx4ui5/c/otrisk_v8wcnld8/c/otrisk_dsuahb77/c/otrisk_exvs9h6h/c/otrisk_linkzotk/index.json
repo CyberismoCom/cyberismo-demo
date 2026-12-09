@@ -1,0 +1,11 @@
+{
+    "rank": "0|d",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T13:53:51.153Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Substation automation system",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-11-07T13:53:51.155Z",
+    "secdeva/fieldTypes/description": "Switchyard control and protection"
+}

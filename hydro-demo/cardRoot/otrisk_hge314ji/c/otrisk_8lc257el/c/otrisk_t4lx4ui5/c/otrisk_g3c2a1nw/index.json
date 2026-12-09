@@ -1,0 +1,15 @@
+{
+    "rank": "0|a",
+    "workflowState": "Closed as done",
+    "createdAt": "2026-11-07T11:02:20.924Z",
+    "links": [],
+    "cardType": "base/cardTypes/reviewTask",
+    "title": "Document review - Threat model",
+    "templateCardKey": "secdeva_ws2c9x0f",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/reviewPeriod": 365,
+    "lastUpdated": "2026-11-07T11:02:20.935Z",
+    "base/fieldTypes/owner": "it.manager@example.com",
+    "base/fieldTypes/lastReviewed": "2026-11-12",
+    "lastTransitioned": "2026-11-12T09:00:00.000Z"
+}

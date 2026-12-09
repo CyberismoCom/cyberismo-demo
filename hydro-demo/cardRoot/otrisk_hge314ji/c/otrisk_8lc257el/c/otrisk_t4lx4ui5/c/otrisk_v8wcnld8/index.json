@@ -1,0 +1,12 @@
+{
+    "rank": "0|fe",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T13:35:32.545Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/trustBoundary",
+    "title": "Koskela plant site",
+    "templateCardKey": "secdeva_5",
+    "secdeva/fieldTypes/description": "Fenced site with the powerhouse, control room, dam and switchyard. Entry with access cards, visitors escorted.",
+    "lastUpdated": "2026-12-09T17:04:51.109Z",
+    "secdeva/fieldTypes/trustBoundaryType": "physical"
+}

@@ -1,0 +1,84 @@
+== Introduction
+
+The security context refers to a set of assumptions about the product or solution and the environment in which the product or solution is intended to be used. The security context is a key factor in determining the security requirements of a product.
+
+== Intended purpose
+
+The _intended purpose_ means the use for which the product or solution is intended by the manufacturer. The intended purpose includes the specific context and conditions of use.
+
+The intended purpose is to generate electricity at the Koskela hydro power plant and to deliver it to the transmission grid. The OT systems control the generating units, the switchyard, and the dam and spillway gates. They also regulate the water level of the reservoir within the limits of the water permit. The control room operators run the plant from the SCADA system. The TSO sends power setpoints to the plant through the IEC 104 link.
+
+== Foreseeable use
+
+The _reasonably foreseeable use_ means such use that is not necessarily the intended purpose supplied by the manufacturer, but which is likely to result from reasonably foreseeable human behaviour or technical operations or interactions.
+
+The foreseeable use includes:
+
+* Plant engineers connect remotely through the remote access VPN gateway and the jump host to do engineering work and fault finding.
+* Contractor field technicians connect maintenance laptops to the local ports of the PLCs and the protection relays during maintenance outages.
+* The governor vendor gives remote support to the turbine governor.
+* Corporate users read process history and run hours through the historian mirror in the OT DMZ.
+
+== Foreseeable misuse
+
+The _reasonably foreseeable misuse_ means the use of a product or a solution in a way that is not in accordance with its intended purpose, but which may result from reasonably foreseeable human behaviour or interaction with other systems,
+
+The foreseeable misuse includes:
+
+* A contractor connects a maintenance laptop that is also used at other sites or on the internet.
+* A user copies files to the OT network with a USB memory stick and bypasses the patch and antivirus server.
+* The vendor service modem is left on after a service visit.
+* Engineers share accounts on the engineering workstation or the jump host.
+* A user browses the internet or reads email on an OT workstation.
+
+== Essential functionalities
+
+Essential functionalities are such functionalities that are essential for the product or solution to meet its intended purpose. Essential functions include such functions or capabilities that are required to protect the health and the safety of users, and the environment (HSE).
+
+The essential functionalities are:
+
+* Control of the dam and the spillway gates, to keep the reservoir and the river within safe water levels
+* Protection of the generators and the switchyard, so that faults are cleared and the equipment is not damaged
+* Safe start, stop, and emergency shutdown of the generating units
+* Control of active and reactive power, as the TSO requests
+* Monitoring and alarms in the control room
+
+== Expected protection by the deployment environment
+
+The security context includes the expected protection that the deployment environment is assumed to provide. This is closely related to the Defense in Depth structure and layers for the product. It is defined by the following factors:
+
+=== Physical security
+
+The plant is a strongly controlled environment. The site has a fence, a locked gate, and camera surveillance. Only authorised staff and escorted contractors may enter the power house, the switchyard, and the dam structures. The control room, the server room, and the control cabinets are locked, and the doors have access control.
+
+The dam gate houses and the switchyard are some distance from the power house. Their cabinets have door switches that raise an alarm in the SCADA system.
+
+=== Network security
+
+The OT network is a strongly controlled network, which follows the zone model of IEC 62443-3-2:
+
+- The enterprise zone (L4 to L5) is the corporate network. It has the ERP and maintenance system, business reporting, and the remote access VPN gateway.
+- The OT DMZ (L3.5) separates the enterprise network from the plant. It has the jump host, the historian mirror, the patch and antivirus server, and the TSO communication gateway.
+- The plant operations zone (L3) has the SCADA server, the process historian, the engineering workstation, and the OT domain controller.
+- The control network (L0 to L2) has separate zones for the generating units, the switchyard, and the dam and spillway control.
+
+Firewalls separate the zones. There is no direct traffic from the enterprise zone to the plant operations zone. The field networks use PROFINET, IEC 61850, Modbus TCP, and hardwired signals.
+
+The governor vendor service modem is a known exception. It connects the turbine governor to the internet over 4G (see the security issue about the modem).
+
+=== Operating system and middleware responsibilities
+
+The responsibilities are shared:
+
+- The automation engineer maintains the SCADA system, the process historian, the engineering workstation, and the PLC programs. The system vendors deliver the updates, and the automation engineer tests them before installation.
+- The IT manager maintains the operating systems of the servers in the OT DMZ and the plant operations zone, the OT domain controller, and the firewalls.
+- The patch and antivirus server distributes the operating system updates and antivirus signatures in the OT network. Updates to the control systems are installed only after the system vendor has approved them.
+- The governor vendor maintains the turbine governor and the vendor service modem.
+
+The OT security manager follows the security advisories of the vendors and records the vulnerabilities that affect the plant as security issues.
+
+== Reviews
+
+{{#report}}
+  "name": "secdeva/reports/reportReviewTask"
+{{/report}}

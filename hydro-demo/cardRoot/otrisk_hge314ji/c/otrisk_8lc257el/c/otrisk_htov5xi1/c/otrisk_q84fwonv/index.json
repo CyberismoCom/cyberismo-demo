@@ -1,0 +1,12 @@
+{
+    "rank": "0|d",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:09:14.067Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "SBOM",
+    "templateCardKey": "secdeva_9m2li0z1",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_3rd-party-technologies_sbom",
+    "lastUpdated": "2026-12-09T17:09:14.070Z"
+}

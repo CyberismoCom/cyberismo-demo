@@ -1,0 +1,10 @@
+{
+    "title": "Requirement review by developer or architect",
+    "cardType": "base/cardTypes/task",
+    "workflowState": "",
+    "rank": "0|b",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/adoptionStep": "step1",
+    "lastUpdated": "2026-08-16T20:45:38.669Z",
+    "links": []
+}

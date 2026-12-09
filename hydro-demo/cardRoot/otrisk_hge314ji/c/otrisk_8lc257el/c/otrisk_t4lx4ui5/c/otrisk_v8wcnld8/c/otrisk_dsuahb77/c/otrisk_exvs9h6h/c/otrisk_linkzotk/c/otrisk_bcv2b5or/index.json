@@ -1,0 +1,19 @@
+{
+    "rank": "0|c",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T11:03:30.022Z",
+    "links": [
+        {
+            "linkType": "ismsa/linkTypes/presentsRisk",
+            "cardKey": "otrisk_4zuosn9c"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/process",
+    "title": "Bay control and protection IEDs",
+    "templateCardKey": "secdeva_yye0ku8v",
+    "lastUpdated": "2026-12-09T17:16:01.425Z",
+    "secdeva/fieldTypes/description": "Breaker and disconnector control, line protection",
+    "labels": [
+        "grid-interface"
+    ]
+}

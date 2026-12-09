@@ -1,0 +1,17 @@
+== References
+
+* IEC 62443-3-3 SR 7.3 Control system backup
+* IEC 62443-3-3 SR 7.4 Control system recovery and reconstitution
+
+== Background and justification
+
+The plant must keep the process history for the reports to the authorities and for the analysis of faults. A failure of the historian without a tested restore loses this history.
+
+== Requirement desciption
+
+The process historian shall replicate all tags to the historian mirror.
+
+The plant shall test the restore of the process history at least once a year.
+
+
+

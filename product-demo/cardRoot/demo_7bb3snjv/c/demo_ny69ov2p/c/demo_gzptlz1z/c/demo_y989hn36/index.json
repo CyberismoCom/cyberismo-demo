@@ -1,0 +1,11 @@
+{
+    "rank": "0|b",
+    "workflowState": "None",
+    "createdAt": "2026-12-09T16:35:00.476Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/register",
+    "title": "Third-party products",
+    "templateCardKey": "secdeva_solstruct3",
+    "base/fieldTypes/identifier": "secdeva_group_third-party-products",
+    "lastUpdated": "2026-12-09T16:35:00.484Z"
+}

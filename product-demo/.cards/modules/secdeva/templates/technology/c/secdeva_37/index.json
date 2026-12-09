@@ -1,0 +1,10 @@
+{
+    "cardType": "secdeva/cardTypes/technology",
+    "title": "Untitled technology",
+    "workflowState": "",
+    "rank": "0|b",
+    "lastUpdated": "2026-08-17T13:21:06.596Z",
+    "links": [],
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "secdeva_document_technology"
+}

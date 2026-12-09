@@ -1,0 +1,5 @@
+Vendor protocol for parameterisation and remote maintenance. Security properties are to be verified with the vendor.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

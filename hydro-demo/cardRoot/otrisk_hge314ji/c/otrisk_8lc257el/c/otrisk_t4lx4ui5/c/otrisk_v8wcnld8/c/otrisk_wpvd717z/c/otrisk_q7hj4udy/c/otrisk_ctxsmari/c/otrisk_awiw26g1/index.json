@@ -1,0 +1,19 @@
+{
+    "rank": "0|b",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T13:48:44.597Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/interface",
+    "title": "Remote Desktop",
+    "templateCardKey": "secdeva_rnbvi5d5",
+    "base/fieldTypes/informationClassification": "internal",
+    "base/fieldTypes/identifier": "secdeva_document_interface",
+    "secdeva/fieldTypes/interfaceType": "logical",
+    "lastUpdated": "2026-11-07T13:48:44.599Z",
+    "secdeva/fieldTypes/interfacePurpose": [
+        "maintenance"
+    ],
+    "secdeva/fieldTypes/port": "3389/tcp",
+    "secdeva/fieldTypes/interfaceAuthentication": "required",
+    "secdeva/fieldTypes/transportSecurity": "required"
+}

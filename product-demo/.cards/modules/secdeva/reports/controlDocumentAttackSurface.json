@@ -1,0 +1,6 @@
+{
+    "name": "secdeva/reports/controlDocumentAttackSurface",
+    "displayName": "Activity - Document attack surface",
+    "description": "The content of the activity 'Document attack surface'",
+    "category": "Secure development"
+}

@@ -1,0 +1,5 @@
+Vendor-managed 4G router. Authentication and the listening port are to be verified with the vendor.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

@@ -1,0 +1,6 @@
+{
+    "name": "secdeva/reports/registerComplianceControls",
+    "displayName": "Register - Compliance requirements",
+    "description": "Produces the contents of the Compliance requirements list",
+    "category": "Secure development"
+}

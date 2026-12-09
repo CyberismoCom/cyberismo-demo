@@ -1,0 +1,12 @@
+{
+    "rank": "0|b",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:09:14.067Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Technology assessments",
+    "templateCardKey": "secdeva_49b4nbg1",
+    "base/fieldTypes/checklistResult": "ok",
+    "base/fieldTypes/identifier": "secdeva_check_3rd-party-technologies_technology-assessments",
+    "lastUpdated": "2026-12-09T17:09:14.069Z"
+}

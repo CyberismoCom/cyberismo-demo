@@ -1,0 +1,12 @@
+{
+    "rank": "0|e",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T14:15:53.181Z",
+    "links": [],
+    "cardType": "secdeva/cardTypes/trustBoundary",
+    "title": "Control network (L0–L2)",
+    "templateCardKey": "secdeva_5",
+    "secdeva/fieldTypes/description": "Process control network behind the L3 firewall, segmented into one zone per production cell",
+    "lastUpdated": "2026-12-09T17:04:51.110Z",
+    "secdeva/fieldTypes/trustBoundaryType": "networkFiltered"
+}

@@ -1,0 +1,5 @@
+A cellular router that the turbine governor vendor provides and manages as part of its remote support service.
+
+{{#report}}
+  "name": "secdeva/reports/product"
+{{/report}}

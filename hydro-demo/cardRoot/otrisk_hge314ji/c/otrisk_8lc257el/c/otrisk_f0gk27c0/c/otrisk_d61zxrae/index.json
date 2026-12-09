@@ -1,0 +1,13 @@
+{
+    "rank": "0|b",
+    "workflowState": "Active",
+    "createdAt": "2026-12-09T17:09:50.969Z",
+    "links": [],
+    "cardType": "base/cardTypes/checklistItem",
+    "title": "Risk identification",
+    "templateCardKey": "secdeva_o613z4jb",
+    "base/fieldTypes/checklistResult": "deviation",
+    "base/fieldTypes/identifier": "secdeva_check_risk-management_risk-identification",
+    "lastUpdated": "2026-12-09T17:09:50.971Z",
+    "base/fieldTypes/comment": "The Risks list has no risk yet for the dam and spillway control. The OT security manager adds it before the next review."
+}

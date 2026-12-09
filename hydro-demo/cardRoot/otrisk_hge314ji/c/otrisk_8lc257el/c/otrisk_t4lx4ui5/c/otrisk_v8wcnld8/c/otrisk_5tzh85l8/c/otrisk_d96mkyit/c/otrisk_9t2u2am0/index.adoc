@@ -1,0 +1,5 @@
+The single entry point to OT. Network Level Authentication and session recording.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

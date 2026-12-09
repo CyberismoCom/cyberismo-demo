@@ -1,0 +1,10 @@
+{
+    "title": "Operations",
+    "cardType": "secdeva/cardTypes/page",
+    "workflowState": "",
+    "rank": "0|h",
+    "base/fieldTypes/adoptionStep": "step1",
+    "links": [],
+    "lastUpdated": "2026-08-16T20:28:21.151Z",
+    "base/fieldTypes/identifier": "secdeva_phase_operations"
+}

@@ -1,0 +1,62 @@
+{
+    "name": "secdeva/cardTypes/process",
+    "workflow": "secdeva/workflows/entity",
+    "customFields": [
+        {
+            "name": "secdeva/fieldTypes/description",
+            "isCalculated": false
+        },
+        {
+            "name": "secdeva/fieldTypes/technology",
+            "isCalculated": false
+        },
+        {
+            "name": "base/fieldTypes/owner",
+            "displayName": "",
+            "isCalculated": true,
+            "enableOverride": true
+        },
+        {
+            "name": "ismsa/fieldTypes/dataCategories",
+            "displayName": "",
+            "isCalculated": false
+        },
+        {
+            "name": "ismsa/fieldTypes/assetCriticalityForOperations",
+            "displayName": "",
+            "isCalculated": true,
+            "enableOverride": true
+        },
+        {
+            "name": "ismsa/fieldTypes/assetConfidentiality",
+            "isCalculated": false
+        },
+        {
+            "name": "ismsa/fieldTypes/assetIntegrity",
+            "isCalculated": false
+        },
+        {
+            "name": "ismsa/fieldTypes/assetAvailability",
+            "isCalculated": false
+        },
+        {
+            "name": "ismsa/fieldTypes/assetHse",
+            "isCalculated": false
+        }
+    ],
+    "alwaysVisibleFields": [
+        "secdeva/fieldTypes/description",
+        "secdeva/fieldTypes/technology",
+        "ismsa/fieldTypes/dataCategories",
+        "ismsa/fieldTypes/assetCriticalityForOperations",
+        "ismsa/fieldTypes/assetConfidentiality",
+        "ismsa/fieldTypes/assetIntegrity",
+        "ismsa/fieldTypes/assetAvailability",
+        "ismsa/fieldTypes/assetHse"
+    ],
+    "optionallyVisibleFields": [
+        "base/fieldTypes/owner"
+    ],
+    "displayName": "Process",
+    "description": "A process element in a dataflow model"
+}

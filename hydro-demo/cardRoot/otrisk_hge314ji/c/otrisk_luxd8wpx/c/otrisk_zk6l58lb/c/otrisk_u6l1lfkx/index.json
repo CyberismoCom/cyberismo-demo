@@ -1,0 +1,20 @@
+{
+    "rank": "0|d",
+    "workflowState": "Draft",
+    "createdAt": "2026-12-09T17:15:08.371Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/appliesTo",
+            "cardKey": "otrisk_vhajymdr"
+        },
+        {
+            "linkType": "ismsa/linkTypes/mitigates",
+            "cardKey": "otrisk_4zuosn9c"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/requirement",
+    "title": "Protection relay settings are changed only from the plant engineering workstation",
+    "templateCardKey": "secdeva_t4mbumzb",
+    "base/fieldTypes/identifier": "secdeva_security_requirement",
+    "lastUpdated": "2026-12-09T17:15:55.335Z"
+}

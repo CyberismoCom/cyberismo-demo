@@ -1,0 +1,13 @@
+{
+    "rank": "0|aan",
+    "workflowState": "Assigned",
+    "createdAt": "2026-12-09T17:09:32.515Z",
+    "links": [],
+    "cardType": "base/cardTypes/roleAssignment",
+    "title": "Security advisor",
+    "templateCardKey": "secdeva_kyc79mgv",
+    "base/fieldTypes/informationClassification": "internal",
+    "lastUpdated": "2026-12-09T17:09:32.520Z",
+    "base/fieldTypes/owner": "ot.security@example.com",
+    "lastTransitioned": "2026-11-18T09:00:00.000Z"
+}

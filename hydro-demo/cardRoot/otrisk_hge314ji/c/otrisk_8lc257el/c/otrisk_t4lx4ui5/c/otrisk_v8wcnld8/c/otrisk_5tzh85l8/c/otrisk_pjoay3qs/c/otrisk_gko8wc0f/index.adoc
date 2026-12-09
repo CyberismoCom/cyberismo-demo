@@ -1,0 +1,5 @@
+WSUS and antivirus update relay. Clients do not authenticate.
+
+{{#report}}
+  "name": "secdeva/reports/threatModelInterface"
+{{/report}}

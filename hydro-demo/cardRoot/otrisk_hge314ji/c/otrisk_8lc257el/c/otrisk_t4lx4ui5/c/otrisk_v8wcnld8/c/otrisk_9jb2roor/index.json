@@ -1,0 +1,25 @@
+{
+    "rank": "0|gn",
+    "workflowState": "Draft",
+    "createdAt": "2026-11-07T13:35:57.485Z",
+    "links": [
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_w28ujm80",
+            "linkDescription": "Local programming and diagnostics [maintenance laptop]"
+        },
+        {
+            "linkType": "secdeva/linkTypes/dataflow",
+            "cardKey": "otrisk_yx0v5fo1",
+            "linkDescription": "Relay settings [front port]"
+        }
+    ],
+    "cardType": "secdeva/cardTypes/person",
+    "title": "Field technician (contractor)",
+    "templateCardKey": "secdeva_3",
+    "secdeva/fieldTypes/description": "Maintains PLCs and relays on site with a contractor-owned maintenance laptop",
+    "lastUpdated": "2026-11-07T13:36:13.526Z",
+    "labels": [
+        "engineering"
+    ]
+}

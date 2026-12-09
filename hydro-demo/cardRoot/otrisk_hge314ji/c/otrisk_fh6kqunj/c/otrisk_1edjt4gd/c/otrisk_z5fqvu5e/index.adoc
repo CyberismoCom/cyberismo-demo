@@ -1,0 +1,5 @@
+Plans and executes testing, including security and vulnerability testing.
+
+This card assigns a person to a role. Add the assignee in the *Owner* field.
+
+In this assessment, the test engineer is the maintenance lead, maintenance.lead@example.com. The maintenance lead plans the function tests after changes and the tests of the security measures during maintenance outages.
